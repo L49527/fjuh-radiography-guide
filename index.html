@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem('xray-color-scheme');
+      var m = s === 'dark' || s === 'light' ? s : 'light';
+      document.querySelector('meta[name="color-scheme"]').content = m;
+      document.documentElement.dataset.theme = m;
+    } catch (e) {
+      document.querySelector('meta[name="color-scheme"]').content = 'light';
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
+  <title>影像評估工作台 · 輔大醫院影像醫學科</title>
+  <link rel="icon" href="assets/fjuh.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="vendor/three-importmap.js"></script>
+</head>
+<body data-guided="true">
+  <div class="shell" id="shell">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-logo" src="assets/fjuh.png" alt="輔大醫院院徽">
+        <div class="brand-text">
+          <h1>輔大醫院影像醫學科</h1>
+          <small id="brandSub">影像評估工作台</small>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <button id="regionTrigger" class="btn-chip" type="button" aria-haspopup="dialog" aria-controls="regionDialog">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          <span id="regionLabel">選擇部位</span>
+          <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+
+        <div class="search-wrap" role="search">
+          <svg class="ico ico-xs search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="searchInput" type="search" placeholder="搜尋教材" title="可搜尋部位、投照方向或評估項目，例如側位、旋轉、KUB" aria-label="搜尋部位或評估項目" autocomplete="off">
+          <div id="searchResults" class="search-results" role="listbox" hidden></div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <span class="pill-warn">示意，未校正</span>
+        <button id="summaryBtn" class="btn" type="button">
+          <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+          <span>評估總覽</span>
+        </button>
+        <span id="resumeChip" class="resume-chip" hidden>
+          <button id="resumeBtn" class="btn" type="button"></button>
+        </span>
+        <button id="runAllBtn" class="btn btn-primary" type="button">▶ 回到影片</button>
+        <button id="themeToggle" class="btn-chip" type="button" aria-label="切換暗房深色或明亮臨床模式">
+          <svg class="ico ico-xs ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg>
+          <svg class="ico ico-xs ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+          <span id="themeText">暗房深色</span>
+        </button>
+      </div>
+    </header>
+
+    <div id="errorBanner" class="error-banner" role="alert" hidden></div>
+
+    <!-- Main Workspace: Left PACS Rail + Right Lesson Workbench -->
+    <div class="workspace" id="workspace">
+      <nav id="railNav" class="rail-nav" aria-label="評估項目" hidden>
+        <div class="rail-head">
+          <strong>評估順序</strong>
+          <div class="rail-head-right">
+            <button id="autoPlayToggle" class="auto-toggle" type="button" aria-pressed="true" title="點選左側評估項目時自動播放本項示範">自動播</button>
+            <span id="countText"></span>
+          </div>
+        </div>
+        <div id="menuList" class="menu-list"></div>
+        <label class="mobile-menu">
+          <select id="topicSelect" aria-label="選擇評估項目"></select>
+        </label>
+      </nav>
+
+      <section class="lesson" id="lesson" hidden>
+        <!-- Heading Row -->
+        <div class="lesson-head">
+          <div class="prompt-wrap">
+            <span id="topicNum" class="num-badge">01</span>
+            <h2 id="topicQuestion" aria-live="polite">載入中…</h2>
+            <span id="statusBadge" class="status-badge is-bad" aria-live="polite">
+              <svg class="ico ico-xs icon-bad" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg>
+              <svg class="ico ico-xs icon-pass" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+              <svg class="ico ico-xs icon-info" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+              <span id="statusText">不良示範</span>
+            </span>
+          </div>
+          <div class="pager">
+            <button id="prevBtn" class="pager-btn" type="button" aria-label="上一項">‹</button>
+            <button id="nextBtn" class="pager-btn" type="button" aria-label="下一項">›</button>
+          </div>
+        </div>
+
+        <!-- Dual-Column Workbench -->
+        <div class="panels" id="playerViewport">
+          <!-- Left: 3D Observation / ROI Zoom Lens -->
+          <figure class="panel">
+            <div class="panel-head">
+              <strong id="leftTitle">3D 觀察</strong>
+              <div class="panel-tools">
+                <select id="viewSelect" aria-label="模型視角">
+                  <option value="back">背面</option>
+                  <option value="angle">斜後方</option>
+                  <option value="side">側面</option>
+                  <option value="high">斜上方</option>
+                  <option value="front">正面</option>
+                  <option value="free" hidden disabled>自由視角</option>
+                </select>
+                <button id="resetViewBtn" class="btn-icon-sq" type="button" title="回到預設角度" aria-label="回到預設角度">↺</button>
+                <button id="cspinePaneToggle" class="btn" type="button" hidden>局部放大</button>
+                <select id="roiSelect" aria-label="放大區域" hidden></select>
+              </div>
+            </div>
+
+            <div class="stage-box" id="stage">
+              <canvas id="detailCanvas" width="600" height="600" hidden></canvas>
+              <svg id="lumbarLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="calcaneusLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="thoracicLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="fingerLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="legLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="cspineLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="skullLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="leftHipLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="pelvisLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="hipLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="footLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="ankleLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="rightWristLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="handLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="wristLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="forearmLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="humerusLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="shoulderLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="elbowLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="kneeLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="standingLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <div id="ribTag" class="rib-tag" hidden></div>
+              <div id="waitText" class="wait-text">準備 3D 模型中…</div>
+              <button type="button" id="jointExpand" aria-haspopup="dialog" aria-controls="jointDialog" hidden><span aria-hidden="true">⛶</span> 放大 3D</button>
+              <span id="leftCaption" class="stage-caption"></span>
+            </div>
+
+            <div id="layerBar" class="layer-bar">
+              <button class="seg-btn" data-layer="0" type="button">白模</button>
+              <input type="range" min="0" max="100" value="0" id="depth" aria-label="白模、肌肉至骨骼透視">
+              <button class="seg-btn" data-layer="50" type="button">肌肉</button>
+              <button class="seg-btn" data-layer="100" type="button">骨肺</button>
+            </div>
+
+            <div id="lensBar" class="lens-bar" hidden>
+              <button id="pairedBtn" class="btn" type="button" aria-pressed="false">對照原片</button>
+              <span id="lensName"></span>
+            </div>
+          </figure>
+
+          <!-- Right: Dark PACS Film Viewer -->
+          <figure class="panel">
+            <div class="panel-head" id="filmHeader">
+              <strong id="filmTitle">影像對照</strong>
+              <div class="panel-tools">
+                <button id="compareBtn" class="btn" type="button" aria-haspopup="dialog" aria-controls="compareDialog" hidden></button>
+                <div class="seg-group">
+                  <button id="markedBtn" class="seg-btn" type="button" aria-pressed="true">示意</button>
+                  <button id="rawBtn" class="seg-btn" type="button" aria-pressed="false">原片</button>
+                </div>
+                <button id="zoomOpenBtn" class="btn-icon-sq" type="button" title="放大影像" aria-label="放大影像">
+                  <svg class="ico ico-xs" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="film-stage">
+              <div class="film-frame">
+                <img id="filmImg" alt="">
+                <canvas id="overlayCanvas" aria-hidden="true"></canvas>
+              </div>
+              <div class="film-legend">
+                <span id="filmKey"></span>
+                <span id="filmNote" class="film-note-sub">底片固定，疊圖不代表實際投照結果。</span>
+              </div>
+            </div>
+          </figure>
+
+          <!-- Pure Video Canvas Click Shield (only active in theater mode) -->
+          <div id="playerClickShield" class="player-click-shield" aria-label="點擊播放或暫停，雙擊全螢幕">
+            <button id="playerBigPlay" class="player-big-play" type="button" aria-label="開始播放教學影片">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+              <span>開始播放</span>
+            </button>
+            <div id="playerFlash" class="player-flash" aria-hidden="true"></div>
+          </div>
+
+          <!-- Corner labels inside pure video mode -->
+          <div id="playerLeftLabel" class="player-corner-label is-left" aria-hidden="true"></div>
+          <div id="playerRightLabel" class="player-corner-label is-right" aria-hidden="true"></div>
+        </div>
+
+        <!-- Bottom Dock: Controls + 2-Col Notes + Compact Tip -->
+        <div class="bottom-dock">
+          <div class="panel controls-card">
+            <div class="control-head">
+              <strong id="varLabel">示範進度</strong>
+              <output id="stateText" for="progress">0%</output>
+            </div>
+            <div class="rail-slider">
+              <button id="fromBtn" class="btn btn-bad" type="button"></button>
+              <input id="progress" type="range" min="0" max="100" value="0">
+              <button id="toBtn" class="btn btn-pass" type="button"></button>
+              <button id="playOneBtn" class="btn btn-primary" type="button">▶ 本項示範</button>
+            </div>
+            <div id="ribBar" class="rib-bar" hidden>
+              <label for="rib">追蹤肋骨</label>
+              <input type="range" id="rib" min="1" max="10" value="1">
+              <output id="ribValue" for="rib">第 1 肋</output>
+              <button id="scanRibsBtn" class="btn" type="button">逐根看</button>
+            </div>
+            <div id="clockTrack" class="clock-track" hidden><div id="elapsedBar"></div></div>
+          </div>
+
+          <div class="panel notes-card">
+            <div class="notes-cols">
+              <div class="note-item" id="checkNote">
+                <span class="note-tag is-check">看片重點</span>
+                <p id="checkText"></p>
+              </div>
+              <div class="note-item" id="actionNote">
+                <span class="note-tag is-action">回到擺位與技術</span>
+                <p id="actionText"></p>
+              </div>
+            </div>
+            <div class="note-tip">
+              <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+              <span id="noteText"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pending Region Placeholder -->
+      <div id="pendingOverlay" class="pending-overlay" hidden>
+        <div class="pending-inner">
+          <span class="pill-warn" id="pendingTag">待補</span>
+          <h2 id="pendingTitle">此部位教材待補</h2>
+          <p id="pendingSub"></p>
+          <button id="pendingBackBtn" class="btn btn-primary" type="button">返回教材</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Compact Footer -->
+    <footer class="footer">
+      <span>輔大醫院影像醫學科 · 教學預覽，示意未校正。<span id="reviewNote"></span>重照由臨床團隊依檢查目的判斷。</span>
+      <button id="sourcesBtn" class="link-btn" type="button">依據與素材</button>
+    </footer>
+  </div>
+
+  <!-- Theater Video Player Top Overlay (visible in data-guided="true") -->
+  <header id="playerTopbar" class="player-topbar" role="banner">
+    <div class="player-top-left">
+      <img class="player-logo" src="assets/fjuh.png" alt="輔大醫院院徽">
+      <div class="player-title-wrap">
+        <span id="playerExamTitle" class="player-exam-title"></span>
+        <span id="playerChapterTitle" class="player-chapter-title"></span>
+      </div>
+      <span class="player-warn-pill">示意，未校正</span>
+    </div>
+    <div class="player-top-right">
+      <span id="playerAudioBadge" class="player-audio-badge" hidden>離線旁白</span>
+      <button id="playerCompare" class="player-top-btn" type="button" aria-haspopup="dialog" aria-controls="compareDialog" hidden></button>
+      <button id="playerRegionBtn" class="player-top-btn" type="button" aria-haspopup="dialog" aria-controls="regionDialog">
+        <span>全部部位</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Synced Movie/YouTube-style Subtitle Overlay -->
+  <audio id="chapterAudio" preload="auto" hidden></audio>
+  <div id="subtitleOverlay" class="subtitle-overlay" aria-live="polite" hidden>
+    <div id="subtitleText" class="subtitle-text"></div>
+  </div>
+
+  <!-- YouTube-style Theater Video Controls Bar (visible in data-guided="true") -->
+  <div id="guidedBar" class="video-controls" role="region" aria-label="影片播放控制列">
+    <div id="chapterTimeline" class="chapter-timeline" role="slider" tabindex="0" aria-label="影片章節進度條" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div id="timelineTooltip" class="timeline-tooltip" hidden></div>
+      <div id="timelineSegments" class="timeline-segments"></div>
+      <div id="timelineThumb" class="timeline-thumb"></div>
+    </div>
+
+    <div class="vc-row">
+      <div class="vc-group vc-left">
+        <button id="guidedPrev" class="vc-btn" type="button" title="上一章 (Shift+←)" aria-label="上一章">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button id="guidedPlayPause" class="vc-btn vc-play" type="button" title="播放／暫停 (Space)" aria-label="播放">
+          <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>
+          <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zm6 0h4v14h-4z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button id="guidedNext" class="vc-btn" type="button" title="下一章 (Shift+→)" aria-label="下一章">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z" fill="currentColor" stroke="none"/></svg>
+        </button>
+
+        <div class="vc-volume">
+          <button id="muteToggle" class="vc-btn" type="button" title="靜音 (M)" aria-label="靜音" aria-pressed="false">
+            <svg class="ico-vol-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+            <svg class="ico-vol-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM23 9l-6 6M17 9l6 6"/></svg>
+          </button>
+          <input id="volumeSlider" type="range" min="0" max="100" value="100" aria-label="音量">
+        </div>
+
+        <span id="timecode" class="vc-timecode">00:00 / 00:00</span>
+        <span id="guidedStep" class="vc-step">01 / 12</span>
+        <span id="guidedPhase" class="vc-phase">不良示範</span>
+      </div>
+
+      <div class="vc-group vc-right">
+        <button id="ccToggle" class="vc-btn vc-cc is-on" type="button" aria-pressed="true" title="開啟／關閉同步字幕 (C)">CC</button>
+        <button id="speedToggle" class="vc-btn vc-speed" type="button" title="切換播放速度">1.0×</button>
+        <button id="chaptersToggle" class="vc-btn vc-chapters" type="button" aria-expanded="false" aria-controls="chaptersDrawer" title="本部位章節清單" aria-label="本部位章節清單">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        </button>
+        <button id="fullscreenToggle" class="vc-btn" type="button" title="全螢幕 (F)" aria-label="切換全螢幕" aria-pressed="false">
+          <svg class="ico-fs-enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+          <svg class="ico-fs-exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Chapter List Drawer (single responsibility: current exam chapters) -->
+  <div id="chaptersBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="chaptersDrawer" class="chapters-drawer" role="dialog" aria-modal="true" aria-label="本部位章節清單" hidden>
+    <div class="drawer-head">
+      <h2>章節清單</h2>
+      <button id="chaptersClose" class="vc-btn" type="button" aria-label="關閉清單">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-section drawer-chapters-wrap">
+      <div class="drawer-label">本部位章節 <button id="drawerResume" class="drawer-resume" type="button" hidden></button></div>
+      <div id="drawerChapterList" class="drawer-chapter-list"></div>
+    </div>
+    <div class="drawer-foot">
+      <button id="guidedExit" class="drawer-workbench-btn" type="button">切換至自由互動工作台</button>
+    </div>
+  </aside>
+
+  <!-- Hidden legacy ttsToggle anchor retained safely for workbench compatibility -->
+  <button id="ttsToggle" type="button" hidden aria-pressed="true">語音：開</button>
+
+  <!-- Completion Dialog -->
+  <dialog id="jointDialog" aria-labelledby="jointTitle">
+    <header><strong id="jointTitle"></strong><button type="button" data-close autofocus>返回課程</button></header>
+    <div id="jointMount"></div>
+    <footer>
+      <span>拖曳旋轉 · 雙指縮放 · 示意未校正</span>
+      <button type="button" id="jointLess" aria-label="縮小模型">−</button>
+      <button type="button" id="jointMore" aria-label="放大模型">＋</button>
+      <select id="jointViewSelect" aria-label="頸椎模型視角" hidden></select>
+      <button type="button" id="jointReset">重設</button>
+      <button type="button" id="jointNames" aria-pressed="true">骨名</button>
+    </footer>
+  </dialog>
+
+  <dialog id="completeDialog" class="modal-dialog" closedby="any" aria-labelledby="completeTitle">
+    <div class="dialog-head">
+      <h2 id="completeTitle">已完成本部位教材</h2>
+      <button class="btn" data-close type="button">關閉</button>
+    </div>
+    <div class="dialog-body complete-body">
+      <p id="completeSummary"></p>
+      <div class="complete-actions">
+        <button id="nextExamBtn" class="btn btn-primary" type="button">繼續下一套部位 →</button>
+        <button id="replayExamBtn" class="btn" type="button">重看一次</button>
+        <button id="completeExitBtn" class="btn" type="button">回到自由工作台</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 1: Overview -->
+  <dialog id="overviewDialog" class="modal-dialog modal-lg" closedby="any" aria-labelledby="overviewTitle">
+    <div class="dialog-head">
+      <h2 id="overviewTitle"></h2>
+      <div class="dialog-actions">
+        <button class="btn" data-close type="button">關閉</button>
+      </div>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-desc"><span id="overviewDesc"></span><span>點選項目可跳回該項互動示範。</span></p>
+      <table class="overview-table">
+        <thead>
+          <tr><th>評估項目</th><th>看片重點</th><th>回到擺位與技術</th></tr>
+        </thead>
+        <tbody id="overviewRows"></tbody>
+      </table>
+      <p class="dialog-desc">教學示意，未經院內審訂。需配合病人狀況、原始影像與檢查目的。單一條件偏離不等於必須重照。</p>
+      <div id="printRefs" class="print-refs"></div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 2: References & Licenses -->
+  <dialog id="referencesDialog" class="modal-dialog" closedby="any" aria-labelledby="refTitle">
+    <div class="dialog-head">
+      <h2 id="refTitle">依據與素材</h2>
+      <button class="btn" data-close type="button">關閉</button>
+    </div>
+    <div class="dialog-body ref-body">
+      <h3 id="refTopicTitle"></h3>
+      <ul id="refLinks"></ul>
+      <h3>教學使用範圍</h3>
+      <p id="refScope"></p>
+      <p id="refFilm"></p>
+      <p id="refCredits" hidden></p>
+      <p id="refModel"></p>
+      <h3>素材與使用條款</h3>
+      <p id="abdomenCredit" hidden><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC Attribution 4.0 International</a>。腹部另取原始第 4 版網格，經選取、座標量化、分色及縮放。</p>
+      <p id="kneeCredit" hidden><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noopener">BodyParts3D</a>, © The Database Center for Life Science licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC Attribution 4.0 International</a>。頭骨、胸椎、腰椎與薦尾骨、肋骨與胸骨、右肩、左肘、右臂（肱骨、前臂與掌骨）、左手、雙側手腕、骨盆與雙側髖、左股骨、雙膝、右小腿、右踝及右足取自第 4 版，以原座標量化、分色並加上名稱。</p>
+      <p id="torsoCredit"><a href="https://github.com/programasweights/avatar/blob/main/ASSETS.md" target="_blank" rel="noopener">Quaternius Superhero Male</a> · CC0。<a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Z-Anatomy</a> · BodyParts3D © DBCLS，網格選取、分色、縮放與動畫依 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> 提供。</p>
+      <p>Three.js r160 · MIT License。</p>
+    </div>
+  </dialog>
+
+  <!-- Dialog 3: Zoom Film Viewer -->
+  <dialog id="zoomDialog" class="modal-dialog modal-xl" closedby="any" aria-labelledby="zoomName">
+    <div class="dialog-head">
+      <strong id="zoomName">影像放大檢視</strong>
+      <div class="dialog-actions">
+        <button id="zoomToggleBtn" class="btn" type="button">查看原片</button>
+        <button class="btn" data-close type="button">關閉</button>
+      </div>
+    </div>
+    <div id="zoomSurface" class="zoom-surface">
+      <canvas id="zoomCanvas"></canvas>
+    </div>
+    <label class="zoom-bar">
+      <span>倍率</span>
+      <input type="range" id="magnify" min="100" max="300" value="100">
+      <span id="zoomTimes">1.0×</span>
+    </label>
+  </dialog>
+
+  <!-- Optional matched images use their own original files and never borrow another lesson. -->
+  <dialog id="compareDialog" class="modal-dialog modal-xl" closedby="any" aria-labelledby="compareTitle">
+    <div class="dialog-head">
+      <h2 id="compareTitle"></h2>
+      <div class="dialog-actions">
+        <button id="compareLayoutToggle" class="btn" type="button" aria-controls="comparisonImages">逐張放大</button>
+        <button class="btn" data-close type="button">關閉</button>
+      </div>
+    </div>
+    <div class="compare-body">
+      <div id="comparisonImages" class="compare-grid">
+        <figure><figcaption id="otherLabel"></figcaption><img id="otherFilm" alt=""></figure>
+        <figure><figcaption id="currentLabel"></figcaption><img id="currentFilm" alt=""></figure>
+        <figure id="extraFigure" hidden><figcaption id="extraLabel"></figcaption><img id="extraFilm" alt=""></figure>
+      </div>
+      <div class="compare-foot">
+        <p id="compareNote"></p>
+        <p id="compareCredits"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dialog 4: Interactive Graphical Region Selector (landing full-viewport or modal) -->
+  <dialog id="regionDialog" class="modal-dialog modal-region" data-mode="modal" closedby="any" aria-labelledby="regionDialogTitle">
+    <div class="dialog-head">
+      <div class="region-dialog-title">
+        <img class="region-brand-logo" src="assets/fjuh.png" alt="輔大醫院院徽">
+        <div>
+          <h2 id="regionDialogTitle">Select Region &amp; Projection</h2>
+          <small class="region-brand-sub">輔大醫院影像醫學科 · X 光影像評估</small>
+        </div>
+        <span class="region-warn-pill">示意，未校正</span>
+      </div>
+      <div class="region-head-actions">
+        <button class="btn" data-close type="button">Close</button>
+      </div>
+    </div>
+    <div id="regionExplorer" class="region-explorer" data-mobile-view="map">
+      <div class="body-map-pane">
+        <div class="body-atlas-stage">
+          <img class="body-atlas-img" src="assets/body_atlas_clean.png" width="864" height="1152" alt="" draggable="false">
+          <svg id="bodyMapSvg" class="body-map-svg" viewBox="0 0 864 1152" role="group" aria-label="Interactive human anatomical body map">
+            <!-- Calibrated transparent glowing hotspots over Glass 3D atlas (864x1152) -->
+            <g class="body-zone" data-region="head" role="button" tabindex="0" aria-label="Skull">
+              <ellipse class="zone-shape" cx="432" cy="136" rx="64" ry="78"/>
+            </g>
+            <g class="body-zone" data-region="chest" role="button" tabindex="0" aria-label="Chest">
+              <path class="zone-shape" d="M332 272 C368 248 496 248 532 272 L522 438 C482 454 382 454 342 438 Z"/>
+            </g>
+            <g class="body-zone" data-region="abdomen" role="button" tabindex="0" aria-label="Abdomen">
+              <path class="zone-shape" d="M342 442 C382 456 482 456 522 442 L518 534 C480 546 384 546 346 534 Z"/>
+            </g>
+            <g class="body-zone" data-region="pelvis" role="button" tabindex="0" aria-label="Pelvis">
+              <path class="zone-shape" d="M336 536 C380 548 484 548 528 536 L536 636 C490 660 374 660 328 636 Z"/>
+            </g>
+            <g class="body-zone" data-region="spine" role="button" tabindex="0" aria-label="Spine">
+              <rect class="zone-shape" x="398" y="210" width="68" height="58" rx="22"/>
+              <rect class="zone-shape" x="402" y="274" width="60" height="256" rx="22"/>
+            </g>
+            <g class="body-zone" data-region="upper" role="button" tabindex="0" aria-label="Upper Limb">
+              <path class="zone-shape" d="M330 272 C292 278 278 320 268 386 L246 474 L216 558 L194 608 C186 634 218 672 252 666 C278 662 288 618 290 578 L316 486 L340 378 Z"/>
+              <path class="zone-shape" d="M534 272 C572 278 586 320 596 386 L618 474 L648 558 L670 608 C678 634 646 672 612 666 C586 662 576 618 574 578 L548 486 L524 378 Z"/>
+            </g>
+            <g class="body-zone" data-region="lower" role="button" tabindex="0" aria-label="Lower Limb">
+              <path class="zone-shape" d="M332 638 C362 656 398 660 426 660 L414 824 L408 1004 L406 1054 C402 1086 356 1104 334 1088 C318 1074 332 1036 346 1004 L344 824 L326 680 Z"/>
+              <path class="zone-shape" d="M532 638 C502 656 466 660 438 660 L450 824 L456 1004 L458 1054 C462 1086 508 1104 530 1088 C546 1074 532 1036 518 1004 L520 824 L538 680 Z"/>
+            </g>
+
+            <!-- Sleek floating anatomical callouts -->
+            <g class="callout" data-region="head" role="button" tabindex="-1" aria-label="Skull">
+              <polyline points="494,132 586,112 642,112"/>
+              <circle class="halo" cx="494" cy="132" r="14"/>
+              <circle class="dot" cx="494" cy="132" r="6"/>
+              <text x="656" y="122">Skull</text>
+            </g>
+            <g class="callout" data-region="spine" role="button" tabindex="-1" aria-label="Spine">
+              <polyline points="400,236 290,206 206,206"/>
+              <circle class="halo" cx="400" cy="236" r="14"/>
+              <circle class="dot" cx="400" cy="236" r="6"/>
+              <text x="192" y="216" text-anchor="end">Spine</text>
+            </g>
+            <g class="callout" data-region="chest" role="button" tabindex="-1" aria-label="Chest">
+              <polyline points="528,348 614,328 654,328"/>
+              <circle class="halo" cx="528" cy="348" r="14"/>
+              <circle class="dot" cx="528" cy="348" r="6"/>
+              <text x="668" y="338">Chest</text>
+            </g>
+            <g class="callout" data-region="upper" role="button" tabindex="-1" aria-label="Upper Limb">
+              <polyline points="262,438 176,438 148,438"/>
+              <circle class="halo" cx="262" cy="438" r="14"/>
+              <circle class="dot" cx="262" cy="438" r="6"/>
+              <text x="136" y="432" text-anchor="end">Upper</text>
+              <text x="136" y="468" text-anchor="end">Limb</text>
+            </g>
+            <g class="callout" data-region="abdomen" role="button" tabindex="-1" aria-label="Abdomen">
+              <polyline points="520,492 612,492 652,492"/>
+              <circle class="halo" cx="520" cy="492" r="14"/>
+              <circle class="dot" cx="520" cy="492" r="6"/>
+              <text x="666" y="502">Abdomen</text>
+            </g>
+            <g class="callout" data-region="pelvis" role="button" tabindex="-1" aria-label="Pelvis">
+              <polyline points="532,592 616,620 656,620"/>
+              <circle class="halo" cx="532" cy="592" r="14"/>
+              <circle class="dot" cx="532" cy="592" r="6"/>
+              <text x="670" y="630">Pelvis</text>
+            </g>
+            <g class="callout" data-region="lower" role="button" tabindex="-1" aria-label="Lower Limb">
+              <polyline points="524,820 612,820 652,820"/>
+              <circle class="halo" cx="524" cy="820" r="14"/>
+              <circle class="dot" cx="524" cy="820" r="6"/>
+              <text x="666" y="814">Lower</text>
+              <text x="666" y="850">Limb</text>
+            </g>
+          </svg>
+        </div>
+        <div class="body-map-caption" id="bodyMapCaption">Click a region to browse projections</div>
+      </div>
+
+      <div class="region-detail-pane">
+        <div class="region-detail-head">
+          <div class="region-detail-title-row">
+            <button id="regionBackBtn" class="btn region-back-btn" type="button">← Back</button>
+            <h3 id="regionDetailTitle">Chest</h3>
+          </div>
+          <div class="region-detail-tools">
+            <input id="regionSearchInput" type="search" placeholder="Search projections / 搜尋部位或關鍵字…" aria-label="Search projections" autocomplete="off">
+          </div>
+          <div id="regionSubtabs" class="region-subtabs" role="tablist" aria-label="Sub-regions" hidden></div>
+        </div>
+        <div id="regionSubgroups" class="region-subgroups"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>本教學需啟用 JavaScript。</noscript>
+
+  <!-- Offline-safe classic scripts (works under file:// and GitHub Pages) -->
+  <script src="data/shoulder_anatomy.js"></script>
+  <script src="data/elbow_anatomy.js"></script>
+  <script src="data/knee_anatomy.js"></script>
+  <script src="data/hip_anatomy.js"></script>
+  <script src="data/pelvis_anatomy.js"></script>
+  <script src="data/left_hip_anatomy.js"></script>
+  <!-- Films and torso meshes load per exam: see XrayApp.loadExamData in catalog.js. -->
+  <script src="data/subtitles.js"></script>
+  <script src="catalog.js"></script>
+  <script src="exams/torso-review.js"></script>
+  <script src="exams/chest_pa.js"></script>
+  <script src="exams/chest_lateral.js"></script>
+  <script src="exams/projection.js"></script>
+  <script src="exams/kub.js"></script>
+  <script src="exams/chest_ap_lordotic.js"></script>
+  <script src="exams/chest_supine.js"></script>
+  <script src="exams/abdomen_pa_erect.js"></script>
+  <script src="exams/knee.js"></script>
+  <script src="exams/knee_ap.js"></script>
+  <script src="exams/hip_lateral.js"></script>
+  <script src="exams/hip_ap.js"></script>
+  <script src="exams/cspine.js"></script>
+  <script src="exams/skull.js"></script>
+  <script src="exams/sinus.js"></script>
+  <script src="exams/long_leg.js"></script>
+  <script src="exams/standing_knee.js"></script>
+  <script src="standing-knee-model.js"></script>
+  <script src="exams/knee_lateral.js"></script>
+  <script src="data/ankle_anatomy.js"></script>
+  <script src="exams/ankle.js"></script>
+  <script src="exams/ankle_ap.js"></script>
+  <script src="exams/ankle_mortise.js"></script>
+  <script src="exams/ankle_lateral.js"></script>
+  <script src="data/foot_anatomy.js"></script>
+  <script src="exams/foot.js"></script>
+  <script src="exams/foot_ap.js"></script>
+  <script src="exams/foot_oblique.js"></script>
+  <script src="exams/flat_foot_lateral.js"></script>
+  <script src="projection-model.js"></script>
+  <script src="exams/elbow.js"></script>
+  <script src="exams/lspine.js"></script>
+  <script src="exams/abdomen_lld.js"></script>
+  <script src="exams/tspine.js"></script>
+  <script src="exams/calcaneus.js"></script>
+  <script src="exams/coccyx.js"></script>
+  <script src="exams/ribs.js"></script>
+  <script src="exams/finger.js"></script>
+  <script src="exams/pelvis_ap.js"></script>
+  <script src="data/hand_anatomy.js"></script>
+  <script src="data/wrist_anatomy.js"></script>
+  <script src="exams/wrist.js"></script>
+  <script src="exams/hand.js"></script>
+  <script src="data/rightWrist_anatomy.js"></script>
+  <script src="exams/wrist_deviation.js"></script>
+  <script src="exams/shoulder_rotation.js"></script>
+  <script src="exams/elbow_ap.js"></script>
+  <script src="exams/elbow_lateral.js"></script>
+  <script src="exams/long_arm.js"></script>
+  <script src="exams/forearm_ap.js"></script>
+  <script src="exams/forearm_lateral.js"></script>
+  <script src="exams/humerus_ap.js"></script>
+  <script src="exams/humerus_lateral.js"></script>
+  <script src="arm-moves.js"></script>
+  <script src="long-arm.js"></script>
+  <script src="knee-model.js"></script>
+  <script src="lspine-model.js"></script>
+  <script src="decubitus-model.js"></script>
+  <script src="tspine-model.js"></script>
+  <script src="calcaneus-model.js"></script>
+  <script src="coccyx-model.js"></script>
+  <script src="ribs-model.js"></script>
+  <script src="finger-model.js"></script>
+  <script src="cspine-model.js"></script>
+  <script src="skull-model.js"></script>
+  <script src="leg-model.js"></script>
+  <script src="chest-model.js"></script>
+  <script src="app.js"></script>
+
+  <!-- Tiny inline bridge for Three.js from offline importmap -->
+  <script type="module">
+    try {
+      const [THREE, { GLTFLoader }, { OrbitControls }] = await Promise.all([
+        import('three'), import('loader'), import('orbit'),
+      ]);
+      await window.XrayApp.boot({ THREE, GLTFLoader, OrbitControls });
+    } catch {
+      window.XrayApp.boot(null);
+    }
+  </script>
+</body>
+</html>

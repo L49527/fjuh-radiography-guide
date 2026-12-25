@@ -31,7 +31,7 @@ window.XrayApp.createStandingKnee = function({T,scene,decodeBase64,renderModel})
       g.setIndex(new T.BufferAttribute(new Uint16Array(buf,offset,k),1));
       offset+=2*k;
       g.computeVertexNormals();
-      const m=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.74}));
+      const m=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.72}));
       m.name=name;
       root.add(m);
       bones[key]=m;

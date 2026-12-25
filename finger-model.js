@@ -39,7 +39,7 @@
         for(let j=0;j<n;j+=3){pos[j]=raw[j]*.0001;pos[j+1]=-raw[j+2]*.0001;pos[j+2]=raw[j+1]*.0001}
         const g=new T.BufferGeometry();
         g.setAttribute('position',new T.BufferAttribute(pos,3));g.setIndex(new T.BufferAttribute(faces,1));g.computeVertexNormals();
-        const mesh=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.7}));
+        const mesh=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.72}));
         mesh.name=kind;mesh.matrixAutoUpdate=false;hand.add(mesh);
         bones.push(byKind[kind]={mesh,kind,pos,digit:0,level:-1,q:new Q(),p:new V()});
       }

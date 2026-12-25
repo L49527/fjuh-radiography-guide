@@ -5,7 +5,7 @@
     const RAD=Math.PI/180,V=T.Vector3,PLATE=-.19,CUT=-.025,TILT=14,LEAN=9;
     const root=new T.Group(),body=new T.Group(),bones=[],svg=document.getElementById('thoracicLabels');
     scene.add(root);root.add(body);root.visible=false;body.rotation.order='XYZ';
-    const solid=(g,color,opacity=1)=>new T.Mesh(g,new T.MeshStandardMaterial({color,roughness:.74,transparent:opacity<1,opacity,depthWrite:opacity===1}));
+    const solid=(g,color,opacity=1)=>new T.Mesh(g,new T.MeshStandardMaterial({color,roughness:.72,transparent:opacity<1,opacity,depthWrite:opacity===1}));
     const frame=color=>new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(1,1,.002)),new T.LineBasicMaterial({color}));
     const table=solid(new T.BoxGeometry(.46,1.5,.012),0x599eb9,.16),field=frame(0x5bdfda),chamber=solid(new T.BoxGeometry(.034,.05,.004),0xffb540,.85);
     const wedge=solid(new T.BoxGeometry(.075,.13,1),0x43c9ba,.38),bolster=solid(new T.CylinderGeometry(.055,.055,.34,28),0x43c9ba,.6);

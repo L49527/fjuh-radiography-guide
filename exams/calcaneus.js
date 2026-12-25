@@ -95,7 +95,7 @@
      '前方要含第五蹠骨基底，上方要含踝關節。後方要看得到足跟皮膚緣與跟腱區。',
      '缺後方，照野往足跟側移。缺前方，照野往足尖側移。','修正方向由放射師確認。有的來源只要求到前方跗骨，本教材採較完整的範圍。',
      [['跟骨和踝關節都要拍到。','前方要到第五蹠骨基底。'],'足跟切掉了，照野往後移。','第五蹠骨基底切掉了，往前移。'],
-     'ankle+heel skin mt5',{view:'front',move:'forward',fault:'足跟切掉 → 往後移',pass:'前後都在照野內',move2:'backward',fault2:'第五蹠骨基底切掉 → 往前移',motionSec:.9,field:1,focus:'calcaneus talus metatarsal5',tags:[['跟骨粗隆','heel'],['第五蹠骨基底','mt5base'],['內踝','medial']]}],
+     'ankle+heel skin mt5',{view:'front',move:'forward',fault:'足跟切掉 → 往後移',pass:'前後都在照野內',move2:'backward',fault2:'第五蹠骨基底切掉 → 往前移',motionSec:.65,field:1,focus:'calcaneus talus metatarsal5',tags:[['跟骨粗隆','heel'],['第五蹠骨基底','mt5base'],['內踝','medial']]}],
     ['距跟關節與跗骨竇','關節縫看得到嗎？',
      '跗骨竇在距骨和跟骨中間的前段，後面的斜縫是距跟關節。兩個都要看得到。',
      '看不到時，先查旋轉，再查膝部高低。','',
@@ -162,7 +162,7 @@
       note:extra,focus:o.focus.split(' ').map(k=>k.replace('_',' ')),
       marks:marks.split(' ').map(k=>k.split('+').map(n=>points[j][n])),
       scene:j?'lateral':'axial',posture:o.lie?'右足側臥骨模':posture,layer:50,mode:o.fault?'criteria':'inspect',
-      group:['setup','bones','review'][Math.floor(i/4)],motionSec:o.motionSec||(o.move?1.2:undefined),
+      group:['setup','bones','review'][Math.floor(i/4)],motionSec:o.motionSec||({calcaneus_axial_05:1.07,calcaneus_axial_07:1.04,calcaneus_lateral_06:0.79,calcaneus_lateral_07:0.94}[id+'_'+String(i+1).padStart(2,'0')])||(o.move?1.2:undefined),
       from:'觀察',to:'核對',label:'觀察順序',key:name,left:posture+' · 未配準',
       draftSeconds:Math.ceil(lines.flat().join('').length/4)+2,refs:own[j]
     }));

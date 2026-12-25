@@ -94,7 +94,7 @@ window.XraySubtitles = {
     },
     "field": {
       "audio": "audio/chest_pa/field.mp3",
-      "duration": 16.687,
+      "duration": 16.826,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -119,19 +119,19 @@ window.XraySubtitles = {
         },
         {
           "start": 8.344,
-          "end": 10.65,
+          "end": 10.787,
           "phase": "fix",
-          "text": "接收器的高度，也要一起調。"
+          "text": "接收器的高度，也要一起調整。"
         },
         {
-          "start": 10.97,
-          "end": 13.311,
+          "start": 11.107,
+          "end": 13.448,
           "phase": "pass",
           "text": "兩邊肋膈角，都要收進來。"
         },
         {
-          "start": 13.631,
-          "end": 16.237,
+          "start": 13.768,
+          "end": 16.374,
           "phase": "pass",
           "text": "其他用不到的範圍，就別多照。"
         }
@@ -711,7 +711,7 @@ window.XraySubtitles = {
     },
     "lat_field": {
       "audio": "audio/chest_lateral/lat_field.mp3",
-      "duration": 14.503,
+      "duration": 14.698,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -736,19 +736,19 @@ window.XraySubtitles = {
         },
         {
           "start": 8.005,
-          "end": 9.991,
+          "end": 10.186,
           "phase": "fix",
-          "text": "往下調，把它收進來。"
+          "text": "往下調整，把它收進來。"
         },
         {
-          "start": 10.311,
-          "end": 11.594,
+          "start": 10.506,
+          "end": 11.79,
           "phase": "pass",
           "text": "再看一次全片。"
         },
         {
-          "start": 11.914,
-          "end": 14.053,
+          "start": 12.11,
+          "end": 14.248,
           "phase": "pass",
           "text": "肺尖和胸骨，也要完整。"
         }
@@ -3262,7 +3262,7 @@ window.XraySubtitles = {
     },
     "kap_space": {
       "audio": "audio/knee_ap/kap_space.mp3",
-      "duration": 26.441,
+      "duration": 26.793,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -3299,21 +3299,21 @@ window.XraySubtitles = {
         },
         {
           "start": 16.208,
-          "end": 19.296,
+          "end": 19.469,
           "phase": "fix",
-          "text": "射束往足側調，讓前後緣疊回來。"
+          "text": "射束往足側調整，讓前後緣疊回來。"
         },
         {
-          "start": 19.616,
-          "end": 22.58,
+          "start": 19.789,
+          "end": 22.753,
           "phase": "pass",
           "text": "離平台比較近，是射束太偏足側。"
         },
         {
-          "start": 22.9,
-          "end": 25.991,
+          "start": 23.073,
+          "end": 26.343,
           "phase": "pass",
-          "text": "射束往頭側調，讓前後緣疊回來。"
+          "text": "射束往頭側調整，讓前後緣疊回來。"
         }
       ]
     },
@@ -3638,7 +3638,7 @@ window.XraySubtitles = {
     },
     "klat_distal": {
       "audio": "audio/knee_lateral/klat_distal.mp3",
-      "duration": 11.091,
+      "duration": 11.453,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -3657,17 +3657,17 @@ window.XraySubtitles = {
         },
         {
           "start": 5.241,
-          "end": 7.772,
+          "end": 7.95,
           "actionStart": 6.428,
           "phase": "fix",
-          "text": "內髁偏低，射束往頭側調。"
+          "text": "內髁偏低，射束往頭側調整。"
         },
         {
-          "start": 8.092,
-          "end": 10.641,
-          "actionStart": 9.304,
+          "start": 8.27,
+          "end": 11.003,
+          "actionStart": 9.482,
           "phase": "pass",
-          "text": "內髁偏高，射束往足側調。"
+          "text": "內髁偏高，射束往足側調整。"
         }
       ]
     },
@@ -4544,7 +4544,7 @@ window.XraySubtitles = {
     },
     "elat_motion": {
       "audio": "audio/elbow_lateral/elat_motion.mp3",
-      "duration": 11.104,
+      "duration": 10.474,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -4563,9 +4563,9 @@ window.XraySubtitles = {
         },
         {
           "start": 6.719,
-          "end": 10.654,
+          "end": 10.024,
           "phase": "pass",
-          "text": "再看關節，多條清晰的弧線可能來自骨骼重疊。"
+          "text": "再看關節，多條弧線可能是骨骼重疊。"
         }
       ]
     },
@@ -4936,7 +4936,7 @@ window.XraySubtitles = {
     },
     "hua_trauma": {
       "audio": "audio/humerus_ap/hua_trauma.mp3",
-      "duration": 12.997,
+      "duration": 13.169,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -4961,13 +4961,13 @@ window.XraySubtitles = {
         },
         {
           "start": 7.305,
-          "end": 10.21,
+          "end": 10.381,
           "phase": "pass",
-          "text": "維持原本姿勢，改調板子或射束。"
+          "text": "維持原本姿勢，改調整板子或射束。"
         },
         {
-          "start": 10.53,
-          "end": 12.547,
+          "start": 10.701,
+          "end": 12.719,
           "phase": "pass",
           "text": "肩和肘，一樣要入片。"
         }
@@ -7315,7 +7315,7 @@ window.XraySubtitles = {
     },
     "wud_12": {
       "audio": "audio/wrist_ulnar_deviation/wud_12.mp3",
-      "duration": 8.919,
+      "duration": 8.184,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -7334,9 +7334,9 @@ window.XraySubtitles = {
         },
         {
           "start": 4.589,
-          "end": 8.469,
+          "end": 7.733,
           "phase": "pass",
-          "text": "本例尺偏時舟月間隙較寬，不能當成正常標準。"
+          "text": "本例舟月間隙較寬，不能當正常標準。"
         }
       ]
     }
@@ -7647,7 +7647,7 @@ window.XraySubtitles = {
     },
     "wrd_12": {
       "audio": "audio/wrist_radial_deviation/wrd_12.mp3",
-      "duration": 8.918,
+      "duration": 7.958,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -7660,15 +7660,15 @@ window.XraySubtitles = {
         },
         {
           "start": 2.667,
-          "end": 4.38,
+          "end": 4.381,
           "phase": "fix",
           "text": "再以月狀骨為定位點。"
         },
         {
-          "start": 4.7,
-          "end": 8.468,
+          "start": 4.701,
+          "end": 7.508,
           "phase": "pass",
-          "text": "本例有動態舟月不穩，不能只憑單張片下結論。"
+          "text": "本例有舟月不穩，別只看單張片。"
         }
       ]
     }
@@ -12408,7 +12408,7 @@ window.XraySubtitles = {
   "cspine_lat": {
     "cspine_lat_upper": {
       "audio": "audio/cspine_lat/cspine_lat_upper.mp3",
-      "duration": 9.403,
+      "duration": 9.603,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -12427,9 +12427,9 @@ window.XraySubtitles = {
         },
         {
           "start": 6.367,
-          "end": 8.953,
+          "end": 9.153,
           "phase": "pass",
-          "text": "外傷先別動，等醫師看過再調。"
+          "text": "外傷先別動，等醫師看過再調整。"
         }
       ]
     },
@@ -13710,7 +13710,7 @@ window.XraySubtitles = {
     },
     "cspine_obl_skull": {
       "audio": "audio/cspine_obl/cspine_obl_skull.mp3",
-      "duration": 8.786,
+      "duration": 8.969,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -13729,9 +13729,9 @@ window.XraySubtitles = {
         },
         {
           "start": 6.018,
-          "end": 8.336,
+          "end": 8.519,
           "phase": "pass",
-          "text": "把頭轉到側面，再調下巴。"
+          "text": "把頭轉到側面，再調整下巴。"
         }
       ]
     },
@@ -14838,7 +14838,7 @@ window.XraySubtitles = {
     },
     "skull_pa_beam": {
       "audio": "audio/skull_pa/skull_pa_beam.mp3",
-      "duration": 17.626,
+      "duration": 17.979,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -14863,21 +14863,21 @@ window.XraySubtitles = {
         },
         {
           "start": 9.343,
-          "end": 11.567,
+          "end": 11.746,
           "phase": "fix",
-          "text": "減少尾側角，調回零度。"
+          "text": "減少尾側角，調整回零度。"
         },
         {
-          "start": 11.887,
-          "end": 14.64,
+          "start": 12.066,
+          "end": 14.819,
           "phase": "pass",
           "text": "岩骨嵴太高，是射束太偏頭側。"
         },
         {
-          "start": 14.96,
-          "end": 17.176,
+          "start": 15.139,
+          "end": 17.529,
           "phase": "pass",
-          "text": "減少頭側角，調回零度。"
+          "text": "減少頭側角，調整回零度。"
         }
       ]
     },
@@ -15296,44 +15296,44 @@ window.XraySubtitles = {
     },
     "skull_lateral_tell": {
       "audio": "audio/skull_lateral/skull_lateral_tell.mp3",
-      "duration": 15.41,
+      "duration": 15.572,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 2.617,
+          "end": 2.779,
           "phase": "bad",
-          "text": "左右沒有重疊，先別急著調。"
+          "text": "左右沒有重疊，先別急著調整。"
         },
         {
-          "start": 2.937,
-          "end": 4.975,
+          "start": 3.099,
+          "end": 5.137,
           "phase": "bad",
           "text": "先看是往哪個方向分開。"
         },
         {
-          "start": 5.295,
-          "end": 7.246,
+          "start": 5.457,
+          "end": 7.408,
           "phase": "fix",
           "text": "前後分開，是旋轉。"
         },
         {
-          "start": 7.566,
-          "end": 10.005,
+          "start": 7.728,
+          "end": 10.167,
           "phase": "fix",
           "text": "把臉轉正，轉到前後重疊。"
         },
         {
-          "start": 10.325,
-          "end": 12.251,
+          "start": 10.487,
+          "end": 12.413,
           "phase": "pass",
           "text": "上下分開，是側傾。"
         },
         {
-          "start": 12.571,
-          "end": 14.96,
+          "start": 12.733,
+          "end": 15.122,
           "phase": "pass",
           "text": "把頭扶正，扶到上下重疊。"
         }
@@ -16682,44 +16682,44 @@ window.XraySubtitles = {
     },
     "sinus_lateral_tell": {
       "audio": "audio/sinus_lateral/sinus_lateral_tell.mp3",
-      "duration": 15.41,
+      "duration": 15.572,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 2.617,
+          "end": 2.779,
           "phase": "bad",
-          "text": "左右沒有重疊，先別急著調。"
+          "text": "左右沒有重疊，先別急著調整。"
         },
         {
-          "start": 2.937,
-          "end": 4.975,
+          "start": 3.099,
+          "end": 5.137,
           "phase": "bad",
           "text": "先看是往哪個方向分開。"
         },
         {
-          "start": 5.295,
-          "end": 7.246,
+          "start": 5.457,
+          "end": 7.408,
           "phase": "fix",
           "text": "前後分開，是旋轉。"
         },
         {
-          "start": 7.566,
-          "end": 10.005,
+          "start": 7.728,
+          "end": 10.167,
           "phase": "fix",
           "text": "把臉轉正，轉到前後重疊。"
         },
         {
-          "start": 10.325,
-          "end": 12.251,
+          "start": 10.487,
+          "end": 12.413,
           "phase": "pass",
           "text": "上下分開，是側傾。"
         },
         {
-          "start": 12.571,
-          "end": 14.96,
+          "start": 12.733,
+          "end": 15.122,
           "phase": "pass",
           "text": "把頭扶正，扶到上下重疊。"
         }
@@ -17175,7 +17175,7 @@ window.XraySubtitles = {
     },
     "lspine_ap_10": {
       "audio": "audio/lspine_ap/lspine_ap_10.mp3",
-      "duration": 8.917,
+      "duration": 9.376,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.36,
@@ -17188,17 +17188,17 @@ window.XraySubtitles = {
         },
         {
           "start": 2.886,
-          "end": 5.625,
+          "end": 5.841,
           "actionStart": 4.642,
           "phase": "fix",
-          "text": "射束偏向頭側，調回垂直。"
+          "text": "射束偏向頭側，調整回垂直。"
         },
         {
-          "start": 5.985,
-          "end": 8.467,
-          "actionStart": 7.346,
+          "start": 6.201,
+          "end": 8.926,
+          "actionStart": 7.562,
           "phase": "pass",
-          "text": "偏向足側，也調回垂直。"
+          "text": "偏向足側，也調整回垂直。"
         }
       ]
     },
@@ -17521,7 +17521,7 @@ window.XraySubtitles = {
     },
     "lspine_lat_10": {
       "audio": "audio/lspine_lat/lspine_lat_10.mp3",
-      "duration": 8.823,
+      "duration": 9.066,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.36,
@@ -17541,10 +17541,10 @@ window.XraySubtitles = {
         },
         {
           "start": 5.891,
-          "end": 8.373,
+          "end": 8.616,
           "actionStart": 7.252,
           "phase": "pass",
-          "text": "偏向足側，也調回垂直。"
+          "text": "偏向足側，也調整回垂直。"
         }
       ]
     },
@@ -18386,7 +18386,7 @@ window.XraySubtitles = {
     },
     "lspine_rpo_04": {
       "audio": "audio/lspine_rpo/lspine_rpo_04.mp3",
-      "duration": 9.057,
+      "duration": 9.272,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.36,
@@ -18399,15 +18399,15 @@ window.XraySubtitles = {
         },
         {
           "start": 2.86,
-          "end": 5.599,
-          "actionStart": 4.615,
+          "end": 5.814,
+          "actionStart": 4.616,
           "phase": "fix",
-          "text": "射束偏向頭側，調回垂直。"
+          "text": "射束偏向頭側，調整回垂直。"
         },
         {
-          "start": 5.959,
-          "end": 8.607,
-          "actionStart": 7.695,
+          "start": 6.174,
+          "end": 8.822,
+          "actionStart": 7.91,
           "phase": "pass",
           "text": "射束偏向足側，也要回正。"
         }
@@ -18731,7 +18731,7 @@ window.XraySubtitles = {
     },
     "lspine_lpo_04": {
       "audio": "audio/lspine_lpo/lspine_lpo_04.mp3",
-      "duration": 9.056,
+      "duration": 9.271,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.36,
@@ -18744,15 +18744,15 @@ window.XraySubtitles = {
         },
         {
           "start": 2.86,
-          "end": 5.599,
+          "end": 5.814,
           "actionStart": 4.616,
           "phase": "fix",
-          "text": "射束偏向頭側，調回垂直。"
+          "text": "射束偏向頭側，調整回垂直。"
         },
         {
-          "start": 5.959,
-          "end": 8.606,
-          "actionStart": 7.695,
+          "start": 6.174,
+          "end": 8.821,
+          "actionStart": 7.91,
           "phase": "pass",
           "text": "射束偏向足側，也要回正。"
         }
@@ -21747,7 +21747,7 @@ window.XraySubtitles = {
     },
     "flat_foot_lateral_beam": {
       "audio": "audio/flat_foot_lateral/flat_foot_lateral_beam.mp3",
-      "duration": 13.031,
+      "duration": 13.67,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -21766,23 +21766,23 @@ window.XraySubtitles = {
         },
         {
           "start": 4.243,
-          "end": 6.909,
+          "end": 7.115,
           "actionStart": 5.551,
           "phase": "fix",
-          "text": "射束朝上，往下調回水平。"
+          "text": "射束朝上，往下調整回水平。"
         },
         {
-          "start": 7.229,
-          "end": 9.921,
-          "actionStart": 8.539,
+          "start": 7.435,
+          "end": 10.34,
+          "actionStart": 8.746,
           "phase": "pass",
-          "text": "射束朝下，往上調回水平。"
+          "text": "射束朝下，往上調整回水平。"
         },
         {
-          "start": 10.241,
-          "end": 12.581,
+          "start": 10.66,
+          "end": 13.22,
           "phase": "pass",
-          "text": "再調管球高度，對準中心。"
+          "text": "再調整管球高度，對準中心。"
         }
       ]
     },
@@ -22297,7 +22297,7 @@ window.XraySubtitles = {
     },
     "ska_08": {
       "audio": "audio/standing_knee_ap/ska_08.mp3",
-      "duration": 15.624,
+      "duration": 15.993,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.36,
@@ -22322,21 +22322,21 @@ window.XraySubtitles = {
         },
         {
           "start": 8.484,
-          "end": 9.96,
+          "end": 10.15,
           "phase": "fix",
-          "text": "把射束往足側調。"
+          "text": "把射束往足側調整。"
         },
         {
-          "start": 10.32,
-          "end": 13.325,
+          "start": 10.51,
+          "end": 13.516,
           "phase": "pass",
           "text": "腓骨頭離平台太近，射束偏足側。"
         },
         {
-          "start": 13.685,
-          "end": 15.174,
+          "start": 13.876,
+          "end": 15.543,
           "phase": "pass",
-          "text": "把射束往頭側調。"
+          "text": "把射束往頭側調整。"
         }
       ]
     },
@@ -24327,7 +24327,7 @@ window.XraySubtitles = {
     },
     "abdomen_lld_02": {
       "audio": "audio/abdomen_lld/abdomen_lld_02.mp3",
-      "duration": 7.003,
+      "duration": 7.205,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.36,
@@ -24346,9 +24346,9 @@ window.XraySubtitles = {
         },
         {
           "start": 5.198,
-          "end": 6.553,
+          "end": 6.755,
           "phase": "pass",
-          "text": "管球調回水平。"
+          "text": "管球調整回水平。"
         }
       ]
     },
@@ -26511,7 +26511,7 @@ window.XraySubtitles = {
     },
     "thumb_lateral_10": {
       "audio": "audio/thumb_lateral/thumb_lateral_10.mp3",
-      "duration": 7.892,
+      "duration": 8.043,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.36,
@@ -26530,9 +26530,9 @@ window.XraySubtitles = {
         },
         {
           "start": 5.09,
-          "end": 7.442,
+          "end": 7.593,
           "phase": "pass",
-          "text": "整隻手一起調，依院規做。"
+          "text": "整隻手一起調整，依院規做。"
         }
       ]
     },
@@ -27873,7 +27873,7 @@ window.XraySubtitles = {
     },
     "skull_towne_beam": {
       "audio": "audio/skull_towne/skull_towne_beam.mp3",
-      "duration": 16.655,
+      "duration": 17.071,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -27898,52 +27898,52 @@ window.XraySubtitles = {
         },
         {
           "start": 8.746,
-          "end": 11.106,
+          "end": 11.298,
           "phase": "fix",
-          "text": "加大尾側角，調回三十度。"
+          "text": "加大尾側角，調整回三十度。"
         },
         {
-          "start": 11.426,
-          "end": 13.507,
+          "start": 11.618,
+          "end": 13.7,
           "phase": "pass",
           "text": "鞍背太低，是角度太大。"
         },
         {
-          "start": 13.827,
-          "end": 16.205,
+          "start": 14.02,
+          "end": 16.621,
           "phase": "pass",
-          "text": "減少尾側角，調回三十度。"
+          "text": "減少尾側角，調整回三十度。"
         }
       ]
     },
     "skull_towne_stiff": {
       "audio": "audio/skull_towne/skull_towne_stiff.mp3",
-      "duration": 9.852,
+      "duration": 10.058,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 1.847,
+          "end": 1.846,
           "phase": "bad",
           "text": "病人的下巴收不下來。"
         },
         {
-          "start": 2.167,
+          "start": 2.166,
           "end": 3.854,
           "phase": "bad",
           "text": "不要強迫病人低頭。"
         },
         {
           "start": 4.174,
-          "end": 6.346,
+          "end": 6.55,
           "phase": "fix",
-          "text": "頭停在這裡，改調射束。"
+          "text": "頭停在這裡，改調整射束。"
         },
         {
-          "start": 6.666,
-          "end": 9.402,
+          "start": 6.87,
+          "end": 9.607,
           "phase": "pass",
           "text": "加大尾側角，和 OML 夾三十度。"
         }
@@ -28777,7 +28777,7 @@ window.XraySubtitles = {
     },
     "skull_stenvers_beam": {
       "audio": "audio/skull_stenvers/skull_stenvers_beam.mp3",
-      "duration": 16.512,
+      "duration": 16.863,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -28802,21 +28802,21 @@ window.XraySubtitles = {
         },
         {
           "start": 8.543,
-          "end": 10.936,
+          "end": 11.115,
           "phase": "fix",
-          "text": "加大頭側角，調回十二度。"
+          "text": "加大頭側角，調整回十二度。"
         },
         {
-          "start": 11.256,
-          "end": 13.333,
+          "start": 11.435,
+          "end": 13.512,
           "phase": "pass",
           "text": "靠得太近，是角度太大。"
         },
         {
-          "start": 13.653,
-          "end": 16.062,
+          "start": 13.832,
+          "end": 16.413,
           "phase": "pass",
-          "text": "減少頭側角，調回十二度。"
+          "text": "減少頭側角，調整回十二度。"
         }
       ]
     },
@@ -31568,7 +31568,7 @@ window.XraySubtitles = {
     },
     "skull_ap_beam": {
       "audio": "audio/skull_ap/skull_ap_beam.mp3",
-      "duration": 15.89,
+      "duration": 16.243,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -31593,21 +31593,21 @@ window.XraySubtitles = {
         },
         {
           "start": 8.017,
-          "end": 10.233,
+          "end": 10.407,
           "phase": "fix",
-          "text": "減少頭側角，調回零度。"
+          "text": "減少頭側角，調整回零度。"
         },
         {
-          "start": 10.553,
-          "end": 12.895,
+          "start": 10.727,
+          "end": 13.069,
           "phase": "pass",
           "text": "岩骨嵴太高，是太偏尾側。"
         },
         {
-          "start": 13.215,
-          "end": 15.44,
+          "start": 13.389,
+          "end": 15.793,
           "phase": "pass",
-          "text": "減少尾側角，調回零度。"
+          "text": "減少尾側角，調整回零度。"
         }
       ]
     },

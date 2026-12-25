@@ -144,7 +144,7 @@
         from:landmarks[0][0],to:corrections?corrections[2].split(' → ')[0]:landmarks[2][0],
         left:wide?'床側全景 · 髖膝與腰椎連動':view==='side'?'床側觀察 · 固定鏡位看高低':side?'由接收器側看，配合原片前後方向。':'由射束側觀察，模型未與原片配準。',
         animation:({turn:'仰臥 → '+posture,legs:'屈髖屈膝，觀察腰部',bend:'側臥中立 → '+name,curve:'中立 → '+name,under:'後斜不足 → 增加旋轉',over:'後斜過度 → 減少旋轉'})[move],
-        corrections,motionSec:id==='lspine_ap_02'?0.6:(corrections||move)?0.8:undefined,refs:['film','protocol','setup',...(obl?['turn']:bend?['motion']:[]),'range','model']};
+        corrections,motionSec:id==='lspine_ap'&&i===1?0.63:(corrections||move)?0.8:undefined,refs:['film','protocol','setup',...(obl?['turn']:bend?['motion']:[]),'range','model']};
     });
     App.registerExam(id,{id,title:'腰椎'+name,en:'L-Spine '+en,model:'lspine',position:posture,
       filmTitle:'腰椎'+label(key)+' · 同例原圖',filmSrc:src(key),filmWidth:width,filmHeight:height,filmAlt:'Arai 等圖中腰椎'+label(key)+'，保留原方向與標記。',

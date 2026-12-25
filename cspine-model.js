@@ -78,7 +78,7 @@
         geometry.setIndex(new T.BufferAttribute(indices,1));
         geometry.computeVertexNormals();
         geometry.computeBoundingBox();
-        const mesh = new T.Mesh(geometry,new T.MeshStandardMaterial({color:0xf4e8cc,roughness:.76}));
+        const mesh = new T.Mesh(geometry,new T.MeshStandardMaterial({color:0xf4e8cc,roughness:.72}));
         mesh.name = name;
         group.add(mesh);
         bones.push({mesh,anchor:geometry.boundingBox.getCenter(new T.Vector3()),...measure(vertices)});

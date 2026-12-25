@@ -127,7 +127,7 @@
   const order = ['position','standard','anatomy','review'];
   const standardTopics = standards.map(([key,name,en,marks,view,motionView,question,check,action,note,lines,corrections,refs,from,to]) => ({
     id:'hlat_'+key,name,en,marks,question,check,action,note,lines,refs,view,motionView,
-    group:'standard',layer:70,mode:'criteria',motionSec:key.startsWith('frog') ? 1.1 : 1.6,motionFirst:key === 'choose',focus:['all','all','all'],label:'修正步驟',
+    group:'standard',layer:70,mode:'criteria',motionSec:({frog_abd:0.91,cross_leg:1.12})[key] || (key.startsWith('frog') ? 1.1 : 1.6),motionFirst:key === 'choose',focus:['all','all','all'],label:'修正步驟',
     from:from || corrections[1].split(' → ')[0],to:to || corrections[2].split(' → ')[0],
     key:marks.filter((k,i)=>marks.indexOf(k)===i).map(k=>landmarks[k][0]).join(' → '),
     left:key==='choose'?'骨模示範腿打開和不動。':'骨模會從偏差轉回標準。',...(corrections && {corrections}),

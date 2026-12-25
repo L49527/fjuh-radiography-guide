@@ -385,7 +385,7 @@
       roi:list.map(m => place(m)),roiLandmarks:list.map(([,x,y,tx,ty]) => [x,y,tx,ty]),
       left:'左窗放大右側引線指向的地標。',
       ...(far && {film:'other'}),
-      ...(corrections || ends ? {motionSec:1.6} : {mode:'inspect'}),
+      ...(corrections || ends ? {motionSec:({femur_ap_hip:1.44,femur_ap_whole:0.9,femur_lateral_patella:1.2,femur_lateral_trauma:1.44,leg_lateral_supine:1.44})[key] || 1.6} : {mode:'inspect'}),
       ...(corrections && {corrections,from:corrections[1].split(' → ')[0],to:corrections[2].split(' → ')[0]}),
       ...(ends && {from:ends[0],to:ends[1]}),
       ...(!corrections && !ends && {from:'第一個地標',to:'最後一個地標'}),

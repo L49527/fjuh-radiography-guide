@@ -59,7 +59,7 @@
         geometry.setAttribute('position',new T.BufferAttribute(xyz,3));
         geometry.setIndex(new T.BufferAttribute(index,1));
         geometry.computeVertexNormals();
-        const mesh = new T.Mesh(geometry,new T.MeshStandardMaterial({color:colors[kind],roughness:.76}));
+        const mesh = new T.Mesh(geometry,new T.MeshStandardMaterial({color:colors[kind],roughness:.72}));
         mesh.name = name;
         group.add(mesh);
         if (kind === 'spine') bones.push({mesh,name:['C1','C2','C3','C4','C5','C6','C7','T1'][bones.length],...measure(points)});

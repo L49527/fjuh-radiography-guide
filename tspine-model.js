@@ -20,7 +20,7 @@
         const g=new T.BufferGeometry();
         g.setAttribute('position',new T.BufferAttribute(pos,3));g.setIndex(new T.BufferAttribute(faces,1));
         g.computeVertexNormals();g.computeBoundingBox();
-        const mesh=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.78}));mesh.name=name;body.add(mesh);
+        const mesh=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.72}));mesh.name=name;body.add(mesh);
         const center=g.boundingBox.getCenter(new T.Vector3());center.z=g.boundingBox.max.z-.014;
         bones.push({mesh,center,rib:kind==='ribs',level:kind==='ribs'?1+Math.floor((bones.length-14)/2):bones.length});
       }

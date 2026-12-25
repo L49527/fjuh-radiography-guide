@@ -285,7 +285,7 @@
       note:note+(note.includes('放射師確認')?'':'待放射師審訂。'),digit:o.digit||digit,pose:{...base,...o.pose},poseName:hand+' · '+poseName,
       tags:(o.tags||'').split(' ').filter(Boolean),layer:50,mode:o.fault&&!o.neutral?'criteria':'inspect',
       marks:marks.split(' ').map(k=>[points[o.film||main][k]]),
-      group:['criteria','digits','review'][+(i>4)+(i>8)],motionSec:o.poseFrom?1.3:undefined,
+      group:['criteria','digits','review'][+(i>4)+(i>8)],motionSec:o.poseFrom?({thumb_ap_05:1.17,thumb_oblique_05:1.17,thumb_lateral_05:1.17}[id+'_'+String(i+1).padStart(2,'0')]||1.3):undefined,
       from:o.fault&&!o.neutral?'偏差':'觀察',to:o.fault&&!o.neutral?'標準':'核對',label:'觀察順序',key:name,left:hand+'骨模 · 未配準',
       badLabel:o.fault&&!o.neutral?o.fault.split(' → ')[0]:undefined,passLabel:o.pass,
       draftSeconds:Math.ceil(lines.flat().join('').length/4)+2,refs:[...keys,films[o.film||main][4]]

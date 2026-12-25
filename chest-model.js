@@ -275,7 +275,7 @@
         g.computeBoundingBox();
         const mat = new T.MeshStandardMaterial({
           color: colors[kind],
-          roughness: 0.74,
+          roughness: 0.72,
           side: T.FrontSide,
           transparent: true,
           depthWrite: false,

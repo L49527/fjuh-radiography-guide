@@ -187,8 +187,8 @@
     cspine_obl_over:{view:'rpo',motionView:'頸椎骨模 · 沿射束方向看',from:'轉太多',to:'退回目標斜位'},
     cspine_obl_rotation:{view:'rpo',motionView:'頸椎骨模 · 沿射束方向看',corrections:turnFaults},
   };
-  for (const m of Object.values(motions)) {
-    m.motionSec = 1.6;
+  for (const [k,m] of Object.entries(motions)) {
+    m.motionSec = ({cspine_ap_beam:1.42,cspine_lat_tilt:1.33,cspine_flex_safety:1.24,cspine_ext_safety:1.24})[k] || 1.6;
     m.label = '修正步驟';
     if (!m.corrections) continue;
     [m.from,m.to] = m.corrections.slice(1).map(text => text.split(' → ')[0]);

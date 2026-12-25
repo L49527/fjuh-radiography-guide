@@ -4,6 +4,7 @@
 
 ## 專案
 
+- **2026-12-25（全站稽核修正）**　依五組唯讀查核結果修正：調整 38 處 `motionSec`、將骨材 `roughness` 對齊 `0.72`、[LICENSES.md](LICENSES.md) 補齊缺漏尺寸與 SHA-256；配音破音字與邊界長句重錄 24 課 25 章 35 句（32 句「調 → 調整」、3 句邊界長句精簡；總時長 `10483.566 s`，句數維持 4038）；並將 [finger.md](docs/exams/finger.md) 的 `finger_pa`／`finger_oblique`／`finger_lateral` 升級為 `## <exam_id>`、修正 [MANUAL.md](MANUAL.md) 4 處連結顯示文字多餘 `../`、更新 [README.md](README.md) 跨層連結筆數（179 → 207）。
 - **2026-12-25（膝 AP、膝側位、股骨 AP 拆句重錄）**　語音體檢發現 13 句的句中停頓超過 0.6 秒。相關 10 章拆句後重錄，共 47 句，文字沒有改。全站現為 990 章、4038 句。
 - **2026-12-25（鼻骨側位：左側貼片）**　使用者 2026-12-25 回覆「左側貼片」，`nasal_lateral` 第 01 章與體位文字改成左側貼片。旁白、引線和 3D 沒有改。
 - **2026-12-25（新課程：乳突 Schuller、頸部軟組織 AP 與側位，同日定稿）**　新增 `mastoid_schuller`、`neck_soft_ap`、`neck_soft_lateral` 各 12 章，補齊[頭部常規](docs/exams/head_routine.md)的缺課。教材在 [mastoid.js](exams/mastoid.js) 和 [neck.js](exams/neck.js)，10 章 3D 修正動態在 [skull-side.js](skull-side.js) 和 [skull-neck.js](skull-neck.js)。頸部另外打包 13 個網格，只有這兩課會載入。標準、題目與原片依使用者 2026-12-25 的確認製作。引線、3D 方向與配音稿共 149 句依使用者同日的確認製作。目錄現為 82 項，全站 990 章、4025 句。

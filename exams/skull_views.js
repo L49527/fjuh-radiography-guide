@@ -284,7 +284,7 @@
       roiLandmarks:list.map(([,,,tx,ty]) => [tx,ty]),
       left:paired ? '左窗放大另一張片的相同地標。' : '左窗放大右側引線指向的地標。',
       ...(paired && {pairRoi:keys.map(key => pairs[exam][key])}),
-      ...(corrections || ends ? {motionSec:({skull_stenvers_tell:1,skull_stenvers_rotation:0.9,skull_stenvers_chin:1.1,skull_towne_oml:1.05,skull_smv_ioml:1.05})[id] || 1.6} : {mode:'inspect'}),
+      ...(corrections || ends ? {motionSec:({skull_stenvers_tell:1,skull_stenvers_rotation:0.9,skull_stenvers_chin:1.1,skull_towne_oml:1.05,skull_smv_ioml:1.05,skull_smv_tilt:1.32})[id] || 1.6} : {mode:'inspect'}),
       ...(corrections && {corrections,from:corrections[1].split(' → ')[0],to:corrections[2].split(' → ')[0]}),
       ...(ends && {from:ends[0],to:ends[1]}),
       motionView:'頭骨模型 · '+({side:'從側面看',high:'從上往下看',back:'從背後看'}[view] || '從射束方向看'),

@@ -102,13 +102,13 @@ CDC / Phyllis Q. Edwards，1966 年。兩張影像均由美國 CDC Public Health
 
 ## 介面素材（院徽與部位圖）
 
-- `assets/fjuh.png`：輔大醫院院徽。**待補**：院徽對外使用的院內規定。
-- `assets/body_atlas_clean.png`：首頁部位導覽圖（`index.html` 使用）。**待補**：原始來源連結與授權說明。
-- `assets/body_atlas.jpg`：外層 `index.html` 的部位導覽圖仍在使用，不可刪除。**待補**：來源與授權。
+- `assets/fjuh.png`：輔大醫院院徽 · 512 × 512 · SHA-256 `270098fd7801001cee777c89316389bbb34ad1517906e196ff302fbd9991c187`。**待補**：院徽對外使用的院內規定。
+- `assets/body_atlas_clean.png`：首頁部位導覽圖（`index.html` 使用）· 864 × 1152 · SHA-256 `dda6caa533c130dfe5e38d0d26c089afd5f383cface2f864feabad2254ad16b4`。**待補**：原始來源連結與授權說明。
+- `assets/body_atlas.jpg`：外層 `index.html` 的部位導覽圖仍在使用，不可刪除 · 864 × 1152 · SHA-256 `f89a2b84014c2f3cd99c2adcc2a2eba88442e03303a0f50f3c4471d3b1c07a0a`。**待補**：來源與授權。
 
 ## 成人左肘 · 2026-12-21
 
-Mikael Häggström, M.D. 於 2017-10-29 公開同一人的左肘 [AP](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_anteroposterior_projection.jpg)（`assets/elbow_ap_film.jpg`，849 × 1138）與[側位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg)（`assets/elbow_lateral_film.jpg`，1086 × 1103），兩者均為 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。保留 JPEG 全幅及原始方向，疊圖、截切及模糊只在畫布繪製。兩檔 SHA-256 固定於 [打包工具](tools/bundle_site_films.cjs)。側位沒有清楚側標，依來源確認左側。
+Mikael Häggström, M.D. 於 2017-10-29 公開同一人的左肘 [AP](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_anteroposterior_projection.jpg)（`assets/elbow_ap_film.jpg`，849 × 1138，SHA-256 `89cd1ca067ecfc2bf52f7b015b563043938b7801194df6cb993279ffae9dee38`）與[側位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg)（`assets/elbow_lateral_film.jpg`，1086 × 1103，SHA-256 `00f9e12ee716e59c709bd6beaf1a91ba52c6ea315394256979b65e40e7b35b63`），兩者均為 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。保留 JPEG 全幅及原始方向，疊圖、截切及模糊只在畫布繪製。兩檔 SHA-256 同步固定於 [打包工具](tools/bundle_site_films.cjs)。側位沒有清楚側標，依來源確認左側。
 
 [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html), © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。採既有 v4.0 OBJ 99% 簡化包的左肱骨 FJ3262、橈骨 FJ3277、尺骨 FJ3286，量化至 0.1 mm，轉換座標系、縮放、分色、加註骨名。維持來源姿勢，不與病例配準。
 
@@ -123,64 +123,64 @@ Mikael Häggström, M.D. 於 2017-10-29 公開同一人的左肘 [AP](https://co
 
 ## 左腕 PA 與側位
 
-Mikael Häggström 於 Wikimedia Commons 公開的同一成人左腕 [正位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection.jpg)（`assets/wrist_pa_film.jpg`）與 [側位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection.jpg)（`assets/wrist_lateral_film.jpg`），均為 CC0 1.0。兩張 JPEG 保留原方向與原尺寸，圈示及放大窗由網頁另繪。雜湊見 tools/bundle_site_films.cjs。
+Mikael Häggström 於 Wikimedia Commons 公開的同一成人左腕 [正位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection.jpg)（`assets/wrist_pa_film.jpg`，690 × 2122，SHA-256 `74b612b1c562c91bfcc375139f1af0c37ceafbcf6ed07fa3497920eb101b4324`）與 [側位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection.jpg)（`assets/wrist_lateral_film.jpg`，559 × 1756，SHA-256 `41350729d8c3f1bb7c680dce7cba58152cfc6cb4b1c65d38a7bbacad3c594dc0`），均為 CC0 1.0。兩張 JPEG 保留原方向與原尺寸，圈示及放大窗由網頁另繪。雜湊同步見 tools/bundle_site_films.cjs。
 
 BodyParts3D, © The Database Center for Life Science, [CC BY 4.0](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)。tools/bundle_bones.py（`wrist`）選取 15 個左側骨面並量化，顏色和標籤由網頁加入。
 
 ## 右腕尺偏、橈偏
 
-Mikael Häggström, M.D. [X-ray of dynamic scapholunate instability](https://commons.wikimedia.org/wiki/File:X-ray_of_dynamic_scapholunate_instability.jpg)（`assets/wrist_deviation_film.jpg`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。原圖 847 × 690，網站載入後按原始左右兩窗分開顯示，未翻轉。左窗 x=0–428 為尺偏，右窗 x=434–846 為橈偏。原圖雜湊見 tools/bundle_site_films.cjs。
+Mikael Häggström, M.D. [X-ray of dynamic scapholunate instability](https://commons.wikimedia.org/wiki/File:X-ray_of_dynamic_scapholunate_instability.jpg)（`assets/wrist_deviation_film.jpg`，SHA-256 `61e4ed9f3d822ea9b7babecf5b580baf96b7bb8006c52a4d94b50438bfc30a67`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。原圖 847 × 690，網站載入後按原始左右兩窗分開顯示，未翻轉。左窗 x=0–428 為尺偏，右窗 x=434–846 為橈偏。原圖雜湊同步見 tools/bundle_site_films.cjs。
 
 BodyParts3D, © The Database Center for Life Science, [CC BY 4.0](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)。tools/bundle_bones.py（`right_wrist`）自右側原始網格選取 15 塊骨骼並量化。網站加入顏色、標籤與觀察視角。
 
 ## 肩關節 AP 外旋與內旋
 
-Kadi R, Milants A, Shahabpour M. [Shoulder Anatomy and Normal Variants](https://doi.org/10.5334/jbr-btr.1467), Figure 1 A–B，2017（`assets/shoulder_rotation_film.jpg`），[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。保留期刊圖一原檔，網頁將上排 A（外旋）、B（內旋）分窗，另繪圈示與局部放大，不推定同一個案。骨模沿用原右肩 BodyParts3D。
+Kadi R, Milants A, Shahabpour M. [Shoulder Anatomy and Normal Variants](https://doi.org/10.5334/jbr-btr.1467), Figure 1 A–B，2017（`assets/shoulder_rotation_film.jpg`，640 × 433，SHA-256 `228937c670fca6e16ea28116b83eaf5923f65ead12f8a1f275abe8d78b7131ca`），[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。保留期刊圖一原檔，網頁將上排 A（外旋）、B（內旋）分窗，另繪圈示與局部放大，不推定同一個案。骨模沿用原右肩 BodyParts3D。
 
 ### 新版踝關節 AP／側位
 
-- 底片由 Mikael Häggström 於 2017 年公開，依 CC0 1.0 收錄原始 JPEG。原片方向與全幅保留，教學框與移動示意由網頁另行繪製。[正面](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg)（`assets/ankle_ap_film.jpg`）· [側位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg)（`assets/ankle_lateral_film.jpg`）
+- 底片由 Mikael Häggström 於 2017 年公開，依 CC0 1.0 收錄原始 JPEG。原片方向與全幅保留，教學框與移動示意由網頁另行繪製。[正面](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg)（`assets/ankle_ap_film.jpg`，728 × 1631，SHA-256 `c386843f8d030d49c2d56f4f748dda97286293888bbff15a03fbc245e60a4fac`）· [側位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg)（`assets/ankle_lateral_film.jpg`，932 × 1678，SHA-256 `21fe7a5e39ad71e37593d4b9ef522d844748bfde1ee55128b3db05aaae5336e0`）
 - BodyParts3D, © The Database Center for Life Science, [CC BY 4.0](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)。從第 4 版選取右脛骨、腓骨、距骨及跟骨，保留原座標、量化並在網頁分色與加註。
-- 同一案例的 [Mortise 原始 JPEG](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_15_degrees_internal_rotation.jpg)（`assets/ankle_mortise_film.jpg`）亦由 Mikael Häggström 於 2017 年公開，採 CC0 1.0。來源標示為內旋 15 度，三方向對照保持各張原圖的方向與片幅。
+- 同一案例的 [Mortise 原始 JPEG](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_15_degrees_internal_rotation.jpg)（`assets/ankle_mortise_film.jpg`，775 × 1515，SHA-256 `f613645118488cf4e0c91bc9e280c9552c418101fa8e3c9f66ceda91c7c76e8e`）亦由 Mikael Häggström 於 2017 年公開，採 CC0 1.0。來源標示為內旋 15 度，三方向對照保持各張原圖的方向與片幅。
 
 ### 新版足部 AP 與斜位
 
-- 同一人右足兩張 2017 年影像由 Mikael Häggström 公開，依 CC0 1.0 收錄原始 JPEG。[足背至足底](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg)（`assets/foot_ap_film.jpg`）· [斜位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_oblique_projection.jpg)（`assets/foot_oblique_film.jpg`）
+- 同一人右足兩張 2017 年影像由 Mikael Häggström 公開，依 CC0 1.0 收錄原始 JPEG。[足背至足底](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg)（`assets/foot_ap_film.jpg`，1061 × 2431，SHA-256 `51b2160fe2b827d1e96b63baaf87ee51f892926da1a9ac725ffa86dd1c372801`）· [斜位](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_oblique_projection.jpg)（`assets/foot_oblique_film.jpg`，1077 × 2029，SHA-256 `fad6242e57c74133c4915601d3eb12c1fc6ad0e9a58c38ca8901d24de6c38d56`）
 - BodyParts3D, © The Database Center for Life Science, [CC BY 4.0](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)。從第 4 版選取右足 26 骨，量化座標，於網頁分色並加註。
 
 ## 右髖 AP
 
-- Mikael Häggström, M.D.，[X-ray of a normal hip.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_hip.jpg)（`assets/hip_ap_film.jpg`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。作者註明取得書面出版同意。教學採對側右髖裁片的公開 JPEG 全幅（1263 × 1071），另加網頁標註；無可見側標。
+- Mikael Häggström, M.D.，[X-ray of a normal hip.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_hip.jpg)（`assets/hip_ap_film.jpg`，SHA-256 `c2a06c9fc97eaf8043478cd78dbf31b1585260efb0a3899a372f9168b0c6b013`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。作者註明取得書面出版同意。教學採對側右髖裁片的公開 JPEG 全幅（1263 × 1071），另加網頁標註；無可見側標。
 - [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html), © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。選取第 4 版右髖骨 FJ3152 和右股骨 FJ3365，座標量化至 0.1 mm，於網頁分色、加入標籤與觀察鏡位。
 - Hip AP 的 36 句原創教學文字使用 Microsoft `zh-TW-HsiaoChenNeural` 合成 12 段旁白，音檔與同步字幕供本機離線播放。
 
 ## 左髖 AP 與側位
 
-- Mikael Häggström, M.D.，[術前左髖 AP](https://commons.wikimedia.org/wiki/File:X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Anteroposterior.jpg)（`assets/hip_left_ap_film.jpg`）及[術前左髖側位](https://commons.wikimedia.org/wiki/File:X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Lateral.jpg)（`assets/hip_lateral_film.jpg`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。作者記載已取得書面出版同意。照原公開 JPEG 保存，另加網頁標註。
+- Mikael Häggström, M.D.，[術前左髖 AP](https://commons.wikimedia.org/wiki/File:X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Anteroposterior.jpg)（`assets/hip_left_ap_film.jpg`，1151 × 1085，SHA-256 `99d9ced44cef8824ae44b12749737ff3ab0f34291bf186212c0dca11deb9f98e`）及[術前左髖側位](https://commons.wikimedia.org/wiki/File:X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Lateral.jpg)（`assets/hip_lateral_film.jpg`，983 × 1087，SHA-256 `40530e04a5cf0cb21774f3dc259535ae05c1c3936c5942b2c80c2cc9c11e3b16`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。作者記載已取得書面出版同意。照原公開 JPEG 保存，另加網頁標註。
 - [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html), © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。第 4 版左髖骨 FJ3288 和左股骨 FJ3259，座標量化至 0.1 mm，再於網頁分色及加入觀察標籤。
 - Hip Lateral 的 36 句原創教學文字使用 Microsoft `zh-TW-HsiaoChenNeural` 合成旁白，音檔與同步字幕供本機離線播放。
 
 ## 骨盆 AP
 
-- Mikael Häggström, M.D.，[術前骨盆 AP](https://commons.wikimedia.org/wiki/File:X-ray_of_pelvis_with_idiopathic_avascular_necrosis_of_the_femoral_head.jpg)（`assets/pelvis_ap_film.jpg`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。作者記載取得書面出版同意。保留公開 JPEG 1283 × 1051 和原方向，網頁另加標註。上緣切到髂翼。對照使用已登錄的同例術前左髖 AP 局部。
+- Mikael Häggström, M.D.，[術前骨盆 AP](https://commons.wikimedia.org/wiki/File:X-ray_of_pelvis_with_idiopathic_avascular_necrosis_of_the_femoral_head.jpg)（`assets/pelvis_ap_film.jpg`，SHA-256 `de6888b41adb6cfb9928141afc81c388a7e2b276816a312ac2443aa6e9dfd9fb`），[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。作者記載取得書面出版同意。保留公開 JPEG 1283 × 1051 和原方向，網頁另加標註。上緣切到髂翼。對照使用已登錄的同例術前左髖 AP 局部。
 - [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html), © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)。第 4 版右髖骨 FJ3152、左髖骨 FJ3288、薦骨 FJ3393、右股骨 FJ3365、左股骨 FJ3259。座標量化至 0.1 mm，並於網頁分色和標註。
 - 36 句原創教學文字由 Microsoft `zh-TW-HsiaoChenNeural` 合成離線旁白。
 
 ## 鼻竇 Waters、Caldwell 與側位
 
-- `site_guided/assets/sinus_waters_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitomental_projection.jpg) · 1096 × 870 · CC BY-SA 4.0
-- `site_guided/assets/sinus_caldwell_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitofrontal.jpg) · 1028 × 1137 · CC BY-SA 4.0
-- `site_guided/assets/sinus_caldwell_low_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_%28occipitofrontal%29.jpg) · 987 × 943 · CC BY-SA 4.0
-- `site_guided/assets/sinus_lateral_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_lateral_projection.jpg) · 1231 × 1049 · CC BY-SA 4.0
-- `site_guided/assets/sinus_waters_open_film.jpg` · © Nevit Dilmen · [原檔與授權](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_CUK03_nevit.jpg) · 1784 × 2384 · CC BY-SA 3.0
+- `site_guided/assets/sinus_waters_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitomental_projection.jpg) · 1096 × 870 · CC BY-SA 4.0 · SHA-256 `26bc2bbc7fe0c83bd2a3f8a912086744de0ef127757bcdea7d6d446243ae857a`
+- `site_guided/assets/sinus_caldwell_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitofrontal.jpg) · 1028 × 1137 · CC BY-SA 4.0 · SHA-256 `84ea566f133eb35ed824f64cc0422f8af0397dcce88c58a83b9d5f50a3821bce`
+- `site_guided/assets/sinus_caldwell_low_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_%28occipitofrontal%29.jpg) · 987 × 943 · CC BY-SA 4.0 · SHA-256 `9957ae238e1876942f51231086321cb064e84e62b13bdadf1e1d6c1c6304c2f3`
+- `site_guided/assets/sinus_lateral_film.jpg` · Ptrump16 · [原檔與授權](https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_lateral_projection.jpg) · 1231 × 1049 · CC BY-SA 4.0 · SHA-256 `ca85f733e371db0e3f7d0759c2f8f3bcfcb74cefe661a151e742125bb091d95b`
+- `site_guided/assets/sinus_waters_open_film.jpg` · © Nevit Dilmen · [原檔與授權](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_CUK03_nevit.jpg) · 1784 × 2384 · CC BY-SA 3.0 · SHA-256 `8e07e943bc473d8da8aef4d902d93fac250c5ab70203c22595f13fdc4768c6fb`
 
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。保留公開 JPEG 的原始像素與方向，引線由網頁另加，加註後的畫面沿用各片的授權。Ptrump16 的四張沒有寫是同一位病人，教材只稱「同一位作者」。張口 Waters 是另一位病人。骨模與頭顱兩課相同。
 
 ## 頭顱 PA 與側位
 
-- `site_guided/assets/skull_pa_film.jpg` · © Nevit Dilmen · [原檔與授權](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_GZO04_nevit.jpg) · 1974 × 2486 · CC BY-SA 3.0
-- `site_guided/assets/skull_pa_high_film.jpg` · © Nevit Dilmen · [原檔與授權](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_CWW03_nevit.jpg) · 1974 × 2486 · CC BY-SA 3.0
-- `site_guided/assets/skull_lateral_film.jpg` · Tomáš Vendiš · [原檔與授權](https://commons.wikimedia.org/wiki/File:Lat_lebka.jpg) · 1616 × 1760 · CC BY 3.0
+- `site_guided/assets/skull_pa_film.jpg` · © Nevit Dilmen · [原檔與授權](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_GZO04_nevit.jpg) · 1974 × 2486 · CC BY-SA 3.0 · SHA-256 `b813035abc1410ea25e021770271417fbafa43dffeb0bc612f952868c08e02e1`
+- `site_guided/assets/skull_pa_high_film.jpg` · © Nevit Dilmen · [原檔與授權](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_CWW03_nevit.jpg) · 1974 × 2486 · CC BY-SA 3.0 · SHA-256 `8be5a6fcbc1cbf4591962d22f1635f243146ed53e193f58d084523be06920981`
+- `site_guided/assets/skull_lateral_film.jpg` · Tomáš Vendiš · [原檔與授權](https://commons.wikimedia.org/wiki/File:Lat_lebka.jpg) · 1616 × 1760 · CC BY 3.0 · SHA-256 `0002971bd3e700d5254ddc9040c83971b99c7c3339d2a3e786ee2d6bdb7a9117`
 
 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。保留公開 JPEG 的原始像素與方向，引線由網頁另加，加註後的畫面沿用各片的授權。PA 與側位來自不同作者，不是同一組影像。兩張 PA 片是同一位作者，檔案頁沒有寫 PA 或 AP，也沒有寫是同一位病人。
 
@@ -256,28 +256,28 @@ Kadi R, Milants A, Shahabpour M. [Shoulder Anatomy and Normal Variants](https://
 
 四張同例公開 JPEG 採 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，以 Commons 公開版本接入。
 
-- `site_guided/assets/cspine_ap_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lower_AP_View.jpg)
-- `site_guided/assets/cspine_lat_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg)
-- `site_guided/assets/cspine_flex_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Extension_view.jpg)
-- `site_guided/assets/cspine_ext_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Extension.jpg)
+- `site_guided/assets/cspine_ap_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lower_AP_View.jpg) · 1349 × 1534 · SHA-256 `106859c8fd7ae886a929aeb68a1cfdcda4e1d59a6ab5cc009772440114a85342`
+- `site_guided/assets/cspine_lat_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Lateral_View.jpg) · 1470 × 2008 · SHA-256 `cbdf31446d58873a7cd0060991708c376222977413069b4cf9a90bcbbde49d9f`
+- `site_guided/assets/cspine_flex_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Extension_view.jpg) · 1411 × 2003 · SHA-256 `e4138417cd664731ce15c82e207e84fea41a077029d0a415e6744ca9ed743e52`
+- `site_guided/assets/cspine_ext_film.jpg` · Stillwaterising · [原檔與授權](https://commons.wikimedia.org/wiki/File:Cervical_Xray_Extension.jpg) · 1386 × 2008 · SHA-256 `942a5017510a0c8776aabfdbb587ebdd78b69da37e3d8845457a09d6b4f6e433`
 
 ### 頸椎 AP 斜位
 
-- `site_guided/assets/cspine_obl_rpo_film.png` 與 `site_guided/assets/cspine_obl_lpo_film.jpg` 取自 Sefiana Nurul Hikmah、Amril Mukmin、Ayu Mahanani（2025），*Prosedur Pemeriksaan Radiografi Vertebrae Cervical pada Kasus Phlegmon di Instalasi Radiologi RSUD Kota Yogyakarta*，JURRIKE 4(1)，294–307，正文第 302 頁圖 2c、2d。原圖圖說署名為 RSUD Kota Yogyakarta 放射科。[文章與授權](https://doi.org/10.55606/jurrike.v4i1.4997) · [圖 2](https://prin.or.id/index.php/JURRIKE/article/download/4997/3829/16371#page=9)
+- `site_guided/assets/cspine_obl_rpo_film.png`（201 × 349，SHA-256 `de096429e4d9bdf7948feceda94ea8b77f919b6f1bbf2abd5cb9c6dcd3338657`）與 `site_guided/assets/cspine_obl_lpo_film.jpg`（180 × 286，SHA-256 `c43884f05f040990341e476e3b18a73b2cd79ed9ef386f3e2fe6d7dd0bdb8f1a`）取自 Sefiana Nurul Hikmah、Amril Mukmin、Ayu Mahanani（2025），*Prosedur Pemeriksaan Radiografi Vertebrae Cervical pada Kasus Phlegmon di Instalasi Radiologi RSUD Kota Yogyakarta*，JURRIKE 4(1)，294–307，正文第 302 頁圖 2c、2d。原圖圖說署名為 RSUD Kota Yogyakarta 放射科。[文章與授權](https://doi.org/10.55606/jurrike.v4i1.4997) · [圖 2](https://prin.or.id/index.php/JURRIKE/article/download/4997/3829/16371#page=9)
 - 改作及擷取檔沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。從出版 PDF 分離兩格影像，保留像素大小、方向與側標。RPO 另遮蔽片緣文字並轉存 PNG。LPO 為 PDF 內嵌 JPEG，圖說與頁面上的箭頭留在來源 PDF。
 
 - `site_guided/data/cspine_anatomy.js` 選取專案內既有 Z-Anatomy / BodyParts3D C1–T1 網格。保留原始頂點、索引及相對姿勢，網頁僅換算單位、置中及切換相機。骨模衍生資料採 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。[Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) · [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)
 
-- hand_pa_film.jpg 及內嵌副本 · Mikael Häggström · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · 原片未改。
+- hand_pa_film.jpg 及內嵌副本 · Mikael Häggström · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · 1466 × 2082 · SHA-256 `fc625315086c915ab0170a6bcb1fc93ffc58ab1cd2bdf331ec2710ee03192b35` · 原片未改。
 
-- hand_oblique_film.jpg 及內嵌副本 · Mikael Häggström · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_oblique_projection.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · 原片未改。
+- hand_oblique_film.jpg 及內嵌副本 · Mikael Häggström · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_oblique_projection.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · 1003 × 2098 · SHA-256 `c9f8c5a86b6567bc87345bca089708ed667429e857d3e03d39d1d663ec1135a5` · 原片未改。
 
 - 手指與拇指六課另用下列 Wikimedia Commons 原片，2026-12-23 下載，經使用者同意使用與裁切。保留方向與側標，沒有鏡射、修圖或改比例。裁切檔只切出單格，轉存灰階 PNG，沿用原授權。內嵌副本在 `data/` 同名檔。
-  - `finger_index_lateral_film.jpg` · Hellerhoff · [Ausriss der volaren Platte des Mittelgliedes D2](https://commons.wikimedia.org/wiki/File:Ausriss_der_volaren_Platte_des_Mittelgliedes_D2_27M_-_CR_seitlich_-_001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 原始位元組未改 · SHA-256 9ea619ca9b4e3de6e8461f579b1aeddf21372b4a2bd2a77f6fd2d0690a0e8d89
-  - `finger_middle_lateral_film.png`、`finger_middle_pa_film.png` · Hellerhoff · [Finger luxation pre and post](https://commons.wikimedia.org/wiki/File:Finger_luxation_pre_and_post.png) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · 由四格圖切出復位後兩格（x 524–793、808–1062，全高）· SHA-256 1fe19c94f3bf79dfd0a64b39e81c213c59e38b3a32f44a6c9ab05a311797dec3、66107698707ca721ff14bea2497eb596f1518591fd2081b4a9fb34e713a138d4
-  - `finger_fan_lateral_film.jpg` · © Nevit Dilmen · [Medical X-Ray imaging PTL06](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PTL06_nevit.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · 原始位元組未改 · SHA-256 552396d49f6e5a6c245a6416b29bc8c333649887ca0a50385f6e640a82b67e6c
-  - `finger_little_pa_film.png`、`finger_little_oblique_film.png` · Hellerhoff · [Nutritialkanal Grundphalanx D5](https://commons.wikimedia.org/wiki/File:Nutritialkanal_Grundphalanx_D5_33M_-_CR_-_001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 由兩格圖切開（x 0–651、651–1194，全高）· SHA-256 4f2336b4272430b9519f353ff274f286ec113e5f59c2e827f92d6d4339b1face、40e4f564d08155092757c7b6fd27c72b6bb0a0920eeb29c643067d05f55526f3
-  - `thumb_ap_film.png`、`thumb_lateral_film.png` · Hellerhoff · [Verletzung Daumengrundglied](https://commons.wikimedia.org/wiki/File:Verletzung_Daumengrundglied_mit_Flex_57M_-_CR_-_001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 由兩格圖切開（x 0–537、540–1111，全高）· SHA-256 d175ad7fe6685fd0adb067f961662d9734bbb3289381936d8f95de1cfd227ad4、02589a4567def83dcda8b9609cba852140b4f5f61f5fb2238eeccafc51332405
+  - `finger_index_lateral_film.jpg` · Hellerhoff · [Ausriss der volaren Platte des Mittelgliedes D2](https://commons.wikimedia.org/wiki/File:Ausriss_der_volaren_Platte_des_Mittelgliedes_D2_27M_-_CR_seitlich_-_001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 1209 × 1965 · 原始位元組未改 · SHA-256 9ea619ca9b4e3de6e8461f579b1aeddf21372b4a2bd2a77f6fd2d0690a0e8d89
+  - `finger_middle_lateral_film.png`、`finger_middle_pa_film.png` · Hellerhoff · [Finger luxation pre and post](https://commons.wikimedia.org/wiki/File:Finger_luxation_pre_and_post.png) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · 269 × 1016、254 × 1016 · 由四格圖切出復位後兩格（x 524–793、808–1062，全高）· SHA-256 1fe19c94f3bf79dfd0a64b39e81c213c59e38b3a32f44a6c9ab05a311797dec3、66107698707ca721ff14bea2497eb596f1518591fd2081b4a9fb34e713a138d4
+  - `finger_fan_lateral_film.jpg` · © Nevit Dilmen · [Medical X-Ray imaging PTL06](https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PTL06_nevit.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · 1974 × 2486 · 原始位元組未改 · SHA-256 552396d49f6e5a6c245a6416b29bc8c333649887ca0a50385f6e640a82b67e6c
+  - `finger_little_pa_film.png`、`finger_little_oblique_film.png` · Hellerhoff · [Nutritialkanal Grundphalanx D5](https://commons.wikimedia.org/wiki/File:Nutritialkanal_Grundphalanx_D5_33M_-_CR_-_001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 651 × 1419、543 × 1419 · 由兩格圖切開（x 0–651、651–1194，全高）· SHA-256 4f2336b4272430b9519f353ff274f286ec113e5f59c2e827f92d6d4339b1face、40e4f564d08155092757c7b6fd27c72b6bb0a0920eeb29c643067d05f55526f3
+  - `thumb_ap_film.png`、`thumb_lateral_film.png` · Hellerhoff · [Verletzung Daumengrundglied](https://commons.wikimedia.org/wiki/File:Verletzung_Daumengrundglied_mit_Flex_57M_-_CR_-_001.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 537 × 1420、571 × 1420 · 由兩格圖切開（x 0–537、540–1111，全高）· SHA-256 d175ad7fe6685fd0adb067f961662d9734bbb3289381936d8f95de1cfd227ad4、02589a4567def83dcda8b9609cba852140b4f5f61f5fb2238eeccafc51332405
 
 - hand_anatomy.js · 左手 27 骨，重新打包自 [BodyParts3D, © DBCLS](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) · CC BY 4.0。
 
@@ -371,7 +371,7 @@ Ebrahim Ameri, Hamid Behtash, Bahram Mobini, Farzad Omidi-Kashani (2008). [Radio
 Nicolas Comte, Sergi Pujades, Aurélien Courvoisier, Olivier Daniel, Jean-Sébastien Franco, François Faure, Edmond Boyer (2023). [Multi-Modal Data Correspondence for the 4D Analysis of the Spine with Adolescent Idiopathic Scoliosis, Fig. 2](https://doi.org/10.3390/bioengineering10070874). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [bioengineering-10-00874-g002.png](https://mdpi-res.com/bioengineering/bioengineering-10-00874/article_deploy/html/images/bioengineering-10-00874-g002.png)，3320 × 1950，SHA-256 fbf1c8b74f3f6dbd90255eb9ec0aad0692307dff8d494cbc89df95f404bb3140。審閱稿分格顯示圖 2a，未鏡射或加標。
 
 ### Flat Foot Lateral
-- Polichetti C et al., [Adult Acquired Flatfoot Deformity: A Narrative Review about Imaging Findings](https://doi.org/10.3390/diagnostics13020225), Diagnostics 2023, 13, 225, Figs. 5–6. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). PMC9857373.1 diagnostics-13-00225-g005/g006.jpg，原圖未鏡射，紅線原有，另疊導讀引線。2026-12-23 依使用者（放射師）指示，網站用副本遮蔽 b 圖右緣被裁切的「sott…」字樣，並重新存成 JPEG。assets/flat_fig5_film.jpg、flat_fig6_film.jpg 及其內嵌副本與工作單預覽。
+- Polichetti C et al., [Adult Acquired Flatfoot Deformity: A Narrative Review about Imaging Findings](https://doi.org/10.3390/diagnostics13020225), Diagnostics 2023, 13, 225, Figs. 5–6. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). PMC9857373.1 diagnostics-13-00225-g005/g006.jpg，原圖未鏡射，紅線原有，另疊導讀引線。2026-12-23 依使用者（放射師）指示，網站用副本遮蔽 b 圖右緣被裁切的「sott…」字樣，並重新存成 JPEG。`assets/flat_fig5_film.jpg`（657 × 839，SHA-256 `3cbf2e3aa9c50952dd44542cbc5ecefa2616fc22b427dc3d2df42df65cca08bc`）、`assets/flat_fig6_film.jpg`（656 × 872，SHA-256 `f3608bf6fd0030d17c181de7b979bfb80d0ab0eb04d6e534f8f3e2ddd959406f`）及其內嵌副本與工作單預覽。
 - BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. [來源](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)，沿用右足模型。
 - [Xu 等，圖 1](https://doi.org/10.1111/os.14054) 為 CC BY-NC-ND 4.0，僅連結，未收錄圖檔。
 

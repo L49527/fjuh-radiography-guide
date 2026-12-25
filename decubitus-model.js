@@ -41,7 +41,7 @@
           const g=new T.BufferGeometry();
           g.setAttribute('position',new T.BufferAttribute(pos,3));g.setIndex(new T.BufferAttribute(faces,1));
           g.computeVertexNormals();g.computeBoundingBox();
-          const mesh=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.75,side:['diaphragm','liver'].includes(kind)?T.DoubleSide:T.FrontSide}));
+          const mesh=new T.Mesh(g,new T.MeshStandardMaterial({roughness:.72,side:['diaphragm','liver'].includes(kind)?T.DoubleSide:T.FrontSide}));
           mesh.name=name;body.add(mesh);
           const c=g.boundingBox.getCenter(new V());
           // Ribs hang from their own vertebra, so they bend with its level.

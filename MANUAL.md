@@ -8,7 +8,7 @@ description: site_guided「X 光影像評估｜離線導讀與自由互動工作
 本文件讓任何 AI 不看對話紀錄，也能照同一流程新增或翻修一個部位。權限、分工、確認點與驗收範圍一律以[專案總規則](AI_HANDOFF.md)為準，這裡只寫做法。
 先讀「0. 規則」，再依「4. 製作流程」逐步做。每一步都有「完成條件」。
 
-相關文件：[README.md](README.md)（使用說明與起手提示詞）、[../DESIGN.md](DESIGN.md)（視覺規範）、[../docs/progress.md](docs/progress.md)（製作進度）、[../tools/GUIDED_REPORT.md](tools/GUIDED_REPORT.md)（驗收紀錄）、[../LICENSES.md](LICENSES.md)（授權）。
+相關文件：[README.md](README.md)（使用說明與起手提示詞）、[DESIGN.md](DESIGN.md)（視覺規範）、[docs/progress.md](docs/progress.md)（製作進度）、[tools/GUIDED_REPORT.md](tools/GUIDED_REPORT.md)（驗收紀錄）、[LICENSES.md](LICENSES.md)（授權）。
 
 ---
 

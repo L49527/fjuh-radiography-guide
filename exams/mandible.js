@@ -228,7 +228,7 @@
         left:pairs[id] ? '左窗放大另一張片的相同地標。' : '左窗放大右側引線指向的地標。',
         ...((pairs[id] || extra) && {pairRoi:pairs[id] || extra.views}),
         ...(extra && {drawDetail:drawExtra(extra),detailTitle:extra.title}),
-        ...(corrections || ends ? {motionSec:1.6} : {mode:'inspect'}),
+        ...(corrections || ends ? {motionSec:({mandible_pa_oml:1.4,mandible_pa_tilt:1.3,mandible_pa_chin:1.15,mandible_pa_axial:1.32,nasal_lateral_high:1.3,neck_soft_ap_chin:1.26,neck_soft_lateral_chin:1.27,skull_ap_versus:1.07,tmj_open_rotation:1.14,zygoma_smv_tilt:1.3,zygoma_smv_stiff:1.47})[id] || 1.6} : {mode:'inspect'}),
         ...(corrections && {corrections,from:corrections[1].split(' → ')[0],to:corrections[2].split(' → ')[0]}),
         ...(ends && {from:ends[0],to:ends[1]}),
         motionView:(setup[exam].modelName || '頭骨模型')+' · '+(setup[exam].seen?.[view] || {side:'從側面看',high:'從上往下看'}[view] || '從正面看'),

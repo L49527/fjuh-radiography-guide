@@ -66,13 +66,20 @@
     function annotate(cam,w,h){
       if(!topic||!w||!h)return;
       svg.setAttribute('viewBox','0 0 '+w+' '+h);
-      let out='<rect x="'+(w/2-79)+'" y="2" width="158" height="21" rx="6"/><text x="50%" y="17" text-anchor="middle" style="fill:#9fe9e6;font-size:12px">'+topic.posture+' · 示意，未校正</text>';
-      let last=10;
+      // On a phone the player's own label is at the top left.
+      const phone=document.body.dataset.guided==='true'&&!svg.closest('dialog')&&w<560,mid=phone?w-43:w/2,top=phone?9:2;
+      let out='<rect x="'+(mid-39)+'" y="'+top+'" width="78" height="21" rx="6"/><text x="'+mid+'" y="'+(top+15)+'" text-anchor="middle" style="fill:#9fe9e6;font-size:12px">'+topic.posture+'</text>';
+      const rows=[];let last=phone?26:10;
       for(const i of [0,1,4,7,10,12,13]){
         const b=bones[i],v=b.mesh.localToWorld(b.center.clone()).project(cam);
         const x=(1+v.x)*w/2,y=(1-v.y)*h/2,ty=Math.max(last+17,y);
         if(x<0||x>w||y<20||ty>h-8)continue;
-        const tx=w*.12;last=ty;
+        last=ty;rows.push([i,x,y,ty]);
+      }
+      // The expand button covers the lower left corner, so move the lowest labels up.
+      if(phone)for(let k=rows.length-1,low=h-52;k>=0;k--,low-=17)rows[k][3]=low=Math.min(low,rows[k][3]);
+      for(const [i,x,y,ty] of rows){
+        const tx=w*.12;
         out+='<g class="'+(Math.abs(i-topic.level)<=1?'is-focus':'')+'"><path d="M'+x+' '+y+'L'+(tx+16)+' '+ty+'"/><circle cx="'+x+'" cy="'+y+'" r="2.5"/><rect x="'+(tx-16)+'" y="'+(ty-8)+'" width="32" height="16" rx="5"/><text x="'+tx+'" y="'+(ty+4)+'" text-anchor="middle" font-size="11">'+(i===0?'C7':i===13?'L1':'T'+i)+'</text></g>';
       }
       if(topic.fault){

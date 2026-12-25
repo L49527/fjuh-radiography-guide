@@ -86,7 +86,7 @@
    action:i?'手指往下垂，關節間隙關閉，指骨變短。用斜墊撐住手指，讓手指和板子平行。':'手指彎曲，關節間隙就關閉。能配合時把手指伸直，輕輕貼平。',
    note:'疼痛、腫脹或伸不直時不要硬壓。骨模只示意方向，角度未經量測。',
    motionSec:1.8,motionView:i?'左手骨模 · 手指下垂':'左手骨模 · 手指彎曲',
-   key:'關節間隙 → 指骨 → 關節間隙',left:'骨模從手背看，圓圈是指間關節。示意，未校正。',
+   key:'關節間隙 → 指骨 → 關節間隙',left:'骨模從手背看，圓圈是指間關節。',
    label:'手指修正',from:i?'手指下垂':'手指彎曲',to:i?'斜墊撐平':'伸直貼平',
    marks:[spot('中指近端指間關節'),spot('中指遠端指間關節'),spot('中指近端指間關節')],
    focus:['all','all','all'],refs:['criteria','camosun','position',film.ref]};
@@ -112,7 +112,7 @@
    filmTitle:film.title,filmWidth:film.width,filmHeight:film.height,filmSrc:film.src,filmAlt:film.alt,
    comparison:{...pair,other:pair.title,current:film.title,button:pair.title,title:'左手 PA 與斜位',note:'兩片取景不同，請依骨性地標對照。'},
    rawNote:'Mikael Häggström · CC0 · 原始 JPEG',refFilm:'左側依來源說明。正位原檔名使用 dorsoplantar。實際旋轉角度未記載。',
-   refModel:'BodyParts3D 左手 27 骨。原始骨模的手指微彎，這一課已擺直。未與原片配準，角度僅供示意。',reviewNote:'內容經放射師審訂（2026-12-23）。骨模為示意，未校正。',references,sourceLinks,allRefKeys:['position','criteria','camosun','rotation',...sourceLinks],
+   refModel:'BodyParts3D 左手 27 骨。原始骨模的手指微彎，這一課已擺直。未與原片配準，角度僅供示意。',reviewNote:'內容經放射師審訂（2026-12-23）。',references,sourceLinks,allRefKeys:['position','criteria','camosun','rotation',...sourceLinks],
    layers:['骨色','分色','聚焦'],viewLabels:{front:'掌面',back:'手背',angle:'斜看',side:'橈側看',high:'斜上方'},
    groups:[{id:'criteria',label:'Criteria｜旋轉判讀與修正'},{id:'position',label:'照野與指骨'},{id:'alignment',label:'掌骨與腕骨'}],
    topics:criteria.concat(fingers,rows.slice(0,1).map(chapter),center,rows.slice(1).map((r,j)=>chapter(r,j+1)),checks).map(t=>({...t,straightFingers:true})),drawProjection(ctx){App.drawJointProjection(ctx);}

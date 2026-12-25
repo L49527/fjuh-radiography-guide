@@ -47,7 +47,6 @@
       </div>
 
       <div class="topbar-right">
-        <span class="pill-warn">示意，未校正</span>
         <button id="summaryBtn" class="btn" type="button">
           <svg class="ico ico-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
           <span>評估總覽</span>
@@ -126,6 +125,7 @@
               <canvas id="detailCanvas" width="600" height="600" hidden></canvas>
               <svg id="lumbarLabels" class="knee-labels" aria-hidden="true" hidden></svg>
               <svg id="calcaneusLabels" class="knee-labels" aria-hidden="true" hidden></svg>
+              <svg id="merchantLabels" class="knee-labels" aria-hidden="true" hidden></svg>
               <svg id="thoracicLabels" class="knee-labels" aria-hidden="true" hidden></svg>
               <svg id="fingerLabels" class="knee-labels" aria-hidden="true" hidden></svg>
               <svg id="legLabels" class="knee-labels" aria-hidden="true" hidden></svg>
@@ -260,7 +260,7 @@
 
     <!-- Compact Footer -->
     <footer class="footer">
-      <span>輔大醫院影像醫學科 · 教學預覽，示意未校正。<span id="reviewNote"></span>重照由臨床團隊依檢查目的判斷。</span>
+      <span><strong class="use-notice">僅供輔大醫院影像醫學科內部使用，不得作商業用途。</strong>教學預覽，示意未校正。<span id="reviewNote"></span>重照由臨床團隊依檢查目的判斷。</span>
       <button id="sourcesBtn" class="link-btn" type="button">依據與素材</button>
     </footer>
   </div>
@@ -338,6 +338,12 @@
     </div>
   </div>
 
+  <!-- Always on screen in the player, also while the controls are hidden. Opens the full source list. -->
+  <button id="playerCredit" class="player-credit" type="button" aria-haspopup="dialog" aria-controls="referencesDialog" title="查看完整來源與授權">
+    <span class="credit-source"><b>來源</b> <span id="playerFilmCredit"></span><span id="playerModelCredit" class="credit-model"></span></span>
+    <span class="credit-use">僅供輔大醫院影像醫學科內部使用，不得作商業用途</span>
+  </button>
+
   <!-- Slide-out Chapter List Drawer (single responsibility: current exam chapters) -->
   <div id="chaptersBackdrop" class="drawer-backdrop" hidden></div>
   <aside id="chaptersDrawer" class="chapters-drawer" role="dialog" aria-modal="true" aria-label="本部位章節清單" hidden>
@@ -364,7 +370,7 @@
     <header><strong id="jointTitle"></strong><button type="button" data-close autofocus>返回課程</button></header>
     <div id="jointMount"></div>
     <footer>
-      <span>拖曳旋轉 · 雙指縮放 · 示意未校正</span>
+      <span>拖曳旋轉 · 雙指縮放</span>
       <button type="button" id="jointLess" aria-label="縮小模型">−</button>
       <button type="button" id="jointMore" aria-label="放大模型">＋</button>
       <select id="jointViewSelect" aria-label="頸椎模型視角" hidden></select>
@@ -416,6 +422,7 @@
       <button class="btn" data-close type="button">關閉</button>
     </div>
     <div class="dialog-body ref-body">
+      <p class="use-notice">僅供輔大醫院影像醫學科內部使用，不得作商業用途。各張影像與 3D 模型的著作權屬原作者，依下列各自的授權使用。</p>
       <h3 id="refTopicTitle"></h3>
       <ul id="refLinks"></ul>
       <h3>教學使用範圍</h3>
@@ -479,9 +486,8 @@
         <img class="region-brand-logo" src="assets/fjuh.png" alt="輔大醫院院徽">
         <div>
           <h2 id="regionDialogTitle">Select Region &amp; Projection</h2>
-          <small class="region-brand-sub">輔大醫院影像醫學科 · X 光影像評估</small>
+          <small class="region-brand-sub">輔大醫院影像醫學科 · X 光影像評估<span class="region-use">僅供輔大醫院影像醫學科內部使用，不得作商業用途</span></small>
         </div>
-        <span class="region-warn-pill">示意，未校正</span>
       </div>
       <div class="region-head-actions">
         <button class="btn" data-close type="button">Close</button>
@@ -610,6 +616,14 @@
   <script src="exams/hip_ap.js"></script>
   <script src="exams/cspine.js"></script>
   <script src="exams/skull.js"></script>
+  <script src="exams/skull_views.js"></script>
+  <script src="exams/mandible.js"></script>
+  <script src="exams/skull_ap.js"></script>
+  <script src="exams/tmj.js"></script>
+  <script src="exams/zygoma.js"></script>
+  <script src="exams/nasal.js"></script>
+  <script src="exams/mastoid.js"></script>
+  <script src="exams/neck.js"></script>
   <script src="exams/sinus.js"></script>
   <script src="exams/long_leg.js"></script>
   <script src="exams/standing_knee.js"></script>
@@ -631,6 +645,7 @@
   <script src="exams/abdomen_lld.js"></script>
   <script src="exams/tspine.js"></script>
   <script src="exams/calcaneus.js"></script>
+  <script src="exams/knee_merchant.js"></script>
   <script src="exams/coccyx.js"></script>
   <script src="exams/ribs.js"></script>
   <script src="exams/finger.js"></script>
@@ -656,10 +671,15 @@
   <script src="decubitus-model.js"></script>
   <script src="tspine-model.js"></script>
   <script src="calcaneus-model.js"></script>
+  <script src="merchant-model.js"></script>
   <script src="coccyx-model.js"></script>
   <script src="ribs-model.js"></script>
   <script src="finger-model.js"></script>
   <script src="cspine-model.js"></script>
+  <script src="skull-mandible.js"></script>
+  <script src="skull-face.js"></script>
+  <script src="skull-side.js"></script>
+  <script src="skull-neck.js"></script>
   <script src="skull-model.js"></script>
   <script src="leg-model.js"></script>
   <script src="chest-model.js"></script>

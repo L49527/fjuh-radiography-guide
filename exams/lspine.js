@@ -125,7 +125,7 @@
     const map=key==='ap'?ap:obl?oblique(key==='rpo'):lateral(key);
     const posture=side?'左側臥 · '+name:obl?'仰臥轉'+name:'仰臥前後位';
     const label=k=>({rpo:'右斜位',lpo:'左斜位'})[k]||films[k][0];
-    const note='示意，未校正。'+(obl?'原文僅註左右斜，後斜為擺位示範。':'原片體位未核實，模型示範臥位。')+'病例非正常標準片。';
+    const note=(obl?'原文僅註左右斜，後斜為擺位示範。':'原片體位未核實，模型示範臥位。')+'病例非正常標準片。';
     const topics=rows[key].map(([title,eng,points,move,question,bad,fix,pass,check,action],i)=>{
       const landmarks=points.split(' ').map(k=>map[k]);
       const marks=landmarks.map(([text,x,y])=>{
@@ -144,7 +144,7 @@
         from:landmarks[0][0],to:corrections?corrections[2].split(' → ')[0]:landmarks[2][0],
         left:wide?'床側全景 · 髖膝與腰椎連動':view==='side'?'床側觀察 · 固定鏡位看高低':side?'由接收器側看，配合原片前後方向。':'由射束側觀察，模型未與原片配準。',
         animation:({turn:'仰臥 → '+posture,legs:'屈髖屈膝，觀察腰部',bend:'側臥中立 → '+name,curve:'中立 → '+name,under:'後斜不足 → 增加旋轉',over:'後斜過度 → 減少旋轉'})[move],
-        corrections,motionSec:corrections?1.1:move?1.5:undefined,refs:['film','protocol','setup',...(obl?['turn']:bend?['motion']:[]),'range','model']};
+        corrections,motionSec:id==='lspine_ap_02'?0.6:(corrections||move)?0.8:undefined,refs:['film','protocol','setup',...(obl?['turn']:bend?['motion']:[]),'range','model']};
     });
     App.registerExam(id,{id,title:'腰椎'+name,en:'L-Spine '+en,model:'lspine',position:posture,
       filmTitle:'腰椎'+label(key)+' · 同例原圖',filmSrc:src(key),filmWidth:width,filmHeight:height,filmAlt:'Arai 等圖中腰椎'+label(key)+'，保留原方向與標記。',

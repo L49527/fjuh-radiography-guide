@@ -2,6 +2,7 @@
   "voice": "zh-TW-HsiaoChenNeural",
   "rate": "+4%",
   "gap_sec": 0.32,
+  "drafts": {},
   "exams": {
     "chest_pa": [
       {
@@ -1954,11 +1955,19 @@
         "cues": [
           {
             "phase": "bad",
-            "text": "這張是右膝前後位。先核對左右。"
+            "text": "這張是右膝前後位。"
+          },
+          {
+            "phase": "bad",
+            "text": "先核對左右。"
           },
           {
             "phase": "fix",
-            "text": "射線從前往後打。腓骨在外側。"
+            "text": "射線從前往後打。"
+          },
+          {
+            "phase": "fix",
+            "text": "腓骨在外側。"
           },
           {
             "phase": "pass",
@@ -1975,7 +1984,11 @@
           },
           {
             "phase": "fix",
-            "text": "上面要有股骨遠端。下面要有脛腓骨近端。"
+            "text": "上面要有股骨遠端。"
+          },
+          {
+            "phase": "fix",
+            "text": "下面要有脛腓骨近端。"
           },
           {
             "phase": "pass",
@@ -2047,7 +2060,11 @@
           },
           {
             "phase": "pass",
-            "text": "上面是髁間窩。看這兩個有沒有對齊。"
+            "text": "上面是髁間窩。"
+          },
+          {
+            "phase": "pass",
+            "text": "看這兩個有沒有對齊。"
           }
         ]
       },
@@ -2185,7 +2202,11 @@
         "cues": [
           {
             "phase": "bad",
-            "text": "正面看，髕骨跟股骨重疊。側面看，髕骨在前面。"
+            "text": "正面看，髕骨跟股骨重疊。"
+          },
+          {
+            "phase": "bad",
+            "text": "側面看，髕骨在前面。"
           },
           {
             "phase": "fix",
@@ -2204,11 +2225,19 @@
         "cues": [
           {
             "phase": "bad",
-            "text": "這張是右膝側位。先核對左右。"
+            "text": "這張是右膝側位。"
+          },
+          {
+            "phase": "bad",
+            "text": "先核對左右。"
           },
           {
             "phase": "fix",
-            "text": "髕骨在前面。往後看，找到股骨髁後緣。"
+            "text": "髕骨在前面。"
+          },
+          {
+            "phase": "fix",
+            "text": "往後看，找到股骨髁後緣。"
           },
           {
             "phase": "pass",
@@ -2221,7 +2250,11 @@
         "cues": [
           {
             "phase": "bad",
-            "text": "模型的膝蓋是直的。片子上是彎的。"
+            "text": "模型的膝蓋是直的。"
+          },
+          {
+            "phase": "bad",
+            "text": "片子上是彎的。"
           },
           {
             "phase": "fix",
@@ -2229,7 +2262,11 @@
           },
           {
             "phase": "pass",
-            "text": "有外傷，別硬彎。先評估能不能用水平射束。"
+            "text": "有外傷，別硬彎。"
+          },
+          {
+            "phase": "pass",
+            "text": "先評估能不能用水平射束。"
           }
         ]
       },
@@ -2276,7 +2313,11 @@
           },
           {
             "phase": "bad",
-            "text": "分不清內外髁？先看腓骨頭。"
+            "text": "分不清內外髁？"
+          },
+          {
+            "phase": "bad",
+            "text": "先看腓骨頭。"
           },
           {
             "phase": "fix",
@@ -2309,7 +2350,11 @@
           },
           {
             "phase": "fix",
-            "text": "腿保持不動。內髁偏低，射束往頭側調。"
+            "text": "腿保持不動。"
+          },
+          {
+            "phase": "fix",
+            "text": "內髁偏低，射束往頭側調。"
           },
           {
             "phase": "pass",
@@ -2398,7 +2443,11 @@
           },
           {
             "phase": "pass",
-            "text": "兩道骨緣都很清楚？可能是兩髁沒疊好。"
+            "text": "兩道骨緣都很清楚？"
+          },
+          {
+            "phase": "pass",
+            "text": "可能是兩髁沒疊好。"
           }
         ]
       },
@@ -9884,6 +9933,892 @@
         ]
       }
     ],
+    "skull_towne": [
+      {
+        "id": "skull_towne_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "後腦靠板，臉朝向管球。"
+          },
+          {
+            "phase": "bad",
+            "text": "射束從額頭進，從枕部出。"
+          },
+          {
+            "phase": "bad",
+            "text": "所以這是 AP 投照。"
+          },
+          {
+            "phase": "bad",
+            "text": "看片先找枕骨中線。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往下找枕骨大孔。"
+          },
+          {
+            "phase": "pass",
+            "text": "大孔裡的短橫線，是鞍背。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看最上面，頭頂要完整。"
+          },
+          {
+            "phase": "fix",
+            "text": "中間這一大片，是枕骨。"
+          },
+          {
+            "phase": "fix",
+            "text": "整個枕骨都要入片。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看兩側的乳突。"
+          },
+          {
+            "phase": "pass",
+            "text": "有切邊，就重新對中心。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "射束往尾側打三十度。"
+          },
+          {
+            "phase": "bad",
+            "text": "從眉間上方六公分進去。"
+          },
+          {
+            "phase": "fix",
+            "text": "先摸到眉間，再沿中線往上量。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭頂到顱底，都要在照野內。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_oml",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "後腦靠板，其實還不夠。"
+          },
+          {
+            "phase": "bad",
+            "text": "OML 是外眼角到外耳道的連線。"
+          },
+          {
+            "phase": "fix",
+            "text": "前端翹起來，是下巴還沒收。"
+          },
+          {
+            "phase": "pass",
+            "text": "把下巴收一點。"
+          },
+          {
+            "phase": "pass",
+            "text": "收到 OML 垂直於板。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "看鞍背到大孔兩側的距離。"
+          },
+          {
+            "phase": "bad",
+            "text": "左右兩邊要一樣寬。"
+          },
+          {
+            "phase": "fix",
+            "text": "病人右側比較窄，是臉轉向右。"
+          },
+          {
+            "phase": "fix",
+            "text": "往左轉回來，轉到兩邊一樣寬。"
+          },
+          {
+            "phase": "pass",
+            "text": "病人左側比較窄，是臉轉向左。"
+          },
+          {
+            "phase": "pass",
+            "text": "往右轉回來，轉到兩邊一樣寬。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_chin",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找枕骨大孔，再找鞍背。"
+          },
+          {
+            "phase": "bad",
+            "text": "鞍背要落在大孔裡面。"
+          },
+          {
+            "phase": "fix",
+            "text": "鞍背高於大孔，是下巴太高。"
+          },
+          {
+            "phase": "fix",
+            "text": "收下巴，收到 OML 垂直於板。"
+          },
+          {
+            "phase": "pass",
+            "text": "鞍背太低，是下巴太低。"
+          },
+          {
+            "phase": "pass",
+            "text": "抬下巴，抬到 OML 垂直於板。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_beam",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "OML 已經對了，鞍背還是不對。"
+          },
+          {
+            "phase": "bad",
+            "text": "這時候頭不要動，去看管球。"
+          },
+          {
+            "phase": "fix",
+            "text": "鞍背高於大孔，是角度不足。"
+          },
+          {
+            "phase": "fix",
+            "text": "加大尾側角，調回三十度。"
+          },
+          {
+            "phase": "pass",
+            "text": "鞍背太低，是角度太大。"
+          },
+          {
+            "phase": "pass",
+            "text": "減少尾側角，調回三十度。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_stiff",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "病人的下巴收不下來。"
+          },
+          {
+            "phase": "bad",
+            "text": "不要強迫病人低頭。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭停在這裡，改調射束。"
+          },
+          {
+            "phase": "pass",
+            "text": "加大尾側角，和 OML 夾三十度。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_foramen",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看兩側岩骨的中間。"
+          },
+          {
+            "phase": "bad",
+            "text": "這條弧線，是枕骨大孔的上緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "裡面這條短橫線，是鞍背。"
+          },
+          {
+            "phase": "pass",
+            "text": "旁邊這條，是大孔的側緣。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_ridge",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看一側的岩骨嵴。"
+          },
+          {
+            "phase": "fix",
+            "text": "再比另一側，高低要接近。"
+          },
+          {
+            "phase": "pass",
+            "text": "外側像蜂窩的，是乳突氣室。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_detail",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "枕骨是這張片的重點。"
+          },
+          {
+            "phase": "fix",
+            "text": "旁邊這條縫，是人字縫。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看顱骨外緣，要銳利。"
+          },
+          {
+            "phase": "pass",
+            "text": "邊緣都模糊，先想到移動。"
+          }
+        ]
+      },
+      {
+        "id": "skull_towne_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "拿 PA 片一起對照。"
+          },
+          {
+            "phase": "bad",
+            "text": "先找頭頂。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看顱骨外緣。"
+          },
+          {
+            "phase": "pass",
+            "text": "PA 的岩骨，在眼眶裡面。"
+          },
+          {
+            "phase": "pass",
+            "text": "Towne 的岩骨，在大孔兩旁。"
+          }
+        ]
+      }
+    ],
+    "skull_smv": [
+      {
+        "id": "skull_smv_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "脖子後仰，頭頂靠板。"
+          },
+          {
+            "phase": "bad",
+            "text": "射束從下巴下方進，從頭頂出。"
+          },
+          {
+            "phase": "bad",
+            "text": "看片先找上面的頦部。"
+          },
+          {
+            "phase": "fix",
+            "text": "旁邊白色的，是牙齒。"
+          },
+          {
+            "phase": "pass",
+            "text": "再往下找枕骨大孔。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_safety",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "後仰之前，先問頸椎有沒有受傷。"
+          },
+          {
+            "phase": "bad",
+            "text": "還沒排除，就不要做。"
+          },
+          {
+            "phase": "fix",
+            "text": "照野要包到顱骨兩側。"
+          },
+          {
+            "phase": "pass",
+            "text": "後面要包到枕骨。"
+          },
+          {
+            "phase": "pass",
+            "text": "這張片的枕骨，被切到了。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先摸到一側的下顎角。"
+          },
+          {
+            "phase": "fix",
+            "text": "再摸另一側的下顎角。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩側的中點，就是中心。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束要垂直於 IOML。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_ioml",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "IOML 是眶下緣到外耳道的連線。"
+          },
+          {
+            "phase": "bad",
+            "text": "它要平行於板。"
+          },
+          {
+            "phase": "fix",
+            "text": "還沒平行，是頭仰得不夠。"
+          },
+          {
+            "phase": "pass",
+            "text": "請病人再慢慢後仰。"
+          },
+          {
+            "phase": "pass",
+            "text": "仰到 IOML 平行於板。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_extension",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看頦部和額骨前緣。"
+          },
+          {
+            "phase": "bad",
+            "text": "兩個要疊在一起。"
+          },
+          {
+            "phase": "fix",
+            "text": "頦部退到額骨後面，是仰不夠。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往後仰，仰到兩個重疊。"
+          },
+          {
+            "phase": "pass",
+            "text": "頦部伸到額骨前面，是仰過頭。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭收回一點，收到兩個重疊。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "看髁突到顱骨外緣的距離。"
+          },
+          {
+            "phase": "bad",
+            "text": "左右兩邊要一樣寬。"
+          },
+          {
+            "phase": "fix",
+            "text": "病人右側比較窄，是頭頂歪向左。"
+          },
+          {
+            "phase": "fix",
+            "text": "把頭頂往右扶正。"
+          },
+          {
+            "phase": "pass",
+            "text": "病人左側比較窄，是頭頂歪向右。"
+          },
+          {
+            "phase": "pass",
+            "text": "把頭頂往左扶正。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "看下巴到枕骨大孔的中線。"
+          },
+          {
+            "phase": "bad",
+            "text": "它要和片子的邊緣平行。"
+          },
+          {
+            "phase": "fix",
+            "text": "下巴偏向病人的右側。"
+          },
+          {
+            "phase": "fix",
+            "text": "往左轉回來，轉到中線變正。"
+          },
+          {
+            "phase": "pass",
+            "text": "下巴偏向病人的左側。"
+          },
+          {
+            "phase": "pass",
+            "text": "往右轉回來，轉到中線變正。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_stiff",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "病人的脖子仰不夠。"
+          },
+          {
+            "phase": "bad",
+            "text": "不要強迫病人後仰。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭停在這裡，改轉射束。"
+          },
+          {
+            "phase": "pass",
+            "text": "轉到射束垂直於 IOML。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_condyle",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找一側的髁突。"
+          },
+          {
+            "phase": "fix",
+            "text": "下方比較白的，是岩骨。"
+          },
+          {
+            "phase": "fix",
+            "text": "髁突要在岩骨的前方。"
+          },
+          {
+            "phase": "pass",
+            "text": "再比另一側，兩邊要對稱。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_foramen",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找中線上的枕骨大孔。"
+          },
+          {
+            "phase": "fix",
+            "text": "裡面這塊，是第二頸椎的齒突。"
+          },
+          {
+            "phase": "pass",
+            "text": "沿中線往上，看到鼻中隔。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_detail",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看一側的顴弓。"
+          },
+          {
+            "phase": "fix",
+            "text": "再比另一側，兩邊要對稱。"
+          },
+          {
+            "phase": "pass",
+            "text": "黑色箭頭指的，是軟組織鈣化。"
+          },
+          {
+            "phase": "pass",
+            "text": "它不是骨頭。"
+          }
+        ]
+      },
+      {
+        "id": "skull_smv_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "拿側位片一起對照。"
+          },
+          {
+            "phase": "bad",
+            "text": "先找額骨前緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "再找下顎角。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看牙齒，兩張都找得到。"
+          }
+        ]
+      }
+    ],
+    "skull_stenvers": [
+      {
+        "id": "skull_stenvers_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "受檢側的顴骨靠板。"
+          },
+          {
+            "phase": "bad",
+            "text": "臉轉向對側。"
+          },
+          {
+            "phase": "bad",
+            "text": "先找受檢側的乳突。"
+          },
+          {
+            "phase": "fix",
+            "text": "內側這條，是眼眶外緣。"
+          },
+          {
+            "phase": "pass",
+            "text": "外側最下面，是乳突尖。"
+          },
+          {
+            "phase": "pass",
+            "text": "這張片沒有側標，要查病例紀錄。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看外側，乳突尖要完整。"
+          },
+          {
+            "phase": "fix",
+            "text": "往上看，乳突氣室都要入片。"
+          },
+          {
+            "phase": "pass",
+            "text": "往內要到岩骨尖。"
+          },
+          {
+            "phase": "pass",
+            "text": "有切邊，就重新對中心。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "射束從後面往前打。"
+          },
+          {
+            "phase": "bad",
+            "text": "往頭側打十二度。"
+          },
+          {
+            "phase": "fix",
+            "text": "先摸到枕外粗隆。"
+          },
+          {
+            "phase": "fix",
+            "text": "再找離板側的外耳道。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩點的中點，就是中心。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_turn",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "岩骨在頭裡面，是斜的。"
+          },
+          {
+            "phase": "bad",
+            "text": "臉朝正前方，岩骨就會縮短。"
+          },
+          {
+            "phase": "fix",
+            "text": "額頭、鼻子和受檢側顴骨靠板。"
+          },
+          {
+            "phase": "pass",
+            "text": "岩骨要接近平行於板。"
+          },
+          {
+            "phase": "pass",
+            "text": "把臉轉向對側四十五度。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "看眼眶外緣和岩骨尖。"
+          },
+          {
+            "phase": "bad",
+            "text": "兩個要分開。"
+          },
+          {
+            "phase": "fix",
+            "text": "兩個靠太近，是旋轉不足。"
+          },
+          {
+            "phase": "fix",
+            "text": "臉再轉向對側，轉到四十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "離得太遠，是旋轉過度。"
+          },
+          {
+            "phase": "pass",
+            "text": "臉往受檢側轉回，轉到四十五度。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_chin",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找岩骨嵴，再找顱底後緣。"
+          },
+          {
+            "phase": "bad",
+            "text": "上下要分得開。"
+          },
+          {
+            "phase": "fix",
+            "text": "離得太遠，是下巴太高。"
+          },
+          {
+            "phase": "fix",
+            "text": "收下巴，收到 OML 抬高五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "靠得太近，是下巴太低。"
+          },
+          {
+            "phase": "pass",
+            "text": "抬下巴，抬到 OML 抬高五度。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_beam",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "OML 已經對了，距離還是不對。"
+          },
+          {
+            "phase": "bad",
+            "text": "這時候頭不要動，去看管球。"
+          },
+          {
+            "phase": "fix",
+            "text": "離得太遠，是角度不足。"
+          },
+          {
+            "phase": "fix",
+            "text": "加大頭側角，調回十二度。"
+          },
+          {
+            "phase": "pass",
+            "text": "靠得太近，是角度太大。"
+          },
+          {
+            "phase": "pass",
+            "text": "減少頭側角，調回十二度。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_tell",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左右的距離，看旋轉。"
+          },
+          {
+            "phase": "bad",
+            "text": "上下的距離，看下巴。"
+          },
+          {
+            "phase": "fix",
+            "text": "左右靠太近，是旋轉不足。"
+          },
+          {
+            "phase": "fix",
+            "text": "把臉再轉向對側。"
+          },
+          {
+            "phase": "pass",
+            "text": "上下靠太近，是下巴太低。"
+          },
+          {
+            "phase": "pass",
+            "text": "把下巴抬回來。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_ridge",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看外側，這條是岩骨嵴。"
+          },
+          {
+            "phase": "fix",
+            "text": "順著往內，走到岩骨尖。"
+          },
+          {
+            "phase": "pass",
+            "text": "再往內，是眼眶外緣。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_canal",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找到岩骨嵴。"
+          },
+          {
+            "phase": "fix",
+            "text": "往內下方，找橫的透亮帶。"
+          },
+          {
+            "phase": "fix",
+            "text": "這條就是內耳道。"
+          },
+          {
+            "phase": "pass",
+            "text": "再往內，就是岩骨尖。"
+          },
+          {
+            "phase": "pass",
+            "text": "看不清楚，先回頭查擺位。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_detail",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看乳突氣室，像蜂窩一樣。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看乳突尖。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看顱骨外緣，要銳利。"
+          },
+          {
+            "phase": "pass",
+            "text": "邊緣都模糊，先想到移動。"
+          }
+        ]
+      },
+      {
+        "id": "skull_stenvers_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "拿 PA 片一起對照。"
+          },
+          {
+            "phase": "bad",
+            "text": "先找眼眶外緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "PA 的岩骨，疊在眼眶裡。"
+          },
+          {
+            "phase": "fix",
+            "text": "Stenvers 的，移到眼眶外側。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看乳突氣室。"
+          }
+        ]
+      }
+    ],
     "sinus_waters": [
       {
         "id": "sinus_waters_marker",
@@ -12092,7 +13027,11 @@
         "cues": [
           {
             "phase": "bad",
-            "text": "先找側標。這裡是 L，左邊。"
+            "text": "先找側標。"
+          },
+          {
+            "phase": "bad",
+            "text": "這裡是 L，左邊。"
           },
           {
             "phase": "fix",
@@ -14652,6 +15591,232 @@
           {
             "phase": "pass",
             "text": "標記、屈膝和承重都要查。"
+          }
+        ]
+      }
+    ],
+    "knee_merchant": [
+      {
+        "id": "knee_merchant_01",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "這張片沒有左右標記。"
+          },
+          {
+            "phase": "fix",
+            "text": "先查原始紀錄，不能用猜的。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束從大腿側，往足側走。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_02",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "病人仰臥，膝蓋彎在床尾外。"
+          },
+          {
+            "phase": "fix",
+            "text": "膝下墊高，大腿和床面平行。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩腳併攏，小腿用帶子固定。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_03",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩膝一起拍，中心在兩膝中間。"
+          },
+          {
+            "phase": "bad",
+            "text": "高度對準髕股關節。"
+          },
+          {
+            "phase": "fix",
+            "text": "中心偏一邊，就移回中間。"
+          },
+          {
+            "phase": "pass",
+            "text": "分開拍，中心移回那一側關節。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_04",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "大腿一用力，髕骨會被拉回去。"
+          },
+          {
+            "phase": "fix",
+            "text": "墊好頭和背，請病人放鬆。"
+          },
+          {
+            "phase": "pass",
+            "text": "摸摸大腿前面，確定是軟的。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_05",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "上面這塊，是髕骨。"
+          },
+          {
+            "phase": "fix",
+            "text": "下面凹進去的，是滑車溝。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩邊凸起，外髁通常比較高。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_06",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看髕骨的後緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看下面滑車的骨緣。"
+          },
+          {
+            "phase": "pass",
+            "text": "中間這條縫，要完全打開。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_07",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "標準是膝蓋彎四十五度。"
+          },
+          {
+            "phase": "fix",
+            "text": "彎太少，脛骨粗隆擋住間隙。"
+          },
+          {
+            "phase": "fix",
+            "text": "再彎一點，回到四十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "彎太多，髕骨陷進滑車溝。"
+          },
+          {
+            "phase": "pass",
+            "text": "伸直一點，回到四十五度。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_08",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "射束太陡，脛骨粗隆擋住間隙。"
+          },
+          {
+            "phase": "fix",
+            "text": "先確認膝蓋彎四十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束放平，回到三十度。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_09",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "標準是髕骨朝正上方。"
+          },
+          {
+            "phase": "fix",
+            "text": "外髁變低，內髁變高，是外旋。"
+          },
+          {
+            "phase": "fix",
+            "text": "整條腿往內轉回來。"
+          },
+          {
+            "phase": "pass",
+            "text": "外髁比平常更高，是內旋。"
+          },
+          {
+            "phase": "pass",
+            "text": "整條腿往外轉回來。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_10",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "髕骨裡面，要看得到骨小樑。"
+          },
+          {
+            "phase": "fix",
+            "text": "前面的軟組織，也要看得到。"
+          },
+          {
+            "phase": "pass",
+            "text": "骨緣有拖影，請病人別動。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_11",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "畫面右邊這膝，髕骨往外偏。"
+          },
+          {
+            "phase": "fix",
+            "text": "外側的間隙，也比較窄。"
+          },
+          {
+            "phase": "pass",
+            "text": "這可能是病變，別硬轉腿。"
+          }
+        ]
+      },
+      {
+        "id": "knee_merchant_12",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩膝一起看，比較髕骨位置。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看兩邊的間隙有沒有打開。"
+          },
+          {
+            "phase": "pass",
+            "text": "標記、角度和中心都要核對。"
           }
         ]
       }
@@ -17530,6 +18695,2862 @@
           {
             "phase": "pass",
             "text": "載距突，兩張都找一遍。"
+          }
+        ]
+      }
+    ],
+    "mandible_oblique": [
+      {
+        "id": "mandible_oblique_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看側標 R，這張是右側。"
+          },
+          {
+            "phase": "bad",
+            "text": "受檢側的臉頰，貼著板。"
+          },
+          {
+            "phase": "fix",
+            "text": "從最前面的頦部開始看。"
+          },
+          {
+            "phase": "pass",
+            "text": "往後走，看到下顎角。"
+          },
+          {
+            "phase": "pass",
+            "text": "左右兩側，要分開各照一張。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看後面，找髁突的區域。"
+          },
+          {
+            "phase": "bad",
+            "text": "它和顱底重疊，要仔細找。"
+          },
+          {
+            "phase": "fix",
+            "text": "往下看，下顎角要完整。"
+          },
+          {
+            "phase": "pass",
+            "text": "往前看到頦部，不能切到。"
+          },
+          {
+            "phase": "pass",
+            "text": "有切邊，就重新對中心。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先摸到離板側的下顎角。"
+          },
+          {
+            "phase": "fix",
+            "text": "往下量約五公分，對中心。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束往頭側，打二十五度。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_neck",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先問外傷史，再看醫囑。"
+          },
+          {
+            "phase": "bad",
+            "text": "頸椎沒排除，不可移動脖子。"
+          },
+          {
+            "phase": "fix",
+            "text": "下巴收太多，會靠近頸椎。"
+          },
+          {
+            "phase": "fix",
+            "text": "下顎枝就可能被擋住。"
+          },
+          {
+            "phase": "pass",
+            "text": "確認可以動，才抬下巴。"
+          },
+          {
+            "phase": "pass",
+            "text": "下巴往前抬，離開頸椎。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_beam",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找對側的下顎下緣。"
+          },
+          {
+            "phase": "bad",
+            "text": "兩側重疊，就看不清楚。"
+          },
+          {
+            "phase": "fix",
+            "text": "這是頭側角不足。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭不要動，去看管球。"
+          },
+          {
+            "phase": "pass",
+            "text": "加到頭側二十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩側下顎就分開了。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩眼連線，要垂直於板。"
+          },
+          {
+            "phase": "bad",
+            "text": "再看兩側下顎分開多少。"
+          },
+          {
+            "phase": "fix",
+            "text": "重疊變多，是頭頂歪離板。"
+          },
+          {
+            "phase": "fix",
+            "text": "把頭頂扶向板，扶到垂直。"
+          },
+          {
+            "phase": "pass",
+            "text": "分得太開，是頭頂歪向板。"
+          },
+          {
+            "phase": "pass",
+            "text": "把頭頂扶離板，扶到垂直。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_part",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先問清楚，要看哪個部位。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭轉零度，主要看下顎枝。"
+          },
+          {
+            "phase": "fix",
+            "text": "這時候，頦部會縮短。"
+          },
+          {
+            "phase": "pass",
+            "text": "看頦部，轉向板四十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "看體部三十度，看整側十五度。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_away",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看下顎枝，要完整露出。"
+          },
+          {
+            "phase": "fix",
+            "text": "被對側蓋住，是臉轉離板。"
+          },
+          {
+            "phase": "pass",
+            "text": "把臉轉回來，朝向板十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "受檢側的下顎枝就露出來。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_ramus",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找髁突的大概區域。"
+          },
+          {
+            "phase": "fix",
+            "text": "順著下顎枝後緣往下看。"
+          },
+          {
+            "phase": "fix",
+            "text": "骨緣要連續，不能中斷。"
+          },
+          {
+            "phase": "pass",
+            "text": "走到底，就是下顎角。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_body",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先沿著體部下緣看。"
+          },
+          {
+            "phase": "bad",
+            "text": "看骨緣有沒有中斷。"
+          },
+          {
+            "phase": "fix",
+            "text": "裡面細長的暗帶，是下顎管。"
+          },
+          {
+            "phase": "fix",
+            "text": "這是正常構造，不是骨折。"
+          },
+          {
+            "phase": "pass",
+            "text": "再往後走，看到下顎角。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_supine",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "病人不能動，就仰臥照。"
+          },
+          {
+            "phase": "bad",
+            "text": "不要移動脖子。"
+          },
+          {
+            "phase": "fix",
+            "text": "板直立，貼著受檢側的臉。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束水平，往頭側三十度。"
+          },
+          {
+            "phase": "pass",
+            "text": "肩膀擋住，先把肩膀放低。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_oblique_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "整張片，再核對一次。"
+          },
+          {
+            "phase": "bad",
+            "text": "先看兩側下顎有沒有分開。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看頸椎有沒有擋住下顎枝。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看髁突到頦部。"
+          },
+          {
+            "phase": "pass",
+            "text": "有一項不對，就回頭找原因。"
+          }
+        ]
+      }
+    ],
+    "mandible_pa": [
+      {
+        "id": "mandible_pa_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "這是頭顱 PA 片，拿來看下顎。"
+          },
+          {
+            "phase": "bad",
+            "text": "頦部要在中線。"
+          },
+          {
+            "phase": "fix",
+            "text": "射束從後腦進，從臉出來。"
+          },
+          {
+            "phase": "fix",
+            "text": "先看這一側的下顎角。"
+          },
+          {
+            "phase": "pass",
+            "text": "再比另一側的下顎角。"
+          },
+          {
+            "phase": "pass",
+            "text": "曝光前，先核對側標。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看上面，兩側都有髁突。"
+          },
+          {
+            "phase": "fix",
+            "text": "往下看，下顎角要完整。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看頦部，不能切到。"
+          },
+          {
+            "phase": "pass",
+            "text": "有切邊，就重新對中心。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先摸到一側的下顎角。"
+          },
+          {
+            "phase": "fix",
+            "text": "再摸另一側的下顎角。"
+          },
+          {
+            "phase": "fix",
+            "text": "中心就在這個高度。"
+          },
+          {
+            "phase": "pass",
+            "text": "在中線對中心，射束垂直。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束會從嘴唇的高度出來。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_oml",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "只有鼻子貼板，還不夠。"
+          },
+          {
+            "phase": "bad",
+            "text": "OML 沒有垂直於板。"
+          },
+          {
+            "phase": "fix",
+            "text": "這時候，下巴太高。"
+          },
+          {
+            "phase": "fix",
+            "text": "下顎枝會疊到顳骨。"
+          },
+          {
+            "phase": "pass",
+            "text": "收下巴，額頭也要貼板。"
+          },
+          {
+            "phase": "pass",
+            "text": "OML 就垂直於板。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "比下顎枝到顱骨外緣的間距。"
+          },
+          {
+            "phase": "bad",
+            "text": "標準是兩側一樣寬。"
+          },
+          {
+            "phase": "fix",
+            "text": "右側較窄，是臉轉向右。"
+          },
+          {
+            "phase": "fix",
+            "text": "往左轉回，轉到一樣寬。"
+          },
+          {
+            "phase": "pass",
+            "text": "左側較窄，是臉轉向左。"
+          },
+          {
+            "phase": "pass",
+            "text": "往右轉回，轉到一樣寬。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "頭有沒有歪，看下顎角。"
+          },
+          {
+            "phase": "bad",
+            "text": "標準是兩側一樣高。"
+          },
+          {
+            "phase": "fix",
+            "text": "右側較高，是頭頂歪向左。"
+          },
+          {
+            "phase": "fix",
+            "text": "把頭頂扶正，扶到同高。"
+          },
+          {
+            "phase": "pass",
+            "text": "左側較高，是頭頂歪向右。"
+          },
+          {
+            "phase": "pass",
+            "text": "一樣把頭頂扶正。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_chin",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看下顎枝的上段。"
+          },
+          {
+            "phase": "bad",
+            "text": "它和顳骨會有一點重疊。"
+          },
+          {
+            "phase": "fix",
+            "text": "重疊太多，是下巴太高。"
+          },
+          {
+            "phase": "pass",
+            "text": "收下巴，OML 垂直於板。"
+          },
+          {
+            "phase": "pass",
+            "text": "重疊就減少了。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_axial",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "零度，是標準的照法。"
+          },
+          {
+            "phase": "bad",
+            "text": "這時候，髁突頸比較短。"
+          },
+          {
+            "phase": "fix",
+            "text": "要看清楚髁突頸，頭不要動。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束往頭側二十到二十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "髁突頸就拉長了。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_ramus",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "從髁突開始，往下看。"
+          },
+          {
+            "phase": "fix",
+            "text": "沿著下顎枝外緣走。"
+          },
+          {
+            "phase": "fix",
+            "text": "骨緣要連續，不能中斷。"
+          },
+          {
+            "phase": "pass",
+            "text": "走到底，就是下顎角。"
+          },
+          {
+            "phase": "pass",
+            "text": "左窗圈起來的，是骨折。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_body",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先沿著體部下緣看。"
+          },
+          {
+            "phase": "bad",
+            "text": "骨緣要連續。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看中線的頦部。"
+          },
+          {
+            "phase": "pass",
+            "text": "這裡和頸椎重疊，是正常的。"
+          },
+          {
+            "phase": "pass",
+            "text": "看不清楚，再加照 PA 斜位。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_condyle",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看這一側的髁突。"
+          },
+          {
+            "phase": "bad",
+            "text": "它和顳骨重疊，要仔細找。"
+          },
+          {
+            "phase": "fix",
+            "text": "再比另一側的髁突。"
+          },
+          {
+            "phase": "pass",
+            "text": "邊緣都模糊，先想到移動。"
+          },
+          {
+            "phase": "pass",
+            "text": "固定頭部，暫停呼吸再照。"
+          }
+        ]
+      },
+      {
+        "id": "mandible_pa_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左窗是斜側位，先找髁突。"
+          },
+          {
+            "phase": "fix",
+            "text": "再找下顎角。"
+          },
+          {
+            "phase": "fix",
+            "text": "斜側位只看一側。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看頦部。"
+          },
+          {
+            "phase": "pass",
+            "text": "PA 看的是左右對不對稱。"
+          }
+        ]
+      }
+    ],
+    "tmj_closed": [
+      {
+        "id": "tmj_closed_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看側標 R，這張是右側。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看標示，這張是閉口。"
+          },
+          {
+            "phase": "fix",
+            "text": "每張都要標張口或閉口。"
+          },
+          {
+            "phase": "pass",
+            "text": "受檢側的關節在這裡。"
+          },
+          {
+            "phase": "pass",
+            "text": "左右兩側都要照，才能比較。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找髁突，它要入片。"
+          },
+          {
+            "phase": "fix",
+            "text": "上方的弧線，是關節窩。"
+          },
+          {
+            "phase": "pass",
+            "text": "再往前，找關節結節。"
+          },
+          {
+            "phase": "pass",
+            "text": "有切邊，就重新對中心。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先摸離板側的外耳道口。"
+          },
+          {
+            "phase": "bad",
+            "text": "片上標的，是受檢側。"
+          },
+          {
+            "phase": "fix",
+            "text": "往前一點三公分。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往上，量五公分。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束往尾側二十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "從靠板側的關節出來。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_lateral",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "受檢側的臉，貼著板。"
+          },
+          {
+            "phase": "fix",
+            "text": "兩眼連線，要垂直於板。"
+          },
+          {
+            "phase": "pass",
+            "text": "正中矢狀面，要平行於板。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩個都對，再曝光。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_beam",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "對側關節，要離開受檢側。"
+          },
+          {
+            "phase": "bad",
+            "text": "疊上來，關節窩就看不清楚。"
+          },
+          {
+            "phase": "fix",
+            "text": "先看頭位有沒有擺正。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭位對了，才查射束角。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束加到尾側二十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩側關節就分開了。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "臉有沒有轉，從上面看。"
+          },
+          {
+            "phase": "bad",
+            "text": "標準是兩側髁突前後對齊。"
+          },
+          {
+            "phase": "fix",
+            "text": "對側往前移，是臉轉向板。"
+          },
+          {
+            "phase": "fix",
+            "text": "把臉轉離板，轉到平行。"
+          },
+          {
+            "phase": "pass",
+            "text": "對側往後移，是臉轉離板。"
+          },
+          {
+            "phase": "pass",
+            "text": "把臉轉向板，轉到平行。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "頭有沒有歪，看兩眼連線。"
+          },
+          {
+            "phase": "bad",
+            "text": "標準是垂直於板。"
+          },
+          {
+            "phase": "fix",
+            "text": "對側太近，是頭頂歪向板。"
+          },
+          {
+            "phase": "fix",
+            "text": "把頭頂扶離板，扶到垂直。"
+          },
+          {
+            "phase": "pass",
+            "text": "對側太遠，是頭頂歪離板。"
+          },
+          {
+            "phase": "pass",
+            "text": "把頭頂扶向板，扶到垂直。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_law",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "Law 是另一種照法。"
+          },
+          {
+            "phase": "bad",
+            "text": "臉向板轉十五度。"
+          },
+          {
+            "phase": "fix",
+            "text": "Law 的射束，尾側十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "本課用 Schuller，真側位。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束往尾側二十五度。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_fossa",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找關節窩的弧線。"
+          },
+          {
+            "phase": "fix",
+            "text": "閉口時，髁突在窩裡。"
+          },
+          {
+            "phase": "pass",
+            "text": "再往下，接到髁突頸。"
+          },
+          {
+            "phase": "pass",
+            "text": "關節盤在 X 光片上看不到。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_eminence",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找到髁突。"
+          },
+          {
+            "phase": "fix",
+            "text": "前方的隆起，是關節結節。"
+          },
+          {
+            "phase": "fix",
+            "text": "這裡只標大概位置。"
+          },
+          {
+            "phase": "pass",
+            "text": "後方的暗影，在外耳道附近。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_neck",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看髁突，骨緣要連續。"
+          },
+          {
+            "phase": "fix",
+            "text": "往下看到髁突頸。"
+          },
+          {
+            "phase": "fix",
+            "text": "這裡重疊多，要慢慢看。"
+          },
+          {
+            "phase": "pass",
+            "text": "再看關節窩，邊緣要清楚。"
+          },
+          {
+            "phase": "pass",
+            "text": "都模糊，先想到移動。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_closed_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左窗是張口片，比髁突。"
+          },
+          {
+            "phase": "bad",
+            "text": "張口時，髁突往前移。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看關節窩，裡面空了。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看關節結節。"
+          },
+          {
+            "phase": "pass",
+            "text": "髁突就滑到它附近。"
+          }
+        ]
+      }
+    ],
+    "tmj_open": [
+      {
+        "id": "tmj_open_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看側標 R，這張是右側。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看標示，這張是張口。"
+          },
+          {
+            "phase": "fix",
+            "text": "曝光前，記得換標示。"
+          },
+          {
+            "phase": "pass",
+            "text": "髁突已經往前移了。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_safety",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先問外傷史，再看醫囑。"
+          },
+          {
+            "phase": "fix",
+            "text": "嘴巴張不開，不要強迫。"
+          },
+          {
+            "phase": "pass",
+            "text": "不能安全張口，就停下來。"
+          },
+          {
+            "phase": "pass",
+            "text": "先問醫師，再決定。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先照閉口，頭留在原位。"
+          },
+          {
+            "phase": "fix",
+            "text": "射束和中心，都不用改。"
+          },
+          {
+            "phase": "fix",
+            "text": "一樣是尾側二十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "只請病人張開嘴。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭動了，就重新擺位。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_glide",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "閉口時，髁突在窩裡。"
+          },
+          {
+            "phase": "fix",
+            "text": "請病人慢慢張開嘴。"
+          },
+          {
+            "phase": "fix",
+            "text": "張不開，就不要強迫。"
+          },
+          {
+            "phase": "pass",
+            "text": "張到最大，髁突往前滑。"
+          },
+          {
+            "phase": "pass",
+            "text": "停住，暫停呼吸再曝光。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_short",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看關節窩，還沒空出來。"
+          },
+          {
+            "phase": "fix",
+            "text": "髁突還在窩裡。"
+          },
+          {
+            "phase": "fix",
+            "text": "可能張口不足，或活動受限。"
+          },
+          {
+            "phase": "pass",
+            "text": "能安全張口，才再張大。"
+          },
+          {
+            "phase": "pass",
+            "text": "張不開，就照實記錄。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "張口時，臉可能跟著轉。"
+          },
+          {
+            "phase": "fix",
+            "text": "對側往前移，是臉轉向板。"
+          },
+          {
+            "phase": "pass",
+            "text": "把臉轉離板，轉到平行。"
+          },
+          {
+            "phase": "pass",
+            "text": "嘴巴保持張開。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "張口時，頭可能跟著歪。"
+          },
+          {
+            "phase": "fix",
+            "text": "對側太近，是頭頂歪向板。"
+          },
+          {
+            "phase": "pass",
+            "text": "把頭頂扶離板，扶到垂直。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩側關節就分開了。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_same",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩張片的顱底，要一樣。"
+          },
+          {
+            "phase": "fix",
+            "text": "不一樣，是中間頭動了。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭回到閉口時的位置。"
+          },
+          {
+            "phase": "pass",
+            "text": "對回中心，再張口。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_slide",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找關節窩，裡面空了。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往前，找關節結節。"
+          },
+          {
+            "phase": "pass",
+            "text": "髁突離開窩，往前滑過來。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_empty",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "圓形的暗影，是關節窩。"
+          },
+          {
+            "phase": "bad",
+            "text": "它是空的，不是病灶。"
+          },
+          {
+            "phase": "fix",
+            "text": "髁突已經滑到前方。"
+          },
+          {
+            "phase": "pass",
+            "text": "後方是外耳道附近。"
+          },
+          {
+            "phase": "pass",
+            "text": "關節盤在片上看不到。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_left",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看右側，髁突往前滑。"
+          },
+          {
+            "phase": "fix",
+            "text": "左窗是左側的張口片。"
+          },
+          {
+            "phase": "fix",
+            "text": "比髁突離開窩多少。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩側不一樣，就照實記錄。"
+          },
+          {
+            "phase": "pass",
+            "text": "再由醫師判讀。"
+          }
+        ]
+      },
+      {
+        "id": "tmj_open_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左窗是閉口片，比髁突。"
+          },
+          {
+            "phase": "fix",
+            "text": "閉口時，髁突在窩裡。"
+          },
+          {
+            "phase": "fix",
+            "text": "張口以後，窩就空出來。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看關節結節。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩張片的頭位要一樣。"
+          }
+        ]
+      }
+    ],
+    "zygoma_smv": [
+      {
+        "id": "zygoma_smv_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看側標 L，這邊是左側。"
+          },
+          {
+            "phase": "fix",
+            "text": "另一邊，就是病人右側。"
+          },
+          {
+            "phase": "fix",
+            "text": "片子上方，是臉的前面。"
+          },
+          {
+            "phase": "pass",
+            "text": "右側的顴弓在這裡。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束從下巴下方進。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_safety",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先問外傷史，再看醫囑。"
+          },
+          {
+            "phase": "bad",
+            "text": "頸椎沒排除，就不要做。"
+          },
+          {
+            "phase": "fix",
+            "text": "不可強迫病人後仰。"
+          },
+          {
+            "phase": "pass",
+            "text": "後仰會痛，就停下來。"
+          },
+          {
+            "phase": "pass",
+            "text": "先回報醫師。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找這一側的顴弓。"
+          },
+          {
+            "phase": "fix",
+            "text": "再找另一側的顴弓。"
+          },
+          {
+            "phase": "fix",
+            "text": "中心在兩側的中間。"
+          },
+          {
+            "phase": "pass",
+            "text": "下巴聯合下方約四公分。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束垂直於 IOML。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_ioml",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "頭還沒仰夠。"
+          },
+          {
+            "phase": "bad",
+            "text": "IOML 沒有平行於板。"
+          },
+          {
+            "phase": "fix",
+            "text": "先把設備準備好。"
+          },
+          {
+            "phase": "fix",
+            "text": "再請病人慢慢後仰。"
+          },
+          {
+            "phase": "pass",
+            "text": "仰到 IOML 平行於板。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_extension",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "顴弓變形，或是被擋住。"
+          },
+          {
+            "phase": "bad",
+            "text": "先查有沒有仰頭不足。"
+          },
+          {
+            "phase": "fix",
+            "text": "確認可以動，才請他再仰。"
+          },
+          {
+            "phase": "pass",
+            "text": "仰到 IOML 平行於板。"
+          },
+          {
+            "phase": "pass",
+            "text": "做不到就停，不要強迫。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩側顴弓，要露出一樣多。"
+          },
+          {
+            "phase": "fix",
+            "text": "右側被擋，是頭頂歪向右。"
+          },
+          {
+            "phase": "fix",
+            "text": "把頭頂扶正，就露出來。"
+          },
+          {
+            "phase": "pass",
+            "text": "左側被擋，是頭頂歪向左。"
+          },
+          {
+            "phase": "pass",
+            "text": "一樣把頭頂扶正。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左右不對稱，先看中線。"
+          },
+          {
+            "phase": "bad",
+            "text": "中線直，才想到受傷。"
+          },
+          {
+            "phase": "fix",
+            "text": "下巴偏右，是頭轉了。"
+          },
+          {
+            "phase": "fix",
+            "text": "往左轉回，中線就直。"
+          },
+          {
+            "phase": "pass",
+            "text": "下巴偏左，就往右轉回。"
+          },
+          {
+            "phase": "pass",
+            "text": "這張的左側，是真的骨折。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_stiff",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "脖子仰不夠。"
+          },
+          {
+            "phase": "bad",
+            "text": "IOML 沒有平行於板。"
+          },
+          {
+            "phase": "fix",
+            "text": "不要強迫，頭停在原位。"
+          },
+          {
+            "phase": "pass",
+            "text": "改轉射束，不動頭。"
+          },
+          {
+            "phase": "pass",
+            "text": "讓它垂直於 IOML。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_arch",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找前面的顴骨。"
+          },
+          {
+            "phase": "fix",
+            "text": "沿著顴弓往後看。"
+          },
+          {
+            "phase": "fix",
+            "text": "線條要連續，不能中斷。"
+          },
+          {
+            "phase": "pass",
+            "text": "走到後面，是顳骨端。"
+          },
+          {
+            "phase": "pass",
+            "text": "它很靠近照野下緣。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_compare",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看右側，線條連續。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看左側，這裡斷開了。"
+          },
+          {
+            "phase": "fix",
+            "text": "這是骨折，不是擺位。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩側都從顴骨往後看。"
+          },
+          {
+            "phase": "pass",
+            "text": "有中斷，就照實記錄。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_detail",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看後端，不能切到。"
+          },
+          {
+            "phase": "bad",
+            "text": "這張片離片邊很近。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看顴弓，骨緣要清楚。"
+          },
+          {
+            "phase": "fix",
+            "text": "都模糊，先想到移動。"
+          },
+          {
+            "phase": "pass",
+            "text": "往前看，顴骨也要入片。"
+          }
+        ]
+      },
+      {
+        "id": "zygoma_smv_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左窗是頭顱 SMV。"
+          },
+          {
+            "phase": "bad",
+            "text": "先比右側的顴弓。"
+          },
+          {
+            "phase": "fix",
+            "text": "再比左側的顴弓。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看下顎骨的位置。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩張片的頭位是一樣的。"
+          }
+        ]
+      }
+    ],
+    "skull_ap": [
+      {
+        "id": "skull_ap_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看側標 R，這邊是右側。"
+          },
+          {
+            "phase": "bad",
+            "text": "病人背對板，後腦靠板。"
+          },
+          {
+            "phase": "fix",
+            "text": "射束從眉間進，從後腦出。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看額骨的中線。"
+          },
+          {
+            "phase": "pass",
+            "text": "沿中線往下，看到鼻中隔。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看最上面，頭頂要完整。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看兩側，皮膚緣要入片。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看顱底，要照到乳突。"
+          },
+          {
+            "phase": "pass",
+            "text": "有切邊，就重新對中心。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "射束垂直於板，對準眉間。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭頂被切，是中心太低。"
+          },
+          {
+            "phase": "pass",
+            "text": "顱底被切，是中心太高。"
+          },
+          {
+            "phase": "pass",
+            "text": "把中心移回眉間就好。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_oml",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "後腦靠板，其實還不夠。"
+          },
+          {
+            "phase": "bad",
+            "text": "下巴翹著，OML 就沒有垂直。"
+          },
+          {
+            "phase": "fix",
+            "text": "OML 是外眼角到外耳道的連線。"
+          },
+          {
+            "phase": "pass",
+            "text": "把下巴收一點。"
+          },
+          {
+            "phase": "pass",
+            "text": "收到 OML 垂直於板。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "看眼眶外緣，到顱骨外緣。"
+          },
+          {
+            "phase": "bad",
+            "text": "左右兩邊要一樣寬。"
+          },
+          {
+            "phase": "fix",
+            "text": "右側較窄，是臉轉向右。"
+          },
+          {
+            "phase": "fix",
+            "text": "往左轉回，轉到一樣寬。"
+          },
+          {
+            "phase": "pass",
+            "text": "左側較窄，是臉轉向左。"
+          },
+          {
+            "phase": "pass",
+            "text": "往右轉回，轉到一樣寬。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_chin",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找眼眶上緣，再找岩骨嵴。"
+          },
+          {
+            "phase": "bad",
+            "text": "岩骨嵴要靠近眼眶上緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "岩骨嵴太低，是下巴太高。"
+          },
+          {
+            "phase": "fix",
+            "text": "收下巴，OML 回到垂直。"
+          },
+          {
+            "phase": "pass",
+            "text": "岩骨嵴太高，是下巴太低。"
+          },
+          {
+            "phase": "pass",
+            "text": "抬下巴，OML 回到垂直。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_beam",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "AP 的射束角，和 PA 相反。"
+          },
+          {
+            "phase": "bad",
+            "text": "OML 對了，才查管球。"
+          },
+          {
+            "phase": "fix",
+            "text": "岩骨嵴太低，是太偏頭側。"
+          },
+          {
+            "phase": "fix",
+            "text": "減少頭側角，調回零度。"
+          },
+          {
+            "phase": "pass",
+            "text": "岩骨嵴太高，是太偏尾側。"
+          },
+          {
+            "phase": "pass",
+            "text": "減少尾側角，調回零度。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_stiff",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "下巴收不下來。"
+          },
+          {
+            "phase": "bad",
+            "text": "OML 沒有垂直於板。"
+          },
+          {
+            "phase": "fix",
+            "text": "不要強迫，頭停在原位。"
+          },
+          {
+            "phase": "pass",
+            "text": "管球往尾側轉。"
+          },
+          {
+            "phase": "pass",
+            "text": "讓射束和 OML 平行。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_versus",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "AP 的眼眶，離板比較遠。"
+          },
+          {
+            "phase": "bad",
+            "text": "片上的眼眶，就會放大。"
+          },
+          {
+            "phase": "fix",
+            "text": "眼睛靠近管球，劑量也較高。"
+          },
+          {
+            "phase": "pass",
+            "text": "轉成 PA，眼眶靠近板。"
+          },
+          {
+            "phase": "pass",
+            "text": "放大就變少了。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_ridge",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找眼眶上緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往下，找岩骨嵴。"
+          },
+          {
+            "phase": "fix",
+            "text": "它在眼眶的上三分之一。"
+          },
+          {
+            "phase": "pass",
+            "text": "眼眶裡較白的，是岩骨。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_detail",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看顱骨外緣，要銳利。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看額竇的邊緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "都模糊，先想到移動。"
+          },
+          {
+            "phase": "pass",
+            "text": "這裡是乳突氣室。"
+          },
+          {
+            "phase": "pass",
+            "text": "耳環和髮夾，要先取下。"
+          }
+        ]
+      },
+      {
+        "id": "skull_ap_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左窗是 PA 課的片，先找額竇。"
+          },
+          {
+            "phase": "fix",
+            "text": "再找眼眶上緣。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後比岩骨嵴的高低。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩張片是不同的病人。"
+          }
+        ]
+      }
+    ],
+    "nasal_lateral": [
+      {
+        "id": "nasal_lateral_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "這張片沒有 R，也沒有 L。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭擺側位，受檢側貼板。"
+          },
+          {
+            "phase": "pass",
+            "text": "側標，標靠板的那一側。"
+          },
+          {
+            "phase": "pass",
+            "text": "曝光前，先核對醫囑。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看上面，要有額鼻縫。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看下面，要有前鼻棘。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看鼻尖的軟組織。"
+          },
+          {
+            "phase": "pass",
+            "text": "照野約十公分見方就好。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先摸鼻根最凹的地方。"
+          },
+          {
+            "phase": "bad",
+            "text": "那裡就是 nasion。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往下一點二五公分。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束垂直於板，對準這裡。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_safety",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "病人受傷，先別急著轉頭。"
+          },
+          {
+            "phase": "fix",
+            "text": "先問受傷經過，再看醫囑。"
+          },
+          {
+            "phase": "pass",
+            "text": "頸椎沒確認，就停下來。"
+          },
+          {
+            "phase": "pass",
+            "text": "先問醫師，不要扶下巴。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "前後分開，就是旋轉。"
+          },
+          {
+            "phase": "bad",
+            "text": "往哪邊轉，要看病人的臉。"
+          },
+          {
+            "phase": "fix",
+            "text": "臉朝向板，前後會分開。"
+          },
+          {
+            "phase": "fix",
+            "text": "轉離板，轉到前後重疊。"
+          },
+          {
+            "phase": "pass",
+            "text": "臉離開板，前後也會分開。"
+          },
+          {
+            "phase": "pass",
+            "text": "轉向板，轉到前後重疊。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "上下分開，就是側傾。"
+          },
+          {
+            "phase": "bad",
+            "text": "往哪邊歪，要看病人的頭。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭頂歪向板，上下會分開。"
+          },
+          {
+            "phase": "fix",
+            "text": "扶離板，扶到上下重疊。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭頂歪離板，上下也會分開。"
+          },
+          {
+            "phase": "pass",
+            "text": "扶向板，扶到上下重疊。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_chin",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "IOML 是眶下緣到外耳道。"
+          },
+          {
+            "phase": "bad",
+            "text": "它要和板的上下緣平行。"
+          },
+          {
+            "phase": "fix",
+            "text": "前端太高，是下巴太高。"
+          },
+          {
+            "phase": "fix",
+            "text": "收下巴，收到平行。"
+          },
+          {
+            "phase": "pass",
+            "text": "前端太低，是下巴太低。"
+          },
+          {
+            "phase": "pass",
+            "text": "抬下巴，抬到平行。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_high",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "前鼻棘沒有入片。"
+          },
+          {
+            "phase": "bad",
+            "text": "這是中心太高了。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭不要動，只移中心。"
+          },
+          {
+            "phase": "pass",
+            "text": "中心往下移。"
+          },
+          {
+            "phase": "pass",
+            "text": "前鼻棘就入片了。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_bone",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找額鼻縫，鼻骨從這裡開始。"
+          },
+          {
+            "phase": "fix",
+            "text": "沿著骨緣，往前下方看。"
+          },
+          {
+            "phase": "pass",
+            "text": "看到下端，骨頭很薄。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_spine",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找前鼻棘，它是小尖刺。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看鼻部的軟組織。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看鼻尖的皮膚緣。"
+          },
+          {
+            "phase": "pass",
+            "text": "太黑看不到，就檢查曝光。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_line",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "看到細線，先看方向。"
+          },
+          {
+            "phase": "fix",
+            "text": "和鼻樑平行，可能是正常的。"
+          },
+          {
+            "phase": "fix",
+            "text": "骨縫和神經溝，都可能這樣。"
+          },
+          {
+            "phase": "pass",
+            "text": "橫過鼻樑，才要懷疑骨折。"
+          },
+          {
+            "phase": "pass",
+            "text": "是不是骨折，由醫師判定。"
+          }
+        ]
+      },
+      {
+        "id": "nasal_lateral_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左窗是骨折片，先找額鼻縫。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看鼻骨，有一條線橫過去。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後找前鼻棘。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩張片是不同的病人。"
+          }
+        ]
+      }
+    ],
+    "mastoid_schuller": [
+      {
+        "id": "mastoid_schuller_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "這張片沒有 R，也沒有 L。"
+          },
+          {
+            "phase": "fix",
+            "text": "側標，標靠板的那一側。"
+          },
+          {
+            "phase": "pass",
+            "text": "左右都要照，一邊一張。"
+          },
+          {
+            "phase": "pass",
+            "text": "曝光前，先核對醫囑。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看上面，氣室要完整。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看後面，後方最容易切掉。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後往下，看到乳突尖。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先摸離板側的外耳道口。"
+          },
+          {
+            "phase": "fix",
+            "text": "往上五公分，往後二點五公分。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束向尾側二十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "從受檢側的乳突出來。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_lateral",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "正中矢狀面，要和板平行。"
+          },
+          {
+            "phase": "fix",
+            "text": "兩眼的連線，要和板垂直。"
+          },
+          {
+            "phase": "pass",
+            "text": "耳廓往前折，不要蓋住氣室。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_beam",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "對側的乳突，疊到受檢側上。"
+          },
+          {
+            "phase": "fix",
+            "text": "先看頭位，頭位對了再查管球。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束加到尾側二十五度。"
+          },
+          {
+            "phase": "pass",
+            "text": "兩側乳突就分開了。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩側乳突，要前後對齊。"
+          },
+          {
+            "phase": "bad",
+            "text": "往哪邊轉，要看病人的臉。"
+          },
+          {
+            "phase": "fix",
+            "text": "對側往前移，是臉轉向板。"
+          },
+          {
+            "phase": "fix",
+            "text": "轉離板，轉到前後對齊。"
+          },
+          {
+            "phase": "pass",
+            "text": "對側往後移，是臉轉離板。"
+          },
+          {
+            "phase": "pass",
+            "text": "轉向板，轉到前後對齊。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩眼連線，要垂直於板。"
+          },
+          {
+            "phase": "bad",
+            "text": "往哪邊歪，要看病人的頭。"
+          },
+          {
+            "phase": "fix",
+            "text": "對側太近，是頭頂歪向板。"
+          },
+          {
+            "phase": "fix",
+            "text": "扶離板，扶到連線垂直。"
+          },
+          {
+            "phase": "pass",
+            "text": "對側太遠，是頭頂歪離板。"
+          },
+          {
+            "phase": "pass",
+            "text": "扶向板，扶到連線垂直。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_forward",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "後方的氣室沒有入片。"
+          },
+          {
+            "phase": "bad",
+            "text": "這是中心太前面了。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭不要動，只移中心。"
+          },
+          {
+            "phase": "pass",
+            "text": "中心往後移。"
+          },
+          {
+            "phase": "pass",
+            "text": "後方氣室就入片了。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_cells",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看氣室，在外耳道後方。"
+          },
+          {
+            "phase": "fix",
+            "text": "往上看，上方也有氣室。"
+          },
+          {
+            "phase": "pass",
+            "text": "再往下看，找到乳突尖。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_canal",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找外耳道，是圓的暗影。"
+          },
+          {
+            "phase": "fix",
+            "text": "往前看，是顳顎關節附近。"
+          },
+          {
+            "phase": "pass",
+            "text": "往後看，就是乳突氣室。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_detail",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "氣室的隔間，是細的白線。"
+          },
+          {
+            "phase": "fix",
+            "text": "全部都模糊，先想到移動。"
+          },
+          {
+            "phase": "pass",
+            "text": "固定頭部，請病人暫停呼吸。"
+          }
+        ]
+      },
+      {
+        "id": "mastoid_schuller_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左右兩張，先比氣室。"
+          },
+          {
+            "phase": "fix",
+            "text": "再找外耳道，當成對照點。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後比下方的氣室。"
+          },
+          {
+            "phase": "pass",
+            "text": "有沒有問題，由醫師判定。"
+          }
+        ]
+      }
+    ],
+    "neck_soft_ap": [
+      {
+        "id": "neck_soft_ap_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看側標，這側是右側。"
+          },
+          {
+            "phase": "fix",
+            "text": "病人背靠板，臉朝管球。"
+          },
+          {
+            "phase": "pass",
+            "text": "側標不要蓋到氣道。"
+          },
+          {
+            "phase": "pass",
+            "text": "曝光前，先核對醫囑。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "上面，從咽喉開始看。"
+          },
+          {
+            "phase": "fix",
+            "text": "順著中間的氣柱往下。"
+          },
+          {
+            "phase": "pass",
+            "text": "下面，要看到近端氣管。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "病人站直，下巴稍微抬高。"
+          },
+          {
+            "phase": "fix",
+            "text": "中心在中線，對 C4。"
+          },
+          {
+            "phase": "pass",
+            "text": "射束垂直於偵測板。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_safety",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "照相之前，先看病人的呼吸。"
+          },
+          {
+            "phase": "fix",
+            "text": "喘不過氣，就先停下來。"
+          },
+          {
+            "phase": "pass",
+            "text": "讓病人坐直，不要強迫躺下。"
+          },
+          {
+            "phase": "pass",
+            "text": "馬上通知醫師。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_chin",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "下顎蓋住了上段的氣道。"
+          },
+          {
+            "phase": "bad",
+            "text": "這是下巴太低了。"
+          },
+          {
+            "phase": "fix",
+            "text": "身體不要動，只動頭。"
+          },
+          {
+            "phase": "pass",
+            "text": "把下巴稍微抬高。"
+          },
+          {
+            "phase": "pass",
+            "text": "氣道就露出來了。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "棘突要在中線上。"
+          },
+          {
+            "phase": "bad",
+            "text": "偏哪一邊，就能看出旋轉。"
+          },
+          {
+            "phase": "fix",
+            "text": "棘突偏左，是轉向右。"
+          },
+          {
+            "phase": "fix",
+            "text": "往左轉，轉回正面。"
+          },
+          {
+            "phase": "pass",
+            "text": "棘突偏右，是轉向左。"
+          },
+          {
+            "phase": "pass",
+            "text": "往右轉，轉回正面。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "頸部要直，不要斜一邊。"
+          },
+          {
+            "phase": "bad",
+            "text": "歪哪一邊，要看病人的頭。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭歪向病人的右側。"
+          },
+          {
+            "phase": "fix",
+            "text": "往左扶，扶到頸部變直。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭歪向病人的左側。"
+          },
+          {
+            "phase": "pass",
+            "text": "往右扶，扶到頸部變直。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_breath",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "慢慢吸氣的時候曝光。"
+          },
+          {
+            "phase": "fix",
+            "text": "吐氣時，氣柱會變窄。"
+          },
+          {
+            "phase": "pass",
+            "text": "吞口水，影像會模糊。"
+          },
+          {
+            "phase": "pass",
+            "text": "曝光前，先練習一次。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_airway",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "氣道裡有空氣，比較黑。"
+          },
+          {
+            "phase": "fix",
+            "text": "它在中線，和頸椎疊在一起。"
+          },
+          {
+            "phase": "pass",
+            "text": "順著暗的直條，看到氣管。"
+          },
+          {
+            "phase": "pass",
+            "text": "椎間隙也暗，不要認錯。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_exposure",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看頸部兩側的軟組織。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看氣柱清不清楚。"
+          },
+          {
+            "phase": "pass",
+            "text": "只有骨頭清楚，不算合格。"
+          },
+          {
+            "phase": "pass",
+            "text": "要用軟組織的條件。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_foreign",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "AP 的氣道，疊著頸椎。"
+          },
+          {
+            "phase": "fix",
+            "text": "異物可能被頸椎擋住。"
+          },
+          {
+            "phase": "pass",
+            "text": "依醫囑，加照側位。"
+          },
+          {
+            "phase": "pass",
+            "text": "有沒有異物，由醫師判定。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_ap_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩張片，先找氣柱。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往下，找到氣管。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看下顎的位置。"
+          },
+          {
+            "phase": "pass",
+            "text": "側位看前後，AP 看左右。"
+          }
+        ]
+      }
+    ],
+    "neck_soft_lateral": [
+      {
+        "id": "neck_soft_lateral_marker",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看側標，片上有 R。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看投照名稱，是側位。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭和頸，都要擺真側位。"
+          },
+          {
+            "phase": "pass",
+            "text": "曝光前，先核對醫囑。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_coverage",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "上面，要看到顱底。"
+          },
+          {
+            "phase": "fix",
+            "text": "順著氣柱，往下看。"
+          },
+          {
+            "phase": "pass",
+            "text": "下面，要看到頸根部的氣管。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_center",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找到 C4 的高度。"
+          },
+          {
+            "phase": "fix",
+            "text": "射束水平，對準這裡的氣道。"
+          },
+          {
+            "phase": "pass",
+            "text": "距離一百八十公分。"
+          },
+          {
+            "phase": "pass",
+            "text": "肩膀放低，再曝光。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_safety",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "疑似會厭炎，不要強迫躺下。"
+          },
+          {
+            "phase": "fix",
+            "text": "保持坐直，不要讓病人緊張。"
+          },
+          {
+            "phase": "pass",
+            "text": "先停下來，馬上通知醫師。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_chin",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "下顎角蓋住了上段的氣道。"
+          },
+          {
+            "phase": "bad",
+            "text": "這是下巴太低了。"
+          },
+          {
+            "phase": "fix",
+            "text": "疑似頸椎外傷，先問醫師。"
+          },
+          {
+            "phase": "pass",
+            "text": "可以動，就把下巴稍微抬高。"
+          },
+          {
+            "phase": "pass",
+            "text": "下顎角就離開了。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_rotation",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左右關節柱，要前後重疊。"
+          },
+          {
+            "phase": "bad",
+            "text": "前後分開，就是旋轉。"
+          },
+          {
+            "phase": "fix",
+            "text": "離板側的肩膀偏前。"
+          },
+          {
+            "phase": "fix",
+            "text": "往後轉，轉到前後重疊。"
+          },
+          {
+            "phase": "pass",
+            "text": "離板側的肩膀偏後。"
+          },
+          {
+            "phase": "pass",
+            "text": "往前轉，轉到前後重疊。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_tilt",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左右關節柱，要一樣高。"
+          },
+          {
+            "phase": "bad",
+            "text": "上下分開，就是頭歪了。"
+          },
+          {
+            "phase": "fix",
+            "text": "頭歪向板，左右不等高。"
+          },
+          {
+            "phase": "fix",
+            "text": "往離板側扶，扶到等高。"
+          },
+          {
+            "phase": "pass",
+            "text": "頭歪離板，也會不等高。"
+          },
+          {
+            "phase": "pass",
+            "text": "往板側扶，扶到等高。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_shoulder",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先看肩膀的上緣。"
+          },
+          {
+            "phase": "fix",
+            "text": "再看頸根部，有沒有被擋住。"
+          },
+          {
+            "phase": "pass",
+            "text": "擋住了，就是肩膀太高。"
+          },
+          {
+            "phase": "pass",
+            "text": "肩膀放鬆，往後往下。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_prevertebral",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "它在頸椎的前面。"
+          },
+          {
+            "phase": "fix",
+            "text": "上段比較薄，下段比較厚。"
+          },
+          {
+            "phase": "pass",
+            "text": "變寬，先查姿勢和呼吸。"
+          },
+          {
+            "phase": "pass",
+            "text": "是不是腫脹，由醫師判讀。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_airway",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "先找舌骨，在下顎的下方。"
+          },
+          {
+            "phase": "fix",
+            "text": "會厭在舌骨後方，伸進氣道。"
+          },
+          {
+            "phase": "pass",
+            "text": "再順著氣柱，往下看。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_calcium",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "左窗是另一位病人的片。"
+          },
+          {
+            "phase": "fix",
+            "text": "先找舌骨，再看黃圈的白點。"
+          },
+          {
+            "phase": "pass",
+            "text": "這種白點，可能是鈣化。"
+          },
+          {
+            "phase": "pass",
+            "text": "是不是異物，由醫師判讀。"
+          }
+        ]
+      },
+      {
+        "id": "neck_soft_lateral_review",
+        "cues": [
+          {
+            "phase": "bad",
+            "text": "兩張片，先找氣柱。"
+          },
+          {
+            "phase": "fix",
+            "text": "再往下，找到氣管。"
+          },
+          {
+            "phase": "pass",
+            "text": "最後看下顎的位置。"
+          },
+          {
+            "phase": "pass",
+            "text": "側位的氣道，沒有疊到頸椎。"
           }
         ]
       }

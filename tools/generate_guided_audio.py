@@ -258,9 +258,11 @@ async def build_exam(exam_id: str, items: list[dict], voice: str, rate: str, gap
                 # Calcaneus: hold the fault, then move on the correction clause.
                 if topic_id in ("calcaneus_axial_04", "calcaneus_axial_05", "calcaneus_axial_07", "calcaneus_lateral_04", "calcaneus_lateral_06", "calcaneus_lateral_07") and "，" in text:
                     marker = text.split("，", 1)[1]
+                if topic_id == "knee_merchant_03" and j and "，" in text:
+                    marker = text.split("，", 1)[1]
                 if cue["phase"] != "bad":
                     marker = {"flat_foot_lateral_turn":"整腳向", "flat_foot_lateral_contact":"放下",
-                              "flat_foot_lateral_beam":"往", "skl_08":"就往"}.get(topic_id, marker)
+                              "flat_foot_lateral_beam":"往", "skl_08":"就往", "zygoma_smv_rotation":"就往"}.get(topic_id, marker)
                 cut = text.find(marker) if marker and j else -1
                 parts = [text[:cut], text[cut:]] if cut > 0 else [text]
                 ranges.append((len(seg_files), len(seg_files)+len(parts)-1))

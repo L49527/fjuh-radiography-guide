@@ -21,14 +21,6 @@
       keywords: ['chest', 'pa', '胸部', '後前位', '肩胛骨', 'scapula', '肺野', '旋轉', '吸氣', '肋膈角', '下巴'],
     },
     {
-      id: 'chest_ap',
-      group: 'chest',
-      title: '胸部一般前後位',
-      shortTitle: 'Chest AP',
-      en: 'Chest AP',
-      keywords: ['chest', 'ap', '胸部', '一般前後位', '胸部前後位'],
-    },
-    {
       id: 'chest_lateral',
       group: 'chest',
       title: '胸部左側位',
@@ -63,12 +55,44 @@
       keywords: ['skull', 'head', 'cranium', '頭部', '頭顱', '頭骨', '後前位', 'pa', 'caldwell', '岩骨嵴'],
     },
     {
+      id: 'skull_ap',
+      group: 'head',
+      title: '頭顱前後位',
+      shortTitle: 'Skull AP',
+      en: 'Skull AP',
+      keywords: ['skull', 'head', 'cranium', '頭部', '頭顱', '頭骨', '前後位', 'ap', '眉間', '岩骨嵴', '眼眶'],
+    },
+    {
       id: 'skull_lateral',
       group: 'head',
       title: '頭顱側位',
       shortTitle: 'Skull Lat',
       en: 'Skull Lateral',
       keywords: ['skull', 'head', 'cranium', '頭部', '頭顱', '頭骨', '側位', 'lateral', 'lat', '蝶鞍', 'sella'],
+    },
+    {
+      id: 'skull_towne',
+      group: 'head',
+      title: '頭顱 Towne 位',
+      shortTitle: 'Skull Towne',
+      en: 'Skull Towne',
+      keywords: ['skull', 'head', '頭部', '頭顱', '頭骨', 'towne', 'ap axial', '軸位', '枕骨', '枕骨大孔', '鞍背', '岩骨'],
+    },
+    {
+      id: 'skull_smv',
+      group: 'head',
+      title: '頭顱 SMV 位',
+      shortTitle: 'Skull SMV',
+      en: 'Skull SMV',
+      keywords: ['skull', 'head', '頭部', '頭顱', '頭骨', 'smv', 'submentovertex', 'submentovertical', 'basal', '頦頂位', '顱底', '顴弓', '枕骨大孔'],
+    },
+    {
+      id: 'skull_stenvers',
+      group: 'head',
+      title: '頭顱 Stenvers 位',
+      shortTitle: 'Skull Stenvers',
+      en: 'Skull Stenvers',
+      keywords: ['skull', 'head', '頭部', '頭顱', '頭骨', 'stenvers', 'stenver', '斜位', 'petrous', '岩骨', '岩骨嵴', 'temporal bone', '顳骨', '內耳道', 'IAC', 'internal acoustic', 'mastoid', '乳突'],
     },
     {
       id: 'sinus_waters',
@@ -93,6 +117,78 @@
       shortTitle: 'Sinus Lat',
       en: 'Sinus Lateral',
       keywords: ['sinus', 'sinuses', 'paranasal', 'pns', '鼻竇', '副鼻竇', '鼻竇三方向', 'lateral', 'lat', '側位', '蝶竇'],
+    },
+    {
+      id: 'mandible_pa',
+      group: 'head',
+      title: '下顎骨 PA',
+      shortTitle: 'Mandible PA',
+      en: 'Mandible PA',
+      keywords: ['mandible', 'jaw', 'head', '頭部', '下顎', '下顎骨', '下巴', 'pa', '正面', '髁突', '下顎枝', '下顎角', '骨折'],
+    },
+    {
+      id: 'mandible_oblique',
+      group: 'head',
+      title: '下顎骨斜側位',
+      shortTitle: 'Mandible Oblique',
+      en: 'Mandible Axiolateral Oblique',
+      keywords: ['mandible', 'jaw', 'head', '頭部', '下顎', '下顎骨', '下巴', '斜側位', '軸側斜位', 'axiolateral', 'oblique', 'lateral oblique', '下顎枝', '下顎角', '髁突', '下顎管'],
+    },
+    {
+      id: 'tmj_closed',
+      group: 'head',
+      title: 'TMJ 閉口',
+      shortTitle: 'TMJ Closed',
+      en: 'TMJ Closed Mouth',
+      keywords: ['tmj', 'head', '頭部', '顳顎關節', '顳顎', '下顎', 'schuller', 'closed', '閉口', '側位', '髁突', '關節窩'],
+    },
+    {
+      id: 'tmj_open',
+      group: 'head',
+      title: 'TMJ 張口',
+      shortTitle: 'TMJ Open',
+      en: 'TMJ Open Mouth',
+      keywords: ['tmj', 'head', '頭部', '顳顎關節', '顳顎', '下顎', 'schuller', 'open', '張口', '側位', '髁突', '關節結節'],
+    },
+    {
+      id: 'zygoma_smv',
+      group: 'head',
+      title: '顴弓 SMV',
+      shortTitle: 'Zygoma SMV',
+      en: 'Zygomatic Arch SMV',
+      keywords: ['zygoma', 'zygomatic', 'arch', 'head', '頭部', '顴弓', '顴骨', 'smv', 'submentovertex', '頦頂位', '顏面骨', '骨折'],
+    },
+    {
+      id: 'nasal_lateral',
+      group: 'head',
+      title: '鼻骨側位',
+      shortTitle: 'Nasal Lat',
+      en: 'Nasal Bones Lateral',
+      keywords: ['nasal', 'nose', 'nasal bone', '鼻骨', '鼻子', '鼻樑', '頭部', '顏面骨', '側位', 'lateral', 'lat', '前鼻棘'],
+    },
+    {
+      id: 'mastoid_schuller',
+      group: 'head',
+      title: '乳突 Schuller 側位',
+      shortTitle: 'Mastoid Schuller',
+      en: 'Mastoid Schuller Lateral',
+      keywords: ['mastoid', 'mastoids', 'schuller', '乳突', '乳突氣室', '顳骨', '頭部', '側位', '外耳道', '中耳炎'],
+    },
+    {
+      id: 'neck_soft_ap',
+      group: 'head',
+      title: '頸部軟組織 AP',
+      shortTitle: 'Neck Soft AP',
+      en: 'Soft Tissue Neck AP',
+      keywords: ['neck', 'soft tissue', '頸部', '軟組織', '氣道', '氣管', '喉', '異物', 'airway', 'ap', '正位'],
+    },
+    {
+      id: 'neck_soft_lateral',
+      group: 'head',
+      title: '頸部軟組織側位',
+      shortTitle: 'Neck Soft Lat',
+      en: 'Soft Tissue Neck Lateral',
+      keywords: ['neck', 'soft tissue', '頸部', '軟組織', '氣道', '會厭', '舌骨', '椎前軟組織', '異物', 'airway', 'epiglottis', 'lateral', 'lat', '側位'],
     },
     {
       id: 'cspine_ap',
@@ -302,6 +398,10 @@
       en: 'Standing Knee Lateral', keywords: ['站立膝','膝關節','雙膝','負重','standing knee','Standing Knee Lateral'],
     },
     {
+      id: 'knee_merchant', group: 'lower', title: '髕骨軸位 Merchant 法', shortTitle: 'Merchant',
+      en: 'Knee Merchant View', keywords: ['merchant','髕骨','膝蓋骨','髕股關節','膝關節','軸位','patella','patellofemoral','skyline','sunrise','tangential','下肢'],
+    },
+    {
       id: 'leg_ap',
       group: 'lower',
       subgroup: 'Lower Leg',
@@ -364,6 +464,51 @@
     {id:'flat_foot_lateral',subgroup:'Foot',group:'lower',title:'扁平足側位',shortTitle:'Flat Foot Lat',en:'Flat Foot Lateral',keywords:['足部','扁平足','flat foot','pes planus','負重','足弓']},
   ];
 
+  // The short credit shown under the player, one entry per film file. The full
+  // records with links stay in LICENSES.md and in each lesson's references.
+  const filmCredits = new Map(Object.entries({
+    'Usman Bashir · Radiopaedia rID 18394 · CC BY-NC-SA 3.0': 'chest_pa_film',
+    'CDC / Phyllis Q. Edwards · PHIL #20123 · 公共領域': 'chest_lateral_film',
+    'CDC / Phyllis Q. Edwards · PHIL #20122 · 公共領域': 'chest_lateral_pair_pa',
+    'Jeremy Jones · Radiopaedia rID 34067 · CC BY-NC-SA 3.0': 'kub_film',
+    'Ian Bickle · Radiopaedia rID 56489 · CC BY-NC-SA 3.0': 'chest_ap_lordotic_film',
+    'Yi-Jin Kuok · Radiopaedia rID 17910 · CC BY-NC-SA 3.0': 'chest_supine_film chest_supine_pair_pa',
+    'Craig Hacking · Radiopaedia rID 40900 · CC BY-NC-SA 3.0': 'abdomen_pa_erect_film abdomen_pa_erect_pair_supine',
+    'Craig Hacking · Radiopaedia rID 69095 · CC BY-NC-SA 3.0': 'calcaneus_axial_film calcaneus_lateral_film',
+    'Daniel J Bell · Radiopaedia rID 66293 · CC BY-NC-SA 3.0': 'coccyx_ap_film coccyx_lat_film',
+    'Dalia Ibrahim · Radiopaedia rID 210356 · CC BY-NC-SA 3.0': 'ribs_rao_film ribs_lao_film',
+    'Jmarchn · Wikimedia Commons · CC BY-SA 3.0': 'coccyx_range_film',
+    'Popescu 等 2024 · J Clin Med · CC BY 4.0': 'mastoid_schuller_film mastoid_other_film mastoid_split_film',
+    'Badki 等 2023 · Cureus · CC BY': 'skull_smv_film',
+    'Ian Bickle · Radiopaedia rID 76412 · CC BY-NC-SA 3.0': 'mandible_oblique_film',
+    'Amanda Er · Radiopaedia rID 165713 · CC BY-NC-SA 3.0': 'skull_ap_film',
+    'Andrew Murphy · Radiopaedia rID 54433 · CC BY-NC-SA 3.0': 'mandible_fracture_film',
+    'Gni Liew · Radiopaedia rID 165961 · CC BY-NC-SA 3.0': 'tmj_closed_film tmj_open_film tmj_left_open_film',
+    'Andrew Murphy · Radiopaedia rID 48597 · CC BY-NC-SA 3.0': 'zygoma_smv_film',
+    'Andrew Murphy · Radiopaedia rID 55516 · CC BY-NC-SA 3.0': 'skull_stenvers_film',
+    'Hellerhoff · Wikimedia Commons · CC BY-SA 3.0': 'skull_towne_film abdomen_lld_film abdomen_lld_supine_film finger_middle_lateral_film finger_middle_pa_film',
+    'Hellerhoff · Wikimedia Commons · CC BY-SA 4.0': 'finger_index_lateral_film finger_little_pa_film finger_little_oblique_film thumb_ap_film thumb_lateral_film',
+    'Mikael Häggström · Wikimedia Commons · CC0': 'knee_ap_film knee_lateral_film hip_ap_film hip_lateral_film hip_left_ap_film pelvis_ap_film ankle_ap_film ankle_mortise_film ankle_lateral_film foot_ap_film foot_oblique_film elbow_ap_film elbow_lateral_film wrist_pa_film wrist_lateral_film wrist_deviation_film hand_pa_film hand_oblique_film',
+    'Stillwaterising · Wikimedia Commons · CC0': 'cspine_ap_film cspine_lat_film cspine_flex_film cspine_ext_film',
+    'Hikmah 等 2025 · JURRIKE 圖 2 · CC BY-SA 4.0': 'cspine_obl_rpo_film cspine_obl_lpo_film',
+    'Nevit Dilmen · Wikimedia Commons · CC BY-SA 3.0': 'neck_soft_ap_film neck_soft_lateral_film neck_calcium_film nasal_lateral_film nasal_fracture_film skull_pa_film skull_pa_high_film sinus_waters_open_film finger_fan_lateral_film forearm_film humerus_ap_film humerus_lateral_film femur_ap_film femur_ap_hip_film femur_lateral_film femur_lateral_shaft_film leg_ap_film leg_ap_ankle_film leg_lateral_film leg_lateral_ankle_film',
+    'Tomáš Vendiš · Wikimedia Commons · CC BY 3.0': 'skull_lateral_film',
+    'Ptrump16 · Wikimedia Commons · CC BY-SA 4.0': 'sinus_waters_film sinus_caldwell_film sinus_caldwell_low_film sinus_lateral_film',
+    'IanWhyte · Wikimedia Commons · CC BY-SA 4.0': 'tspine_ap_film tspine_lat_film',
+    'Arai 等 2013 · Case Rep Orthop 圖 1、2 · CC BY': 'lspine_ap_film lspine_lat_film lspine_flexion_film lspine_extension_film lspine_rpo_film lspine_lpo_film',
+    'Jamal & Shaqroon 2025 · Cureus 圖 1 · CC BY 4.0': 'standing_knee_film',
+    'Na 等 2022 · Knee Surg Relat Res 圖 4A · CC BY 4.0': 'knee_merchant_film',
+    'Linscheid 等 2026 · Ochsner J 圖 3 · CC BY 4.0': 'knee_merchant_pair_film',
+    'Polichetti 等 2023 · Diagnostics 圖 5、6 · CC BY 4.0': 'flat_fig5_film flat_fig6_film',
+    'Kadi 等 2017 · JBSR 圖 1 · CC BY 4.0': 'shoulder_rotation_film',
+  }).flatMap(([credit, stems]) => stems.split(' ').map(stem => [stem, credit])));
+
+  // Null for an image made while the lesson loads, such as one panel cut from a figure.
+  function filmCredit(src) {
+    const m = /^assets\/([\w-]+)\.\w+$/.exec(src || '');
+    return m ? filmCredits.get(m[1]) || '來源待補' : null;
+  }
+
   const exams = Object.create(null);
 
   function registerExam(id, config) {
@@ -384,6 +529,8 @@
       }
       ids.add(t.id);
     }
+    // Taken now, because some lessons swap filmSrc for a cut panel when they open.
+    config.filmCredit = filmCredit(config.sourceFigure || config.filmSrc) || '來源待補';
     exams[id] = config;
   }
 
@@ -399,7 +546,8 @@
   // from file://. Each bundled film data/X.js holds the bytes of assets/X.*.
   window.XRAY_DATA = window.XRAY_DATA || {};
   const bundledFilms = new Set([
-    'skull_pa_film', 'skull_pa_high_film', 'skull_lateral_film',
+    'skull_ap_film', 'skull_pa_film', 'skull_pa_high_film', 'skull_lateral_film', 'skull_towne_film', 'skull_smv_film', 'skull_stenvers_film', 'mandible_oblique_film',
+    'mandible_fracture_film', 'tmj_closed_film', 'tmj_open_film', 'tmj_left_open_film', 'zygoma_smv_film',
     'sinus_waters_film', 'sinus_waters_open_film', 'sinus_caldwell_film', 'sinus_caldwell_low_film', 'sinus_lateral_film',
     'coccyx_ap_film', 'coccyx_lat_film', 'coccyx_range_film',
     'calcaneus_axial_film', 'calcaneus_lateral_film',
@@ -407,17 +555,18 @@
     'lspine_ap_film', 'lspine_lat_film', 'lspine_flexion_film', 'lspine_extension_film', 'lspine_rpo_film', 'lspine_lpo_film',
     'cspine_ap_film', 'cspine_lat_film', 'cspine_flex_film', 'cspine_ext_film', 'cspine_obl_rpo_film', 'cspine_obl_lpo_film',
     'abdomen_pa_erect_film', 'abdomen_lld_film', 'abdomen_lld_supine_film', 'chest_ap_lordotic_film', 'chest_lateral_film', 'chest_pa_film',
-    'chest_supine_film', 'elbow_ap_film', 'elbow_lateral_film', 'forearm_film', 'humerus_ap_film', 'humerus_lateral_film', 'standing_knee_film', 'knee_ap_film', 'knee_lateral_film',
+    'chest_supine_film', 'elbow_ap_film', 'elbow_lateral_film', 'forearm_film', 'humerus_ap_film', 'humerus_lateral_film', 'standing_knee_film', 'knee_merchant_film', 'knee_merchant_pair_film', 'knee_ap_film', 'knee_lateral_film',
     'ankle_ap_film', 'ankle_mortise_film', 'ankle_lateral_film', 'foot_ap_film', 'foot_oblique_film', 'flat_fig5_film', 'flat_fig6_film',
     'femur_ap_film', 'femur_ap_hip_film', 'femur_lateral_film', 'femur_lateral_shaft_film', 'leg_ap_film', 'leg_ap_ankle_film', 'leg_lateral_film', 'leg_lateral_ankle_film',
     'pelvis_ap_film', 'hip_ap_film', 'hip_left_ap_film', 'hip_lateral_film', 'kub_film', 'shoulder_rotation_film', 'wrist_deviation_film', 'wrist_lateral_film', 'wrist_pa_film', 'hand_pa_film', 'hand_oblique_film',
+    'nasal_lateral_film', 'nasal_fracture_film', 'mastoid_schuller_film', 'mastoid_other_film', 'mastoid_split_film', 'neck_soft_ap_film', 'neck_soft_lateral_film', 'neck_calcium_film',
     'finger_index_lateral_film', 'finger_middle_lateral_film', 'finger_middle_pa_film', 'finger_fan_lateral_film', 'finger_little_pa_film', 'finger_little_oblique_film', 'thumb_ap_film', 'thumb_lateral_film',
   ]);
   // Abdomen exams hide the chest meshes, so they skip the chest anatomy.
   const chest = ['data/mannequin_male.js', 'data/chest_anatomy_1.js', 'data/chest_anatomy_2.js'];
   const abdomen = ['data/mannequin_male.js', 'data/abdominal_anatomy.js'];
   const modelData = {
-    'standing-knee': ['data/standing_left.js'],
+    'standing-knee': ['data/standing_left.js'], merchant: ['data/standing_left.js'],
     tspine: ['data/tspine_anatomy.js'],
     ribs: ['data/tspine_anatomy.js', 'data/sternum_anatomy.js'], finger: ['data/hand_anatomy.js'],
     lspine: ['data/lspine_anatomy.js'], coccyx: ['data/lspine_anatomy.js'],
@@ -463,7 +612,7 @@
 
   function dataFor(exam) {
     const films = [exam.sourceFigure, exam.filmSrc, exam.comparison?.src, exam.comparison?.currentFilm?.src, ...Object.values(exam.films || {}).map(f => f.src)].map(filmStem).filter(Boolean);
-    return [...(modelData[exam.model] || []), ...[...new Set(films)].map(stem => 'data/' + stem + '.js')];
+    return [...(modelData[exam.model] || []), ...(exam.data || []), ...[...new Set(films)].map(stem => 'data/' + stem + '.js')];
   }
 
   function loadExamData(id) {
@@ -502,6 +651,7 @@
     getItem,
     loadExamData,
     resolveSrc,
+    filmCredit,
     drawFilmLandmark,
   };
 })();

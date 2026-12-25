@@ -229,9 +229,9 @@
       const pill=(x,y,text,size,stroke,fill,extra='')=>{
         const bw=[...text].reduce((s,c)=>s+(c.charCodeAt(0)<256?.62:1),0)*size+16;x=Math.max(bw/2+3,Math.min(w-bw/2-3,x));
         return '<rect x="'+(x-bw/2)+'" y="'+(y-size*.95)+'" width="'+bw+'" height="'+size*1.9+'" rx="'+size*.9+'" style="stroke:'+stroke+'"/><text '+extra+' x="'+x+'" y="'+(y+size*.36)+'" text-anchor="middle" style="font-size:'+size+'px;fill:'+fill+'">'+text+'</text>'};
-      // On a phone the player prints its own notice at the top left.
+      // On a phone the player's own label is at the top left.
       const phone=document.body.dataset.guided==='true'&&!svg.closest('dialog')&&w<560;
-      let out=pill(phone?w:w/2,phone?20:14,phone?topic.poseName:topic.poseName+' · 示意，未校正',12,'#5bdfda','#9fe9e6');
+      let out=pill(phone?w:w/2,phone?20:14,topic.poseName,12,'#5bdfda','#9fe9e6','data-minor=""');
       const small=Math.max(11,Math.min(14,w/30)),rows={'-1':[],1:[]};
       const tags=(topic.tags||[]).filter(k=>at[k]).map(key=>[key,...put(at[key])]);
       const [ax,ay]=put(at.j1),[bx,by]=put(at.tip),lying=Math.abs(bx-ax)>Math.abs(by-ay)*1.5,all=tags.every(t=>t[0][0]==='f');
@@ -260,6 +260,7 @@
         out+='<rect x="'+(x-bw/2)+'" y="'+(h-31-up)+'" width="'+bw+'" height="24" rx="12" style="stroke:'+(ok?'#72f8e0':'#ffbf59')+'"/><text data-motion-label="" x="'+x+'" y="'+(h-14.5-up)+'" text-anchor="middle" style="font-size:'+size+'px;fill:'+(ok?'#a3fff1':'#ffd894')+'">'+text+'</text>';
       }
       svg.innerHTML=out;
+      App.hideOverlaps(svg,topic.id,w,h);
     }
     return {supports:e=>e.model==='finger',update,annotate,
       layout(t,name){

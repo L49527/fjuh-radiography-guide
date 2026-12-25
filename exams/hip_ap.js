@@ -105,7 +105,7 @@
     rawNote:'Mikael Häggström, M.D. · CC0 · 公開 JPEG 全幅。側別依作者病例說明。',
     refFilm:'作者說明此片是左髖病例的對側右髖裁片，並已取得書面出版同意。原檔完整保留，無可見側標，無法由此確認曝光中心及完整照野。',
     refModel:'BodyParts3D 第 4 版右髖骨與右股骨，沿用原始骨骼座標，分色並加入標籤。模型與原片未配準，箭頭為方向示意。',
-    reviewNote:'示意，未校正。臨床擺位與影像標註待放射師審訂。',
+    reviewNote:'臨床擺位與影像標註待放射師審訂。',
     ...(leftPair ? {comparison:{...leftPair.comparison, button:'同例左髖對照'}} : {}),
     references, sourceLinks:['film',...(leftPair ? ['leftAp','leftLat'] : []),'license','anatomy'],
     layers:['骨色','分色','聚焦'],

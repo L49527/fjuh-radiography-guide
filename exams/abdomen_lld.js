@@ -102,7 +102,7 @@
   const id='abdomen_lld',keys=Object.keys(references);
   const topics=rows.map(([name,question,check,action,extra,lines,marks,refs,opt],i)=>({
     view:'front',mode:'inspect',...opt,id:id+'_'+String(i+1).padStart(2,'0'),name,en:'Left lateral decubitus',question,check,action,lines,
-    note:extra+'示意，未校正。',marks:marks.split(' ').map(k=>k.split('+').map(n=>points[n])),
+    note:extra,marks:marks.split(' ').map(k=>k.split('+').map(n=>points[n])),
     layer:50,group:['setup','cover','review'][Math.floor(i/4)],motionSec:1,motionView:'左側臥骨模 · 未配準',
     from:'觀察',to:'核對',label:'觀察順序',key:name,left:'左側臥骨模 · 未配準',
     draftSeconds:Math.ceil(lines.flat().join('').length/4)+2,refs:[...refs.split(' '),'film']
@@ -114,7 +114,7 @@
     rawNote:'Hellerhoff · CC BY-SA 3.0 · 原始 PNG',
     refFilm:'Hellerhoff 公開的左側臥片與同例仰臥片，Wikimedia Commons，CC BY-SA 3.0。大腸鏡穿孔病例，不是正常片。來源頁沒寫 AP 或 PA，經放射師確認作 AP 示範。原圖未改，另疊導讀引線，加註後的畫面沿用同一授權。',
     refModel:'BodyParts3D © DBCLS · CC BY 4.0。骨盆、腰椎、第 8 胸椎以下、肋骨、橫膈、胃與肝臟。肝臟由八個分段組成，已簡化。氣體、液面、床墊與皮膚線為示意，與原片未配準。',
-    reviewNote:'示意，未校正。標準、修正方向、引線位置與教材內容已由放射師確認（2026-12-24）。',references,sourceLinks:['film','pair','license','model'],allRefKeys:keys,layers:['骨骼','分色','聚焦'],
+    reviewNote:'標準、修正方向、引線位置與教材內容已由放射師確認（2026-12-24）。',references,sourceLinks:['film','pair','license','model'],allRefKeys:keys,layers:['骨骼','分色','聚焦'],
     viewLabels:{front:'投照方向',back:'背側看',angle:'斜看射束',side:'頭端看',high:'正上方'},
     comparison:{src:'assets/abdomen_lld_supine_film.png',width:1186,height:1274,filmTitle:'同例仰臥 · 對照',filmAlt:'同一病例的腹部仰臥片，右上字樣 liegend，右下有 L 側標',current:'左側臥 Linksseitenlage',other:'仰臥 liegend',button:'同例仰臥',
       title:'同一病例的左側臥與仰臥腹部片',note:'仰臥片的 L 在畫面右下。先在兩張片上找到肝臟，再比較外側的黑色區域。兩圖分別縮放，不直接量距離。'},

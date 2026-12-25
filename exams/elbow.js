@@ -59,7 +59,7 @@
       rawNote:'Mikael Häggström, M.D. · CC0 · 原始 JPEG',
       refFilm:'2017 年 Mikael Häggström, M.D. 公開的同例左肘，保留兩張全幅 JPEG。側位無清楚側標，左側依作者說明。不可由截圖判定實際射束或曝光條件。',
       refModel:'左肱骨、橈骨和尺骨保留原始伸肘姿勢。側位原片為屈肘。只有修正章節會讓骨模彎曲或轉動，肘軸由骨面擬合，角度放大示意。骨模與原片來源不同，未配準。箭頭只提示射線方向。',
-      reviewNote:'左肘示意，未校正。'+(ap?'第 03、08 章':'第 05、06 章')+'經放射師審訂（2026-12-23），其餘待審訂。',references,sourceLinks,allRefKeys:[...keys,...sourceLinks],
+      reviewNote:(ap?'第 03、08 章':'第 05、06 章')+'經放射師審訂（2026-12-23），其餘待審訂。',references,sourceLinks,allRefKeys:[...keys,...sourceLinks],
       layers:['骨色','分色','聚焦'],viewLabels:{front:'正面',back:'背面',angle:'外側斜看',frontOblique:'內側斜看',side:'內側看',high:'斜上方'},
       extraViews:{outside:'外側看',frontOblique:'內側斜看'},
       groups:[{id:'position',label:'方向、定位與照野'},{id:'alignment',label:'骨性地標與關節'},{id:'review',label:'細節與同例對照'}],

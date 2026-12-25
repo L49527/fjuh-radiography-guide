@@ -250,10 +250,10 @@
       left:pairKeys ? '左窗放大另一張片的相同地標。' : '左窗放大右側引線指向的地標。',
       ...(pairKeys && {pairRoi:(pairKeys.high || pairKeys).map(key => { const [,x,y,,,span] = (pairKeys.high ? highMarks : marks[other])[key]; return [x,y,span]; })}),
       ...(pairKeys?.high && {drawDetail:drawHigh(pairKeys.high),detailTitle:high.label}),
-      ...(corrections || ends ? {motionSec:1.6} : {mode:'inspect'}),
+      ...(corrections || ends ? {motionSec:id === 'skull_pa_oml' ? 1.05 : 1.6} : {mode:'inspect'}),
       ...(corrections && {corrections,from:corrections[1].split(' → ')[0],to:corrections[2].split(' → ')[0]}),
       ...(ends && {from:ends[0],to:ends[1]}),
-      motionView:'頭骨模型 · '+(view === 'front' ? '從正面看' : '從側面看')+(corrections || ends ? '，示意，未校正' : ''),
+      motionView:'頭骨模型 · '+(view === 'front' ? '從正面看' : '從側面看'),
     };
   }
 

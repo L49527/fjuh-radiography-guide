@@ -156,7 +156,9 @@
       const flat=v=>{const q=v.clone().project(cam);return [(1+q.x)*w/2,(1-q.y)*h/2]},put=v=>flat(body.localToWorld(v.clone()));
       const pill=(x,y,text,size,stroke,fill,extra='')=>{const bw=[...text].length*size+16;x=Math.max(bw/2+3,Math.min(w-bw/2-3,x));
         return '<rect x="'+(x-bw/2)+'" y="'+(y-size*.95)+'" width="'+bw+'" height="'+size*1.9+'" rx="'+size*.9+'" style="stroke:'+stroke+'"/><text '+extra+' x="'+x+'" y="'+(y+size*.36)+'" text-anchor="middle" style="font-size:'+size+'px;fill:'+fill+'">'+text+'</text>'};
-      let out=pill(w/2,14,topic.posture+' · 示意，未校正',12,'#5bdfda','#9fe9e6');
+      // On a phone the player's own label is at the top left and the expand button at the lower left.
+      const phone=document.body.dataset.guided==='true'&&!svg.closest('dialog')&&w<560;
+      let out=pill(phone?w:w/2,phone?20:14,topic.posture,12,'#5bdfda','#9fe9e6');
       const small=Math.max(11,Math.min(14,w/30)),k=move();
       if(topic.rays&&view==='side'){
         // Two rays graze the top of the symphysis and the tip of the coccyx, then land on the receptor.
@@ -190,7 +192,14 @@
         const right=key==='notch-1'||key==='l5'||(k==='rotR'?key==='tip':key==='symphysis');
         let lx=x+(right?1:-1)*w*.16,ly=y+(key==='notch1'?-h*.07:key==='notch-1'?h*.07:0);
         while(used.some(v=>Math.abs(v[1]-ly)<small*2.1&&Math.abs(v[0]-lx)<w*.3))ly+=small*2.2;
-        used.push([lx,ly]);
+        used.push([lx,ly,x,y,key]);
+      }
+      if(phone){
+        // Move the stack above the expand button together, so the lines do not cross.
+        let low=h-46-small;
+        for(const v of used.filter(v=>v[0]-[...NAMES[v[4]]].length*small/2-8<102).sort((a,b)=>b[1]-a[1])){v[1]=Math.min(v[1],low);low=v[1]-small*2.2}
+      }
+      for(const [lx,ly,x,y,key] of used){
         out+='<path d="M'+x+' '+y+'L'+lx+' '+ly+'"/><circle cx="'+x+'" cy="'+y+'" r="3.5"/>'+pill(lx,ly,NAMES[key],small,'#ffd48c','#ffdf9a');
       }
       const said=topic.corrections?topic.corrections[phase]:topic.fault;

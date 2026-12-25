@@ -17,25 +17,34 @@
 
 |課程|還缺什麼|狀態|
 |---|---|---|
+|[鼻骨側位](exams/nasal.md#第二次確認)|標準、題目與兩張原片，使用者 2026-12-24 回覆「照建議」。教材與 3D 已完成。引線、兩條細線與[配音稿](exams/nasal.md#nasal_lateral_voice)已確認，已配音，2026-12-24 定稿。照一側或兩側，使用者 2026-12-25 回覆「左側貼片」|完成|
+|[乳突 Schuller](exams/mastoid.md#第一次確認)、[頸部軟組織 AP、側位](exams/neck.md#第一次確認)|標準、題目與原片，使用者 2026-12-25 回覆「都照建議」。教材、引線與 3D 已完成。引線、3D 方向與三份配音稿同日回覆「可以，送合成」，已配音，2026-12-25 定稿|完成|
 |[頭顱 PA、側位](exams/skull.md#待放射師審訂)|兩課的教材內容。引線已確認|待審訂|
 |[前臂 AP、側位](exams/forearm.md#使用者審訂)|兩項待判斷已確認，其餘章節還沒審|待審訂|
 |[肱骨 AP、側位](exams/humerus.md#使用者審訂)|四項待判斷已確認，其餘章節還沒審|待審訂|
 |[胸椎 AP、側位](exams/tspine.md#待放射師審訂)|三處圈示已確認。其餘教材內容還沒審。側位主片之後要換成兩端完整的片|待審訂|
 |[扁平足側位](exams/ankle_foot.md#flat_foot_lateral-補查2026-12-23)|教材內容。圖上「sott…」字樣已遮蔽|待審訂|
 |[雙膝站立 AP、側位](exams/knee.md#雙膝站立兩課補完與修正2026-12-23)|已配音。脛骨粗隆與腿軸方向已確認，其餘教材內容還沒審。側位兩片之後要換成屈膝 20–30° 的片|待審訂|
+|[頭顱 Stenvers](exams/skull.md#stenvers第一次確認2026-12-24)|已配音。標準、題目、引線、[配音稿](../../archive/2026-12-24_cleanup/voice_md/skull_stenvers_voice.md)與第 05 到 08 章的 3D 動態已由放射師確認，原片病例編號已核對，2026-12-24 定稿|完成|
+|[頭顱 Towne、SMV](exams/skull.md#待放射師審訂)|已配音。標準、題目、[配音稿](../../archive/2026-12-24_cleanup/voice_md/skull_views_voice.md)、主要引線與教材內容已由放射師確認，2026-12-24 定稿。SMV 主片和 Radiopaedia rID 98057 比較後，決定保留|完成|
+|[下顎骨 PA、軸側斜位](exams/mandible.md#第一次確認)|標準、偏差方向與題目已由放射師確認（2026-12-24）。3D 已完成。斜側位教材與引線已完成，已配音 12 章，[配音稿](../../archive/2026-12-24_cleanup/voice_md/mandible_oblique_voice.md)、引線與教材已由放射師確認，2026-12-24 定稿。PA 的主片用頭顱 PA 片，骨折片當對照，教材、引線與 3D 已完成，[配音稿](../../archive/2026-12-24_cleanup/voice_md/mandible_pa_voice.md)已確認並合成，2026-12-24 定稿|完成|
+|[TMJ 閉口、張口](exams/tmj.md#第一次確認)|Schuller 尾側 25°，依[院內常規](exams/head_routine.md)。標準、題目與右側標記已由放射師確認（2026-12-24）。教材、引線與 3D 已完成。[配音稿](../../archive/2026-12-24_cleanup/voice_md/tmj_voice.md)已確認並合成，2026-12-24 定稿|完成|
+|[顴弓 SMV](exams/zygoma.md#第一次確認)|雙側 SMV，依[院內常規](exams/head_routine.md)。標準、題目與 A 到 E 標記已由放射師確認（2026-12-24）。教材、引線與 3D 已完成。[配音稿](../../archive/2026-12-24_cleanup/voice_md/zygoma_voice.md)已確認並合成，2026-12-24 定稿|完成|
+|[頭顱 AP](exams/skull.md#skull_ap第一次確認2026-12-24)|院內 Skull 實際照 AP，使用者 2026-12-24 選「另外做一課頭顱 AP」。擺位、標準與 12 章題目已由放射師確認（2026-12-24）。3D 已完成。原片 rID 165713、引線與 3D 方向已確認。[配音稿](../../archive/2026-12-24_cleanup/voice_md/skull_ap_voice.md)已確認並合成，2026-12-24 定稿|完成|
+|[髕骨軸位 Merchant](exams/knee.md#knee_merchant)|已配音。偏差方向、題目、[配音稿](../../archive/2026-12-24_cleanup/voice_md/knee_merchant_voice.md)、引線與 3D 已由放射師確認，2026-12-24 定稿|完成|
 |[腹部左側臥位](exams/abdomen.md#abdomen_lld)|標準、原片與題目已確認。教材、引線與 3D 已完成。[配音稿](../../archive/2026-12-24_unused/site_guided/docs/exams/abdomen_lld_voice.md) 38 句已確認並合成。引線、主片方向與教材內容已確認|完成|
 |[肋骨 RAO、LAO](exams/ribs.md#待使用者確認)|教材、引線與 3D 已完成。[配音稿](../../archive/2026-12-24_unused/site_guided/docs/exams/ribs_voice.md)已確認並合成。教材內容還沒審。原片作者與 rID 已補，投照標題待核對|待審訂|
-|[尾骨 AP、側位](exams/coccyx.md#待放射師審訂)|教材、引線與 3D 已完成。[配音稿](../../archive/2026-12-24_unused/site_guided/docs/exams/coccyx_voice.md)已確認並合成。引線、旋轉、腰墊、射束角示範與院規寫法已確認。其餘文字由製作端對來源核對，放射師沒有逐章審|已核對|
+|[尾骨 AP、側位](exams/coccyx.md#待放射師審訂)|教材、引線與 3D 已完成。[配音稿](../../archive/2026-12-24_unused/site_guided/docs/exams/coccyx_voice.md)已確認並合成。引線、旋轉、腰墊、射束角示範與院規寫法已確認。其餘文字由製作端對來源核對，放射師沒有逐章審|待審訂|
 |[手指 PA、斜位、側位，拇指 AP、斜位、側位](exams/finger.md#待放射師審訂)|教材、引線與 3D 已完成。[配音稿](../../archive/2026-12-24_unused/site_guided/docs/exams/finger_voice.md)已確認並合成。8 項推得的判讀與做法已確認，其餘教材內容還沒審|待審訂|
 |[跟骨 Axial、Lateral](exams/calcaneus.md#待使用者確認)|已配音。標準、修正方向、引線與教材內容已由放射師確認，2026-12-24 定稿|完成|
 |其他較早的課程|修正章節多已確認，其餘章節是否審過，看各工作單的紀錄|待審訂|
 |頸椎 AP `cspine_ap_chin`|標準已查到：下巴尖與顱底重疊（Camosun 第 53 頁）。頸椎模型只有 C1–T1，3D 要另外打包下顎骨與枕骨|待確認|
-|膝側位 `klat_flexion`|屈膝角度已定為 20–30°。屈膝不足的影像表現沒有依據，見[工作單](exams/knee.md#knee_lateral)|角度完成，3D 暫緩|
-|髖側位 `hlat_projection`|原片沒註明是蛙式還是水平射束。[兩種標準](exams/pelvis_hip.md#hip_lateral)已並列|原片仍無法判定|
+|膝側位 `klat_flexion`|角度完成，3D 暫緩。屈膝角度已定為 20–30°。屈膝不足的影像表現沒有依據，見[工作單](exams/knee.md#knee_lateral)|待確認|
+|髖側位 `hlat_projection`|原片仍無法判定。原片沒註明是蛙式還是水平射束。[兩種標準](exams/pelvis_hip.md#hip_lateral)已並列|待確認|
 
 ## 旁白重錄
 
-依[製作手冊](../MANUAL.md#0-規則不可違反)規則 11，原定五批（骨盆與髖、胸部、腹部、踝與足、膝）已於 2026-12-22 全部重錄。目前沒有待重錄的課程。
+依[製作手冊](../MANUAL.md#0-規則不可違反)規則 11，原定五批（骨盆與髖、胸部、腹部、踝與足、膝）已於 2026-12-22 全部重錄。2026-12-25 體檢後，[膝 AP](exams/knee.md#knee_ap_voice)、[膝側位](exams/knee.md#knee_lateral_voice)、[股骨 AP](exams/femur.md#femur_ap_voice)共 10 章因句中停頓太長拆句重錄。目前沒有待重錄的課程。
 
 之後要重錄時：
 
@@ -73,6 +82,9 @@
 |腕側位的豆狀骨|在舟狀骨與頭狀骨中間（Dartmouth、Bhat 2011）|Camosun 寫舟狀骨與豆狀骨前緣對齊|2026-12-23|
 |腕尺偏的中心點|維持腕中區|來源多半放在舟狀骨|2026-12-23|
 |膝側位的屈膝角度|維持 20–30°（三個來源）|Clark's 寫 45° 或 90°|2026-12-23|
+|頭顱 Towne 的中心|採眉間上方約 6 公分|Clark's 寫 5 公分|2026-12-24|
+|頭顱 SMV 的中心與基準線|採兩側下顎角中點，IOML 平行於板|Clark's 寫兩側外耳道中點，用 OML 平面。Radiopaedia 寫頦點下方 4 公分|2026-12-24|
+|髕骨軸位 Merchant 的屈膝角度|採 45°|教科書轉載與 Radiography101 寫 40°，CE4RT 寫 40–45°|2026-12-24|
 |胸部仰臥 AP 的後肋數|維持至少 8 根|教科書轉載寫 8–9 根，Camosun 寫 10 根|2026-12-23|
 |腹部 KUB 的上緣|橫膈可不入片|Dartmouth 要求看得到兩側橫膈|2026-12-23|
 |骨盆與髖 AP 的「過度內旋」（`pap_femur`、`hip_rotation`）|改教現場徵象：髕骨朝內側|影像表現查不到依據。現場徵象只有 Radiography101 一個來源|2026-12-22|
@@ -97,13 +109,23 @@
 |CE4RT|[膝 AP](https://ce4rt.com/positioning/radiographic-positioning-of-the-knee-in-ap-views/) · [膝側位](https://ce4rt.com/rad-tech-talk/resources/radiographic-positioning-of-the-knee-lateral-views/)|開頁讀取|
 |CE4RT|[手腕](https://ce4rt.com/rad-tech-talk/resources/radiographic-positioning-of-the-wrist/) · [手](https://ce4rt.com/rad-tech-talk/resources/radiographic-positioning-of-the-hand-fingers/)|子代理開頁讀取，只有擺位，沒有評估標準|
 
-- **打不開的來源**：University of Missouri、AuntMinnie、Radiopaedia 都拒絕自動讀取，沒有繞過。
+- **打不開的來源**：University of Missouri、AuntMinnie、Radiopaedia 都拒絕自動讀取，沒有繞過。Radiopaedia 的 SMV 條目由使用者給連結，用瀏覽器讀過。它的授權頁寫明不允許用聊天機器人擷取病例，之後不再用工具讀，片和文字由使用者下載或貼上。
 - **最大的缺口**：多數「偏差代表往哪邊偏」只有 Camosun 一個來源，它引用 Martensen 第 6 版。手上有這本書，就能一次補齊第二來源。
 
 ## 旁白外送授權紀錄
 
+- 2026-12-25 膝 AP 4 章 17 句、膝側位 5 章 26 句、股骨 AP 1 章 4 句，共 47 句。使用者看過全文後，對「可以送 Microsoft 曉臻合成，並取代這 10 章現有的音檔嗎？」回覆「可以，送合成」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-25 乳突 Schuller 48 句、頸部軟組織 AP 51 句、側位 50 句，共 149 句。使用者對「引線、3D 方向和三課配音稿都可以，送 Microsoft 曉臻合成嗎？」回覆「可以，送合成」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-24 下顎骨斜側位第 01–09、11 章，共 49 句。使用者看過全文後回覆：「可以，送合成」。第 10、12 章改稿後共 10 句，使用者再次回覆：「可以，送合成」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-24 下顎骨 PA 63 句、TMJ 閉口 60 句、TMJ 張口 53 句、顴弓 SMV 61 句，共 237 句。使用者看過全文後，四課都回覆：「可以，送合成」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-24 鼻骨側位 12 章 55 句。使用者對「可以送 Microsoft 曉臻合成嗎？」回覆：「可以，送合成」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-24 頭顱 AP 12 章 59 句。使用者確認 A 到 J 標記、主片、3D 方向與配音稿後回覆：「全部可以，送合成」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-24 跟骨 Axial 與 Lateral 24 章共 74 句。使用者於 2026-12-23 與 12-24 確認後送 Microsoft 曉臻合成 24 段。僅送教學短句，未外送影像或模型。
+- 2026-12-24 頭顱 Stenvers 12 章 61 句。使用者看過全文後回覆：「可以，送合成」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-24 頭顱 Towne、SMV 共 24 章 114 句。使用者看過稿子後回覆：「行」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
+- 2026-12-24 髕骨軸位 Merchant 法 12 章 41 句。使用者看過全文後回覆：「好」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
 - 2026-12-24 骨盆 AP 第 04 章 6 句，其中 2 句改成「髂前上棘」。使用者原話：「統一成髂前上棘」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。
-- 2026-12-24 全站重聽後重錄 21 章、98 句：肋骨 RAO、LAO 各 2 章，胸椎 AP 1 章、側位 3 章，手部 PA、斜位各 6 章，髖側位 1 章。使用者原話：「都可以，事後再給我看紀錄」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。手部 PA 第 01 章改稿後多送一次。新舊句子對照見[重聽紀錄](reviews/2026-12-24_course_relisten.html)。
+- 2026-12-24 全站重聽後重錄 21 章、98 句：肋骨 RAO、LAO 各 2 章，胸椎 AP 1 章、側位 3 章，手部 PA、斜位各 6 章，髖側位 1 章。使用者原話：「都可以，事後再給我看紀錄」。僅送教學短句至 Microsoft 曉臻，未外送影像或模型。手部 PA 第 01 章改稿後多送一次。新舊句子對照見[重聽紀錄](../../archive/2026-12-24_cleanup/reviews/2026-12-24_course_relisten.html)。
 
 - 2026-12-23 手指 PA、斜位、側位與拇指 AP、斜位、側位 216 句。使用者確認，僅送教學短句至 Microsoft 曉臻。其中 11 章含 PIP，因唸法不對改成逐字母重送一次。未外送影像或模型。
 

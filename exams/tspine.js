@@ -315,7 +315,7 @@
   ];
   for(const [j,rows] of lessons.entries()){
     const id=j?'tspine_lat':'tspine_ap', posture=j?'左側臥':'仰臥 AP';
-    const note='DISH 骨化病例，保留原側標。'+(j?'上下交界無法完整確認。':'')+'原片站臥未註明。模型示意，未校正。';
+    const note='DISH 骨化病例，保留原側標。'+(j?'上下交界無法完整確認。':'')+'原片站臥未註明。';
     const topics=rows.map(([question,check,action,lines],i)=>{
       const [move='',fault,pass,move2,fault2]=motion[j][i],name=labels[j].split(' ')[i];
       const marks=sequence[j][i].split(' ').map(k=>k.split('+').map(n=>landmarks[j][n]));

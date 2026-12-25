@@ -19,7 +19,7 @@ description: site_guided「X 光影像評估｜離線導讀與自由互動工作
 3. **底片內嵌成 data URL**：canvas 讀取 `file://` 圖片會變成 tainted，無法做放大鏡與模糊。所以每張底片另存一份 base64 的 `data/<id>_film.js`。
 3a. **大型資料按需載入**：底片 `data/*_film.js`、人體白模與胸腹部網格不寫進 `index.html`。選到課程時，`catalog.js` 的 `XrayApp.loadExamData(id)` 才插入對應 `<script>`（`file://` 也可用）。教材裡的 `filmSrc`／`comparison.src` 一律寫 `assets/<stem>.<ext>`；顯示前由 `XrayApp.resolveSrc()` 換成已載入的 data URL。
 4. **授權先行**：可用的授權與禁用素材依[專案總規則](AI_HANDOFF.md#公開範圍與素材)。每個來源都寫進 `LICENSES.md` 與教材的 `references`。
-5. **醫學內容標示**：畫面固定顯示「示意，未校正」。不做自動評分、劑量推算、重照判定或個案診斷。臨床內容由院內放射師審訂。
+5. **醫學內容標示**：「示意，未校正」只固定顯示在兩處：影片左上角（手機在骨模名稱後面）和工作台頁尾。3D 畫面、部位選單、課程說明和其他位置不再重複標。「比例未校正」是提醒不要量距離，照常保留。不做自動評分、劑量推算、重照判定或個案診斷。臨床內容由院內放射師審訂。
 6. **語音規格與外送範圍**：正式教材旁白固定使用 Microsoft 台灣華語曉臻 `zh-TW-HsiaoChenNeural`（預設 `rate: "+4%"`），勿自行改用 `Meijia` 等系統語音（僅內部零外送草稿試聽例外）。外送範圍與同意方式依[專案總規則](AI_HANDOFF.md#需要使用者同意)。
 7. **介面語言**：繁體中文（台灣用語），專有名詞保留英文（AP、PA、CR、Dx）。例外：部位總覽對話框 `#regionDialog` 標題、項目名與狀態標籤採英文（`Select Region & Projection`、`Available`、`Pending`）。
 8. **push、上傳、付費、刪檔與 commit**：依[專案總規則](AI_HANDOFF.md#共同規則)。
@@ -52,7 +52,7 @@ description: site_guided「X 光影像評估｜離線導讀與自由互動工作
 | 項目 | 規格 |
 |---|---|
 | 入口 | `site_guided/index.html`，網址 hash 直達課程，例如 `#knee_ap` |
-| 目錄 | 7 大部位（頭、脊椎、胸、上肢、腹、骨盆、下肢）共 69 項；有教材者可點，其餘顯示 Pending |
+| 目錄 | 7 大部位（頭、脊椎、胸、上肢、腹、骨盆、下肢）共 82 項；有教材者可點，其餘顯示 Pending |
 | 每套課程 | 12 章 = 3 組 × 4 章（手部兩課為 10 章，髖側位 18 章，胸部仰臥、肘側位、腕 PA、腕側位各 13 章）。每章 1 段約 10–20 秒 MP3，三拍各 1–2 句字幕 |
 | 每章三拍 | `bad`（不良示範）→ `fix`（擺位矯正）→ `pass`（標準定格） |
 | 兩種模式 | **導讀**（深色影院播放器，依音訊時間自動畫圖）／**自由互動工作台**（左清單、右 3D 模型＋原片） |
@@ -224,6 +224,7 @@ window.XraySubtitles = { "knee_ap": { "kap_side": {
 - 來源優先：Wikimedia Commons（CC0）、CDC PHIL（公共領域）、Radiopaedia（CC BY-NC-SA 3.0）。
 - 保留全幅、原方向、原有側標（Dx、L）。可等比縮到長邊 1200 px（macOS 可參考 `tools/prepare_site_films.cjs` 用 `sips -Z 1200` 處理並核對 SHA-256）。
 - 記錄作者、rID 或檔名、授權、尺寸、SHA-256 到 `LICENSES.md`。
+- 在 `catalog.js` 的 `filmCredits` 加上檔名與短署名（作者 · 出處 · 授權），影片畫面底部才會顯示來源。漏加會顯示「來源待補」，`check_guided.cjs credit` 會失敗。
 - 若有同一病人另一方向的片，存成 `assets/<id>_pair_*.jpg` 供對照視窗或第 12 章使用：
   - 僅在 `#compareDialog` 以 `<img>` 顯示（不進 canvas 放大鏡）時，不需轉成 data URL。
   - 若要在第 12 章左側 canvas 做 `pairRoi` 放大鏡，須比照主片內嵌為 data URL（膝部因 AP 與側位互為主片，兩者皆已內嵌）。
@@ -512,7 +513,7 @@ python3 -c "import base64,sys;d=base64.b64encode(open(sys.argv[1],'rb').read()).
 - 兩個方向都會發生時，兩個都做。
 - 只動該動的東西。改擺位時動骨頭，改射束時只動射束，骨頭不動。
 - 動作進行時鏡頭不動。鏡位選最能看清動作的角度。
-- 幅度可以放大，畫面標「示意，未校正」。
+- 幅度可以放大。「示意，未校正」由播放器統一顯示，骨模畫面不另外標。
 - 原片、字幕、旁白和 3D 說的方向要一致。先核對病人的左右側。
 - 切換鏡頭、扭曲底片、只有 2D 圖、靜態標籤或直接跳到結果，都不算 3D 動態。
 - 可以暫停、拖曳與重播。引線跟著骨頭走。
@@ -535,6 +536,7 @@ corrections: ['確認旋轉', '重疊過多 → 整腿內旋', '重疊過少 →
 - 踝關節、足部和膝部（`klat_posterior` 除外）的動作集中在 `knee-model.js` 的 `ankleMoves`：填起點、標準位置和畫面文字即可，由 `correctAnkle()` 播放。章節用 `motionSec` 設動作秒數，用 `motionView` 寫 3D 視角說明。
 - 有 `motionSec` 的章節，動作從該拍最後一句開始，所以最後一句要講怎麼修正。`motionSec` 要比那一句的長度短，否則換句時動作還沒走完。
 - 頸椎的動作集中在 `cspine-model.js` 的 `moves`，文字與鏡位在 `exams/cspine.js` 的 `motions`。可以轉整段頸椎、逐節側彎，或只轉射束。只有一種偏差的章節不寫 `corrections`，前兩拍停在偏差，第三拍修正。
+- 下顎骨兩課的動作和圖示在 `skull-mandible.js`，由 `skull-model.js` 載入。
 - 頭顱的動作集中在 `skull-model.js` 的 `moves`：填偏差、標準和畫面文字。頭整顆轉，`beam` 只轉射束。`jaw` 只轉下顎。鼻竇三課共用這個模型。改完跑 `node tools/check_skull.cjs`，它用骨頭座標核對方向，加 `--guided` 檢查影片模式。
 - 股骨和小腿的動作集中在 `leg-model.js` 的 `moves`：填偏差、標準和畫面文字。講另一端關節的章節寫 `film:'other'`，右窗會換成對照片。改完跑 `node tools/check_legs.cjs`，加 `--player` 檢查影片模式。
 - 胸腹部的動作用 `demo`，寫在 `projection-model.js` 和 `chest-model.js`。

@@ -126,8 +126,10 @@
       svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.dataset.plate=plate.visible;
       const flat=v=>{const q=v.clone().project(cam);return [(1+q.x)*w/2,(1-q.y)*h/2]};
       const width=s=>[...s].reduce((n,c)=>n+(c.charCodeAt(0)>255?1:.6),0);
-      const head=topic.posture+' · 示意，未校正',hw=width(head)*12+18;
-      let out='<rect x="'+(w-hw)/2+'" y="2" width="'+hw+'" height="21" rx="6"/><text x="50%" y="17" text-anchor="middle" style="fill:#9fe9e6;font-size:12px">'+head+'</text>';
+      // On a phone the player's own label is at the top left.
+      const phone=document.body.dataset.guided==='true'&&!svg.closest('dialog')&&w<560;
+      const head=topic.posture,hw=width(head)*12+18,mid=phone?w-hw/2-4:w/2,top=phone?9:2;
+      let out='<rect x="'+(mid-hw/2)+'" y="'+top+'" width="'+hw+'" height="21" rx="6"/><text x="'+mid+'" y="'+(top+15)+'" text-anchor="middle" style="fill:#9fe9e6;font-size:12px">'+head+'</text>';
       if(topic.shadow&&pose.ground!=null){
         // Where the front and the tuberosity land on the receptor along the beam.
         const land=n=>{const v=at(n);return v.addScaledVector(pose.dir,(pose.ground-v.y)/pose.dir.y)};
@@ -147,7 +149,7 @@
         sides[x<w/2?'l':'r'].push([name,x,y]);
       }
       for(const [side,list] of Object.entries(sides)){
-        let last=16;
+        let last=phone?23:16;
         for(const [name,x,y] of list.sort((a,b)=>a[2]-b[2])){
           const bw=width(name)*12+14,ty=Math.min(h-52,Math.max(last+21,y-14)),bx=side==='l'?6:w-6-bw;
           last=ty;

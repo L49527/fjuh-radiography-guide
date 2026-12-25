@@ -436,7 +436,7 @@
     drawer.hidden = !open;
     backdrop.hidden = !open;
     document.body.dataset.drawerOpen = open ? 'true' : 'false';
-    for (const id of ['shell','playerTopbar','guidedBar']) el(id).inert = open;
+    for (const id of ['shell','playerTopbar','guidedBar','playerCredit']) el(id).inert = open;
     el('chaptersToggle')?.setAttribute('aria-expanded', String(open));
     if (open) {
       if (state.playing) pause();
@@ -483,18 +483,20 @@
       // Move during the correction cue while keeping landmarks on caption boundaries.
       state.motion = phase;
       setVal(100 * Math.max(0,Math.min(1,(sec-fixAt)/(passAt-fixAt))));
-    } else if (split && ['tspine','calcaneus'].includes(exam.model) && t.motionSec) {
+    } else if (split && ['tspine','calcaneus','merchant'].includes(exam.model) && t.motionSec) {
       setVal(phase * 50);
       // Two opposite faults: criterion first, then one correction in each later phase.
       // Hold the fault until the spoken correction when the clip marks where it starts.
-      const at = p => meta.cues.find(c => c.phase === p && c.actionStart != null)?.actionStart ?? (p === 'fix' ? fixAt : passAt);
+      const at = p => meta.cues.find(c => c.phase === p && c.actionStart != null)?.actionStart ??
+        // Two sentences in one phase: the first names the fault, the last says how to correct it.
+        (exam.model === 'merchant' ? meta.cues.filter(c => c.phase === p).at(-1).start : p === 'fix' ? fixAt : passAt);
       const start = t.move2 ? [fixAt,at('fix'),at('pass')][phase] : t.startPhase === 1 ? at('fix') : at('pass');
       state.motion = t.move2 && !phase ? 1 : Math.max(0,Math.min(1,(sec-start)/t.motionSec));
     } else if (split && t.motionSec) {
       // One fault: hold it for two phases, then correct it in the last one.
       setVal(phase * 50);
       state.motion = phase === 2 ? Math.round(Math.max(0,Math.min(1,(sec-passAt)/t.motionSec))*100)/100 : 0;
-    } else if (split && (jointVideo() || ['tspine','lspine','calcaneus'].includes(exam.model))) {
+    } else if (split && (jointVideo() || ['tspine','lspine','calcaneus','merchant'].includes(exam.model))) {
       const a = fixAt - .05, b = passAt - .05;
       u = sec < a ? .24*sec/a : sec < b ? .25+.49*(sec-a)/(b-a) : .75+.25*Math.min(1,(sec-b)/1.2);
       setVal(100*u);
@@ -999,8 +1001,29 @@
     return currentPanel()?.view || topics[state.index].view;
   }
 
+  // Credit what is on screen: the film, a second film drawn in the left window, and the 3D model.
+  function syncCredit(t) {
+    const pair = exam.comparison;
+    const main = App.filmCredit(shown === film ? exam.filmSrc : (exam.films?.[t.film] || pair).src) || exam.filmCredit;
+    const second = comparisonReady && (t.pairRoi || t.drawDetail) &&
+      (t.drawDetail && pair.extra?.label === t.detailTitle ? pair.extra : pair);
+    const credits = new Set([main, ...(second ? [App.filmCredit(second.src) || exam.filmCredit] : [])]);
+    // Two credits must fit a phone. Author and licence stay, the host site is in the full list.
+    el('playerFilmCredit').textContent = credits.size > 1 ? [...credits].join('；').replaceAll(' · Wikimedia Commons', '') : main;
+    // A case number makes the pair too long for one line on small screens, so the bar gets a second one.
+    document.body.toggleAttribute('data-credit-wrap', credits.size > 1 && el('playerFilmCredit').textContent.length > 60);
+    const torso = !el('torsoCredit').hidden;
+    const models = [
+      torso && exam.model !== 'cspine' && 'Quaternius CC0',
+      torso && 'Z-Anatomy／BodyParts3D © DBCLS CC BY-SA 4.0',
+      (!torso || !el('abdomenCredit').hidden) && 'BodyParts3D © DBCLS CC BY 4.0',
+    ].filter(Boolean);
+    el('playerModelCredit').textContent = '　3D ' + models.join('、');
+  }
+
   function redrawFilm() {
     const t = topics[state.index];
+    syncCredit(t);
     const roi = t.roi ? state.choice : 0;
     const result = effect(t, state.value / 100, roi);
     updateStatusBadge(t, result);
@@ -1050,6 +1073,7 @@
         exam.model === 'left-elbow' ? '左肘骨模 · 伸肘' :
         ['tspine','lspine'].includes(exam.model) ? '臥位骨模 · 未配準' :
         exam.model === 'calcaneus' ? '右足骨模 · 未配準' :
+        exam.model === 'merchant' ? t.left :
         exam.model === 'right-forearm' ? '右前臂骨模 · 未配準' :
         exam.model === 'right-humerus' ? '右肱骨骨模 · 未配準' :
         exam.model === 'pelvis' ? '骨盆骨模 · 未配準' :
@@ -1633,7 +1657,7 @@
     playerAudio.load();
     el('playerCompare').hidden = el('subtitleOverlay').hidden = true;
     for (const key of ['subtitleText','playerChapterTitle','playerExamTitle','playerCompare','timelineSegments',
-      'playerLeftLabel','playerRightLabel','drawerChapterList','timecode','guidedPhase']) el(key).replaceChildren();
+      'playerLeftLabel','playerRightLabel','playerFilmCredit','playerModelCredit','drawerChapterList','timecode','guidedPhase']) el(key).replaceChildren();
     setAvailable(false);
     model?.hide();
     for (const dlg of document.querySelectorAll('dialog[open]')) dlg.close();
@@ -1712,7 +1736,7 @@
     el('refCredits').hidden = !exam.sourceLinks?.length;
     el('refModel').textContent = exam.refModel || '';
     el('abdomenCredit').hidden = item.group !== 'abdomen';
-    el('kneeCredit').hidden = !['calcaneus','tspine','coccyx','ribs','finger','lspine','skull','left-femur','right-leg','pelvis','left-hip','right-hip','right-knee','standing-knee','right-ankle','right-foot','left-elbow','right-shoulder','right-forearm','right-humerus','left-hand','left-wrist','right-wrist'].includes(exam.model);
+    el('kneeCredit').hidden = !['calcaneus','merchant','tspine','coccyx','ribs','finger','lspine','skull','left-femur','right-leg','pelvis','left-hip','right-hip','right-knee','standing-knee','right-ankle','right-foot','left-elbow','right-shoulder','right-forearm','right-humerus','left-hand','left-wrist','right-wrist'].includes(exam.model);
     // The decubitus lesson draws only the abdominal bones and organs, without the mannequin.
     el('torsoCredit').hidden = !el('kneeCredit').hidden || exam.model === 'abdomen-lld';
     const layers = exam.layers || defaultLayers;
@@ -1966,7 +1990,7 @@
     });
 
     const boneView = cspineBoneView(t);
-    el('jointExpand').hidden = (!!t.roi && !boneView) || failed || (!exam.layers && !boneView) || !['calcaneus','tspine','coccyx','ribs','finger','abdomen-lld','lspine','cspine','skull','left-femur','right-leg','pelvis','left-hip','right-hip','right-knee','standing-knee','right-ankle','right-foot','left-elbow','right-shoulder','right-forearm','right-humerus','left-hand','left-wrist','right-wrist'].includes(exam.model) || !model?.supports(exam);
+    el('jointExpand').hidden = (!!t.roi && !boneView) || failed || (!exam.layers && !boneView) || !['calcaneus','merchant','tspine','coccyx','ribs','finger','abdomen-lld','lspine','cspine','skull','left-femur','right-leg','pelvis','left-hip','right-hip','right-knee','standing-knee','right-ankle','right-foot','left-elbow','right-shoulder','right-forearm','right-humerus','left-hand','left-wrist','right-wrist'].includes(exam.model) || !model?.supports(exam);
     if (model?.supports(exam)) {
       // Let the 3D pane borrow the chapter view while the full film keeps
       // the same landmarks and the alternate detail pane keeps its ROI.
@@ -2485,7 +2509,7 @@
     if (comparisonReady) openModal('compareDialog');
   };
   el('playerCompare').onclick = el('compareBtn').onclick;
-  el('sourcesBtn').onclick = () => openModal('referencesDialog');
+  el('sourcesBtn').onclick = el('playerCredit').onclick = () => openModal('referencesDialog');
   el('regionTrigger').onclick = () => openModal('regionDialog');
   el('playerRegionBtn').onclick = () => openModal('regionDialog');
   el('pendingBackBtn').onclick = () => {

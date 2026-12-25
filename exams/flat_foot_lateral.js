@@ -55,10 +55,10 @@
     id:id+'_'+key,name,en,question,action,check,corrections,view,layer:70,mode:'inspect',group:i<3?'setup':i<7?'quality':'angles',
     marks:marks.split(' '),keywords:[name,en],refs:['figures','camosun','dartmouth','guide','lateral','arch'],focus:marks.split(' ').map(mark=>boneFor[mark]||'all'),
     label:'觀察順序',from:'找地標',to:'複核',key:'紅線為作者原標線，彩色引線為導讀。',
-    note:(extra[key]||'')+'示意，未校正。待放射師審訂。',
+    note:(extra[key]||'')+'待放射師審訂。',
     left:'右足骨模，未配準。'+(i===3?'從足背看旋轉。':i===5?'從趾端看射束。':'側面觀察足弓。'),
     draftSeconds:Math.ceil((question.length+action.length+check.length)/4)+2,
-    ...(corrections?{motionSec:({turn:1,contact:.82,beam:1.25})[key],motionView:'右足 · 示意，未校正'}:{}),...(i===10?{film:'other'}:{})
+    ...(corrections?{motionSec:({turn:1,contact:.82,beam:1.25})[key],motionView:'右足'}:{}),...(i===10?{film:'other'}:{})
   }));
   App.registerExam(id,{id,title:item.title,en:item.en,model:'right-foot',position:'足部側位',
     overview:'先排除擺位偏差，再比較足弓。',filmTitle:'圖 5 · Meary 角',filmWidth:657,filmHeight:839,

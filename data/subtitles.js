@@ -3025,26 +3025,38 @@ window.XraySubtitles = {
   "knee_ap": {
     "kap_side": {
       "audio": "audio/knee_ap/kap_side.mp3",
-      "duration": 11.303,
+      "duration": 10.291,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 3.78,
+          "end": 1.796,
           "phase": "bad",
-          "text": "這張是右膝前後位。先核對左右。"
+          "text": "這張是右膝前後位。"
         },
         {
-          "start": 4.1,
-          "end": 7.528,
+          "start": 2.116,
+          "end": 3.265,
+          "phase": "bad",
+          "text": "先核對左右。"
+        },
+        {
+          "start": 3.585,
+          "end": 5.114,
           "phase": "fix",
-          "text": "射線從前往後打。腓骨在外側。"
+          "text": "射線從前往後打。"
         },
         {
-          "start": 7.848,
-          "end": 10.853,
+          "start": 5.434,
+          "end": 6.516,
+          "phase": "fix",
+          "text": "腓骨在外側。"
+        },
+        {
+          "start": 6.836,
+          "end": 9.841,
           "phase": "pass",
           "text": "看左邊的側標，跟投照紀錄對一下。"
         }
@@ -3052,7 +3064,7 @@ window.XraySubtitles = {
     },
     "kap_coverage": {
       "audio": "audio/knee_ap/kap_coverage.mp3",
-      "duration": 10.449,
+      "duration": 10.022,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -3065,13 +3077,19 @@ window.XraySubtitles = {
         },
         {
           "start": 2.416,
-          "end": 6.746,
+          "end": 4.092,
           "phase": "fix",
-          "text": "上面要有股骨遠端。下面要有脛腓骨近端。"
+          "text": "上面要有股骨遠端。"
         },
         {
-          "start": 7.066,
-          "end": 9.999,
+          "start": 4.412,
+          "end": 6.318,
+          "phase": "fix",
+          "text": "下面要有脛腓骨近端。"
+        },
+        {
+          "start": 6.638,
+          "end": 9.572,
           "phase": "pass",
           "text": "髕骨跟兩邊的軟組織，都要照完整。"
         }
@@ -3160,7 +3178,7 @@ window.XraySubtitles = {
     },
     "kap_spines": {
       "audio": "audio/knee_ap/kap_spines.mp3",
-      "duration": 10.269,
+      "duration": 9.801,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -3179,9 +3197,15 @@ window.XraySubtitles = {
         },
         {
           "start": 6.003,
-          "end": 9.819,
+          "end": 7.298,
           "phase": "pass",
-          "text": "上面是髁間窩。看這兩個有沒有對齊。"
+          "text": "上面是髁間窩。"
+        },
+        {
+          "start": 7.618,
+          "end": 9.351,
+          "phase": "pass",
+          "text": "看這兩個有沒有對齊。"
         }
       ]
     },
@@ -3388,26 +3412,32 @@ window.XraySubtitles = {
     },
     "kap_pair": {
       "audio": "audio/knee_ap/kap_pair.mp3",
-      "duration": 12.442,
+      "duration": 11.955,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 5.311,
+          "end": 2.53,
           "phase": "bad",
-          "text": "正面看，髕骨跟股骨重疊。側面看，髕骨在前面。"
+          "text": "正面看，髕骨跟股骨重疊。"
         },
         {
-          "start": 5.631,
-          "end": 8.679,
+          "start": 2.85,
+          "end": 4.824,
+          "phase": "bad",
+          "text": "側面看，髕骨在前面。"
+        },
+        {
+          "start": 5.144,
+          "end": 8.191,
           "phase": "fix",
           "text": "兩張片對著看，找出脛股關節間隙。"
         },
         {
-          "start": 8.999,
-          "end": 11.992,
+          "start": 8.511,
+          "end": 11.505,
           "phase": "pass",
           "text": "再比一下，哪張的腓骨頭疊得比較多？"
         }
@@ -3417,26 +3447,38 @@ window.XraySubtitles = {
   "knee_lateral": {
     "klat_side": {
       "audio": "audio/knee_lateral/klat_side.mp3",
-      "duration": 12.1,
+      "duration": 11.167,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 3.577,
+          "end": 1.595,
           "phase": "bad",
-          "text": "這張是右膝側位。先核對左右。"
+          "text": "這張是右膝側位。"
         },
         {
-          "start": 3.897,
-          "end": 8.18,
+          "start": 1.915,
+          "end": 3.065,
+          "phase": "bad",
+          "text": "先核對左右。"
+        },
+        {
+          "start": 3.385,
+          "end": 4.482,
           "phase": "fix",
-          "text": "髕骨在前面。往後看，找到股骨髁後緣。"
+          "text": "髕骨在前面。"
         },
         {
-          "start": 8.5,
-          "end": 11.65,
+          "start": 4.802,
+          "end": 7.246,
+          "phase": "fix",
+          "text": "往後看，找到股骨髁後緣。"
+        },
+        {
+          "start": 7.566,
+          "end": 10.717,
           "phase": "pass",
           "text": "看左下角的側標，跟投照紀錄對一下。"
         }
@@ -3444,28 +3486,40 @@ window.XraySubtitles = {
     },
     "klat_flexion": {
       "audio": "audio/knee_lateral/klat_flexion.mp3",
-      "duration": 12.148,
+      "duration": 11.206,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 3.712,
+          "end": 1.635,
           "phase": "bad",
-          "text": "模型的膝蓋是直的。片子上是彎的。"
+          "text": "模型的膝蓋是直的。"
         },
         {
-          "start": 4.032,
-          "end": 6.856,
+          "start": 1.956,
+          "end": 3.205,
+          "phase": "bad",
+          "text": "片子上是彎的。"
+        },
+        {
+          "start": 3.525,
+          "end": 6.349,
           "phase": "fix",
           "text": "一般側躺，膝蓋彎二十到三十度。"
         },
         {
-          "start": 7.176,
-          "end": 11.698,
+          "start": 6.669,
+          "end": 8.269,
           "phase": "pass",
-          "text": "有外傷，別硬彎。先評估能不能用水平射束。"
+          "text": "有外傷，別硬彎。"
+        },
+        {
+          "start": 8.589,
+          "end": 10.756,
+          "phase": "pass",
+          "text": "先評估能不能用水平射束。"
         }
       ]
     },
@@ -3525,7 +3579,7 @@ window.XraySubtitles = {
     },
     "klat_posterior": {
       "audio": "audio/knee_lateral/klat_posterior.mp3",
-      "duration": 21.423,
+      "duration": 20.938,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -3538,39 +3592,45 @@ window.XraySubtitles = {
         },
         {
           "start": 2.981,
-          "end": 6.194,
+          "end": 4.158,
           "phase": "bad",
-          "text": "分不清內外髁？先看腓骨頭。"
+          "text": "分不清內外髁？"
         },
         {
-          "start": 6.514,
-          "end": 8.459,
+          "start": 4.478,
+          "end": 5.707,
+          "phase": "bad",
+          "text": "先看腓骨頭。"
+        },
+        {
+          "start": 6.027,
+          "end": 7.973,
           "phase": "fix",
           "text": "腓骨頭被脛骨蓋住太多。"
         },
         {
-          "start": 8.779,
-          "end": 11.976,
-          "actionStart": 10.413,
+          "start": 8.293,
+          "end": 11.491,
+          "actionStart": 9.929,
           "phase": "fix",
           "text": "確認內髁偏後，整條腿稍微外旋。"
         },
         {
-          "start": 12.296,
-          "end": 14.636,
+          "start": 11.811,
+          "end": 14.151,
           "phase": "pass",
           "text": "換這邊，腓骨頭露出太多。"
         },
         {
-          "start": 14.956,
-          "end": 18.223,
-          "actionStart": 16.659,
+          "start": 14.471,
+          "end": 17.739,
+          "actionStart": 16.175,
           "phase": "pass",
           "text": "確認內髁偏前，整條腿稍微內旋。"
         },
         {
-          "start": 18.543,
-          "end": 20.973,
+          "start": 18.059,
+          "end": 20.488,
           "phase": "pass",
           "text": "再看兩髁後緣，有沒有疊好？"
         }
@@ -3578,7 +3638,7 @@ window.XraySubtitles = {
     },
     "klat_distal": {
       "audio": "audio/knee_lateral/klat_distal.mp3",
-      "duration": 11.524,
+      "duration": 11.091,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -3591,15 +3651,21 @@ window.XraySubtitles = {
         },
         {
           "start": 3.882,
-          "end": 8.205,
-          "actionStart": 6.862,
+          "end": 4.921,
           "phase": "fix",
-          "text": "腿保持不動。內髁偏低，射束往頭側調。"
+          "text": "腿保持不動。"
         },
         {
-          "start": 8.525,
-          "end": 11.074,
-          "actionStart": 9.737,
+          "start": 5.241,
+          "end": 7.772,
+          "actionStart": 6.428,
+          "phase": "fix",
+          "text": "內髁偏低，射束往頭側調。"
+        },
+        {
+          "start": 8.092,
+          "end": 10.641,
+          "actionStart": 9.304,
           "phase": "pass",
           "text": "內髁偏高，射束往足側調。"
         }
@@ -3715,7 +3781,7 @@ window.XraySubtitles = {
     },
     "klat_motion": {
       "audio": "audio/knee_lateral/klat_motion.mp3",
-      "duration": 11.354,
+      "duration": 10.906,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
@@ -3734,9 +3800,15 @@ window.XraySubtitles = {
         },
         {
           "start": 6.878,
-          "end": 10.904,
+          "end": 8.52,
           "phase": "pass",
-          "text": "兩道骨緣都很清楚？可能是兩髁沒疊好。"
+          "text": "兩道骨緣都很清楚？"
+        },
+        {
+          "start": 8.84,
+          "end": 10.456,
+          "phase": "pass",
+          "text": "可能是兩髁沒疊好。"
         }
       ]
     },
@@ -18920,26 +18992,32 @@ window.XraySubtitles = {
   "femur_ap": {
     "femur_ap_marker": {
       "audio": "audio/femur_ap/femur_ap_marker.mp3",
-      "duration": 9.282,
+      "duration": 8.815,
       "voice": "zh-TW-HsiaoChenNeural",
       "rate": "+4%",
       "gap_sec": 0.32,
       "cues": [
         {
           "start": 0.12,
-          "end": 3.436,
+          "end": 1.106,
           "phase": "bad",
-          "text": "先找側標。這裡是 L，左邊。"
+          "text": "先找側標。"
         },
         {
-          "start": 3.756,
-          "end": 5.952,
+          "start": 1.426,
+          "end": 2.969,
+          "phase": "bad",
+          "text": "這裡是 L，左邊。"
+        },
+        {
+          "start": 3.289,
+          "end": 5.485,
           "phase": "fix",
           "text": "外髁在外側，靠近這個 L。"
         },
         {
-          "start": 6.272,
-          "end": 8.832,
+          "start": 5.805,
+          "end": 8.365,
           "phase": "pass",
           "text": "內髁在內側，靠近身體中線。"
         }
@@ -27184,6 +27262,6199 @@ window.XraySubtitles = {
           "end": 7.492,
           "phase": "pass",
           "text": "載距突，兩張都找一遍。"
+        }
+      ]
+    }
+  },
+  "knee_merchant": {
+    "knee_merchant_01": {
+      "audio": "audio/knee_merchant/knee_merchant_01.mp3",
+      "duration": 7.89,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.902,
+          "phase": "bad",
+          "text": "這張片沒有左右標記。"
+        },
+        {
+          "start": 2.222,
+          "end": 4.627,
+          "phase": "fix",
+          "text": "先查原始紀錄，不能用猜的。"
+        },
+        {
+          "start": 4.947,
+          "end": 7.44,
+          "phase": "pass",
+          "text": "射束從大腿側，往足側走。"
+        }
+      ]
+    },
+    "knee_merchant_02": {
+      "audio": "audio/knee_merchant/knee_merchant_02.mp3",
+      "duration": 8.993,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.715,
+          "phase": "bad",
+          "text": "病人仰臥，膝蓋彎在床尾外。"
+        },
+        {
+          "start": 3.035,
+          "end": 5.715,
+          "phase": "fix",
+          "text": "膝下墊高，大腿和床面平行。"
+        },
+        {
+          "start": 6.035,
+          "end": 8.543,
+          "phase": "pass",
+          "text": "兩腳併攏，小腿用帶子固定。"
+        }
+      ]
+    },
+    "knee_merchant_03": {
+      "audio": "audio/knee_merchant/knee_merchant_03.mp3",
+      "duration": 11.384,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.84,
+          "phase": "bad",
+          "text": "兩膝一起拍，中心在兩膝中間。"
+        },
+        {
+          "start": 3.16,
+          "end": 4.859,
+          "phase": "bad",
+          "text": "高度對準髕股關節。"
+        },
+        {
+          "start": 5.179,
+          "end": 7.748,
+          "actionStart": 6.623,
+          "phase": "fix",
+          "text": "中心偏一邊，就移回中間。"
+        },
+        {
+          "start": 8.068,
+          "end": 10.934,
+          "actionStart": 9.057,
+          "phase": "pass",
+          "text": "分開拍，中心移回那一側關節。"
+        }
+      ]
+    },
+    "knee_merchant_04": {
+      "audio": "audio/knee_merchant/knee_merchant_04.mp3",
+      "duration": 8.658,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.659,
+          "phase": "bad",
+          "text": "大腿一用力，髕骨會被拉回去。"
+        },
+        {
+          "start": 2.979,
+          "end": 5.424,
+          "phase": "fix",
+          "text": "墊好頭和背，請病人放鬆。"
+        },
+        {
+          "start": 5.744,
+          "end": 8.208,
+          "phase": "pass",
+          "text": "摸摸大腿前面，確定是軟的。"
+        }
+      ]
+    },
+    "knee_merchant_05": {
+      "audio": "audio/knee_merchant/knee_merchant_05.mp3",
+      "duration": 7.987,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.957,
+          "phase": "bad",
+          "text": "上面這塊，是髕骨。"
+        },
+        {
+          "start": 2.277,
+          "end": 4.667,
+          "phase": "fix",
+          "text": "下面凹進去的，是滑車溝。"
+        },
+        {
+          "start": 4.987,
+          "end": 7.537,
+          "phase": "pass",
+          "text": "兩邊凸起，外髁通常比較高。"
+        }
+      ]
+    },
+    "knee_merchant_06": {
+      "audio": "audio/knee_merchant/knee_merchant_06.mp3",
+      "duration": 7.035,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.672,
+          "phase": "bad",
+          "text": "先看髕骨的後緣。"
+        },
+        {
+          "start": 1.992,
+          "end": 3.871,
+          "phase": "fix",
+          "text": "再看下面滑車的骨緣。"
+        },
+        {
+          "start": 4.191,
+          "end": 6.585,
+          "phase": "pass",
+          "text": "中間這條縫，要完全打開。"
+        }
+      ]
+    },
+    "knee_merchant_07": {
+      "audio": "audio/knee_merchant/knee_merchant_07.mp3",
+      "duration": 13.169,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.058,
+          "phase": "bad",
+          "text": "標準是膝蓋彎四十五度。"
+        },
+        {
+          "start": 2.378,
+          "end": 4.964,
+          "phase": "fix",
+          "text": "彎太少，脛骨粗隆擋住間隙。"
+        },
+        {
+          "start": 5.284,
+          "end": 7.491,
+          "phase": "fix",
+          "text": "再彎一點，回到四十五度。"
+        },
+        {
+          "start": 7.811,
+          "end": 10.138,
+          "phase": "pass",
+          "text": "彎太多，髕骨陷進滑車溝。"
+        },
+        {
+          "start": 10.458,
+          "end": 12.719,
+          "phase": "pass",
+          "text": "伸直一點，回到四十五度。"
+        }
+      ]
+    },
+    "knee_merchant_08": {
+      "audio": "audio/knee_merchant/knee_merchant_08.mp3",
+      "duration": 8.245,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.888,
+          "phase": "bad",
+          "text": "射束太陡，脛骨粗隆擋住間隙。"
+        },
+        {
+          "start": 3.208,
+          "end": 5.224,
+          "phase": "fix",
+          "text": "先確認膝蓋彎四十五度。"
+        },
+        {
+          "start": 5.544,
+          "end": 7.795,
+          "phase": "pass",
+          "text": "射束放平，回到三十度。"
+        }
+      ]
+    },
+    "knee_merchant_09": {
+      "audio": "audio/knee_merchant/knee_merchant_09.mp3",
+      "duration": 12.515,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.992,
+          "phase": "bad",
+          "text": "標準是髕骨朝正上方。"
+        },
+        {
+          "start": 2.312,
+          "end": 5.26,
+          "phase": "fix",
+          "text": "外髁變低，內髁變高，是外旋。"
+        },
+        {
+          "start": 5.58,
+          "end": 7.259,
+          "phase": "fix",
+          "text": "整條腿往內轉回來。"
+        },
+        {
+          "start": 7.579,
+          "end": 10.037,
+          "phase": "pass",
+          "text": "外髁比平常更高，是內旋。"
+        },
+        {
+          "start": 10.357,
+          "end": 12.065,
+          "phase": "pass",
+          "text": "整條腿往外轉回來。"
+        }
+      ]
+    },
+    "knee_merchant_10": {
+      "audio": "audio/knee_merchant/knee_merchant_10.mp3",
+      "duration": 8.27,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.512,
+          "phase": "bad",
+          "text": "髕骨裡面，要看得到骨小樑。"
+        },
+        {
+          "start": 2.832,
+          "end": 5.189,
+          "phase": "fix",
+          "text": "前面的軟組織，也要看得到。"
+        },
+        {
+          "start": 5.509,
+          "end": 7.82,
+          "phase": "pass",
+          "text": "骨緣有拖影，請病人別動。"
+        }
+      ]
+    },
+    "knee_merchant_11": {
+      "audio": "audio/knee_merchant/knee_merchant_11.mp3",
+      "duration": 8.038,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.684,
+          "phase": "bad",
+          "text": "畫面右邊這膝，髕骨往外偏。"
+        },
+        {
+          "start": 3.004,
+          "end": 5.027,
+          "phase": "fix",
+          "text": "外側的間隙，也比較窄。"
+        },
+        {
+          "start": 5.347,
+          "end": 7.588,
+          "phase": "pass",
+          "text": "這可能是病變，別硬轉腿。"
+        }
+      ]
+    },
+    "knee_merchant_12": {
+      "audio": "audio/knee_merchant/knee_merchant_12.mp3",
+      "duration": 8.61,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.592,
+          "phase": "bad",
+          "text": "兩膝一起看，比較髕骨位置。"
+        },
+        {
+          "start": 2.912,
+          "end": 5.231,
+          "phase": "fix",
+          "text": "再看兩邊的間隙有沒有打開。"
+        },
+        {
+          "start": 5.551,
+          "end": 8.16,
+          "phase": "pass",
+          "text": "標記、角度和中心都要核對。"
+        }
+      ]
+    }
+  },
+  "skull_towne": {
+    "skull_towne_marker": {
+      "audio": "audio/skull_towne/skull_towne_marker.mp3",
+      "duration": 14.119,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.431,
+          "phase": "bad",
+          "text": "後腦靠板，臉朝向管球。"
+        },
+        {
+          "start": 2.751,
+          "end": 5.221,
+          "phase": "bad",
+          "text": "射束從額頭進，從枕部出。"
+        },
+        {
+          "start": 5.542,
+          "end": 7.1,
+          "phase": "bad",
+          "text": "所以這是 AP 投照。"
+        },
+        {
+          "start": 7.42,
+          "end": 9.158,
+          "phase": "bad",
+          "text": "看片先找枕骨中線。"
+        },
+        {
+          "start": 9.478,
+          "end": 11.095,
+          "phase": "fix",
+          "text": "再往下找枕骨大孔。"
+        },
+        {
+          "start": 11.415,
+          "end": 13.669,
+          "phase": "pass",
+          "text": "大孔裡的短橫線，是鞍背。"
+        }
+      ]
+    },
+    "skull_towne_coverage": {
+      "audio": "audio/skull_towne/skull_towne_coverage.mp3",
+      "duration": 11.926,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.573,
+          "phase": "bad",
+          "text": "先看最上面，頭頂要完整。"
+        },
+        {
+          "start": 2.893,
+          "end": 5.019,
+          "phase": "fix",
+          "text": "中間這一大片，是枕骨。"
+        },
+        {
+          "start": 5.339,
+          "end": 6.955,
+          "phase": "fix",
+          "text": "整個枕骨都要入片。"
+        },
+        {
+          "start": 7.275,
+          "end": 8.977,
+          "phase": "pass",
+          "text": "最後看兩側的乳突。"
+        },
+        {
+          "start": 9.297,
+          "end": 11.476,
+          "phase": "pass",
+          "text": "有切邊，就重新對中心。"
+        }
+      ]
+    },
+    "skull_towne_center": {
+      "audio": "audio/skull_towne/skull_towne_center.mp3",
+      "duration": 10.645,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.946,
+          "phase": "bad",
+          "text": "射束往尾側打三十度。"
+        },
+        {
+          "start": 2.266,
+          "end": 4.316,
+          "phase": "bad",
+          "text": "從眉間上方六公分進去。"
+        },
+        {
+          "start": 4.636,
+          "end": 7.49,
+          "phase": "fix",
+          "text": "先摸到眉間，再沿中線往上量。"
+        },
+        {
+          "start": 7.81,
+          "end": 10.195,
+          "phase": "pass",
+          "text": "頭頂到顱底，都要在照野內。"
+        }
+      ]
+    },
+    "skull_towne_oml": {
+      "audio": "audio/skull_towne/skull_towne_oml.mp3",
+      "duration": 11.915,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.246,
+          "phase": "bad",
+          "text": "後腦靠板，其實還不夠。"
+        },
+        {
+          "start": 2.566,
+          "end": 5.019,
+          "phase": "bad",
+          "text": "OML 是外眼角到外耳道的連線。"
+        },
+        {
+          "start": 5.339,
+          "end": 7.926,
+          "phase": "fix",
+          "text": "前端翹起來，是下巴還沒收。"
+        },
+        {
+          "start": 8.246,
+          "end": 9.449,
+          "phase": "pass",
+          "text": "把下巴收一點。"
+        },
+        {
+          "start": 9.769,
+          "end": 11.465,
+          "phase": "pass",
+          "text": "收到 OML 垂直於板。"
+        }
+      ]
+    },
+    "skull_towne_rotation": {
+      "audio": "audio/skull_towne/skull_towne_rotation.mp3",
+      "duration": 16.727,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.2,
+          "phase": "bad",
+          "text": "看鞍背到大孔兩側的距離。"
+        },
+        {
+          "start": 2.519,
+          "end": 4.081,
+          "phase": "bad",
+          "text": "左右兩邊要一樣寬。"
+        },
+        {
+          "start": 4.401,
+          "end": 7.124,
+          "phase": "fix",
+          "text": "病人右側比較窄，是臉轉向右。"
+        },
+        {
+          "start": 7.444,
+          "end": 10.197,
+          "phase": "fix",
+          "text": "往左轉回來，轉到兩邊一樣寬。"
+        },
+        {
+          "start": 10.517,
+          "end": 13.253,
+          "phase": "pass",
+          "text": "病人左側比較窄，是臉轉向左。"
+        },
+        {
+          "start": 13.573,
+          "end": 16.277,
+          "phase": "pass",
+          "text": "往右轉回來，轉到兩邊一樣寬。"
+        }
+      ]
+    },
+    "skull_towne_chin": {
+      "audio": "audio/skull_towne/skull_towne_chin.mp3",
+      "duration": 16.073,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.491,
+          "phase": "bad",
+          "text": "先找枕骨大孔，再找鞍背。"
+        },
+        {
+          "start": 2.811,
+          "end": 4.555,
+          "phase": "bad",
+          "text": "鞍背要落在大孔裡面。"
+        },
+        {
+          "start": 4.875,
+          "end": 7.333,
+          "phase": "fix",
+          "text": "鞍背高於大孔，是下巴太高。"
+        },
+        {
+          "start": 7.653,
+          "end": 10.316,
+          "phase": "fix",
+          "text": "收下巴，收到 OML 垂直於板。"
+        },
+        {
+          "start": 10.636,
+          "end": 12.708,
+          "phase": "pass",
+          "text": "鞍背太低，是下巴太低。"
+        },
+        {
+          "start": 13.028,
+          "end": 15.623,
+          "phase": "pass",
+          "text": "抬下巴，抬到 OML 垂直於板。"
+        }
+      ]
+    },
+    "skull_towne_beam": {
+      "audio": "audio/skull_towne/skull_towne_beam.mp3",
+      "duration": 16.655,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.693,
+          "phase": "bad",
+          "text": "OML 已經對了，鞍背還是不對。"
+        },
+        {
+          "start": 3.013,
+          "end": 5.635,
+          "phase": "bad",
+          "text": "這時候頭不要動，去看管球。"
+        },
+        {
+          "start": 5.955,
+          "end": 8.426,
+          "phase": "fix",
+          "text": "鞍背高於大孔，是角度不足。"
+        },
+        {
+          "start": 8.746,
+          "end": 11.106,
+          "phase": "fix",
+          "text": "加大尾側角，調回三十度。"
+        },
+        {
+          "start": 11.426,
+          "end": 13.507,
+          "phase": "pass",
+          "text": "鞍背太低，是角度太大。"
+        },
+        {
+          "start": 13.827,
+          "end": 16.205,
+          "phase": "pass",
+          "text": "減少尾側角，調回三十度。"
+        }
+      ]
+    },
+    "skull_towne_stiff": {
+      "audio": "audio/skull_towne/skull_towne_stiff.mp3",
+      "duration": 9.852,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.847,
+          "phase": "bad",
+          "text": "病人的下巴收不下來。"
+        },
+        {
+          "start": 2.167,
+          "end": 3.854,
+          "phase": "bad",
+          "text": "不要強迫病人低頭。"
+        },
+        {
+          "start": 4.174,
+          "end": 6.346,
+          "phase": "fix",
+          "text": "頭停在這裡，改調射束。"
+        },
+        {
+          "start": 6.666,
+          "end": 9.402,
+          "phase": "pass",
+          "text": "加大尾側角，和 OML 夾三十度。"
+        }
+      ]
+    },
+    "skull_towne_foramen": {
+      "audio": "audio/skull_towne/skull_towne_foramen.mp3",
+      "duration": 11.05,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.995,
+          "phase": "bad",
+          "text": "先看兩側岩骨的中間。"
+        },
+        {
+          "start": 2.315,
+          "end": 5.103,
+          "phase": "bad",
+          "text": "這條弧線，是枕骨大孔的上緣。"
+        },
+        {
+          "start": 5.423,
+          "end": 7.807,
+          "phase": "fix",
+          "text": "裡面這條短橫線，是鞍背。"
+        },
+        {
+          "start": 8.127,
+          "end": 10.6,
+          "phase": "pass",
+          "text": "旁邊這條，是大孔的側緣。"
+        }
+      ]
+    },
+    "skull_towne_ridge": {
+      "audio": "audio/skull_towne/skull_towne_ridge.mp3",
+      "duration": 7.557,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.715,
+          "phase": "bad",
+          "text": "先看一側的岩骨嵴。"
+        },
+        {
+          "start": 2.035,
+          "end": 4.213,
+          "phase": "fix",
+          "text": "再比另一側，高低要接近。"
+        },
+        {
+          "start": 4.533,
+          "end": 7.107,
+          "phase": "pass",
+          "text": "外側像蜂窩的，是乳突氣室。"
+        }
+      ]
+    },
+    "skull_towne_detail": {
+      "audio": "audio/skull_towne/skull_towne_detail.mp3",
+      "duration": 10.31,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.883,
+          "phase": "bad",
+          "text": "枕骨是這張片的重點。"
+        },
+        {
+          "start": 2.203,
+          "end": 4.514,
+          "phase": "fix",
+          "text": "旁邊這條縫，是人字縫。"
+        },
+        {
+          "start": 4.834,
+          "end": 7.2,
+          "phase": "pass",
+          "text": "最後看顱骨外緣，要銳利。"
+        },
+        {
+          "start": 7.52,
+          "end": 9.86,
+          "phase": "pass",
+          "text": "邊緣都模糊，先想到移動。"
+        }
+      ]
+    },
+    "skull_towne_review": {
+      "audio": "audio/skull_towne/skull_towne_review.mp3",
+      "duration": 10.271,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.693,
+          "phase": "bad",
+          "text": "拿 PA 片一起對照。"
+        },
+        {
+          "start": 2.013,
+          "end": 2.973,
+          "phase": "bad",
+          "text": "先找頭頂。"
+        },
+        {
+          "start": 3.293,
+          "end": 4.608,
+          "phase": "fix",
+          "text": "再看顱骨外緣。"
+        },
+        {
+          "start": 4.928,
+          "end": 7.246,
+          "phase": "pass",
+          "text": "PA 的岩骨，在眼眶裡面。"
+        },
+        {
+          "start": 7.566,
+          "end": 9.821,
+          "phase": "pass",
+          "text": "Towne 的岩骨，在大孔兩旁。"
+        }
+      ]
+    }
+  },
+  "skull_smv": {
+    "skull_smv_marker": {
+      "audio": "audio/skull_smv/skull_smv_marker.mp3",
+      "duration": 12.17,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.096,
+          "phase": "bad",
+          "text": "脖子後仰，頭頂靠板。"
+        },
+        {
+          "start": 2.416,
+          "end": 5.312,
+          "phase": "bad",
+          "text": "射束從下巴下方進，從頭頂出。"
+        },
+        {
+          "start": 5.632,
+          "end": 7.429,
+          "phase": "bad",
+          "text": "看片先找上面的頦部。"
+        },
+        {
+          "start": 7.749,
+          "end": 9.783,
+          "phase": "fix",
+          "text": "旁邊白色的，是牙齒。"
+        },
+        {
+          "start": 10.103,
+          "end": 11.72,
+          "phase": "pass",
+          "text": "再往下找枕骨大孔。"
+        }
+      ]
+    },
+    "skull_smv_safety": {
+      "audio": "audio/skull_smv/skull_smv_safety.mp3",
+      "duration": 12.116,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 3.167,
+          "phase": "bad",
+          "text": "後仰之前，先問頸椎有沒有受傷。"
+        },
+        {
+          "start": 3.487,
+          "end": 5.452,
+          "phase": "bad",
+          "text": "還沒排除，就不要做。"
+        },
+        {
+          "start": 5.772,
+          "end": 7.499,
+          "phase": "fix",
+          "text": "照野要包到顱骨兩側。"
+        },
+        {
+          "start": 7.819,
+          "end": 9.171,
+          "phase": "pass",
+          "text": "後面要包到枕骨。"
+        },
+        {
+          "start": 9.491,
+          "end": 11.666,
+          "phase": "pass",
+          "text": "這張片的枕骨，被切到了。"
+        }
+      ]
+    },
+    "skull_smv_center": {
+      "audio": "audio/skull_smv/skull_smv_center.mp3",
+      "duration": 8.739,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.8,
+          "phase": "bad",
+          "text": "先摸到一側的下顎角。"
+        },
+        {
+          "start": 2.12,
+          "end": 3.76,
+          "phase": "fix",
+          "text": "再摸另一側的下顎角。"
+        },
+        {
+          "start": 4.08,
+          "end": 6.165,
+          "phase": "pass",
+          "text": "兩側的中點，就是中心。"
+        },
+        {
+          "start": 6.485,
+          "end": 8.289,
+          "phase": "pass",
+          "text": "射束要垂直於 IOML。"
+        }
+      ]
+    },
+    "skull_smv_ioml": {
+      "audio": "audio/skull_smv/skull_smv_ioml.mp3",
+      "duration": 11.611,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.84,
+          "phase": "bad",
+          "text": "IOML 是眶下緣到外耳道的連線。"
+        },
+        {
+          "start": 3.16,
+          "end": 4.374,
+          "phase": "bad",
+          "text": "它要平行於板。"
+        },
+        {
+          "start": 4.694,
+          "end": 7.037,
+          "phase": "fix",
+          "text": "還沒平行，是頭仰得不夠。"
+        },
+        {
+          "start": 7.357,
+          "end": 9.037,
+          "phase": "pass",
+          "text": "請病人再慢慢後仰。"
+        },
+        {
+          "start": 9.357,
+          "end": 11.161,
+          "phase": "pass",
+          "text": "仰到 IOML 平行於板。"
+        }
+      ]
+    },
+    "skull_smv_extension": {
+      "audio": "audio/skull_smv/skull_smv_extension.mp3",
+      "duration": 15.845,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.141,
+          "phase": "bad",
+          "text": "先看頦部和額骨前緣。"
+        },
+        {
+          "start": 2.461,
+          "end": 3.801,
+          "phase": "bad",
+          "text": "兩個要疊在一起。"
+        },
+        {
+          "start": 4.121,
+          "end": 6.77,
+          "phase": "fix",
+          "text": "頦部退到額骨後面，是仰不夠。"
+        },
+        {
+          "start": 7.09,
+          "end": 9.479,
+          "phase": "fix",
+          "text": "再往後仰，仰到兩個重疊。"
+        },
+        {
+          "start": 9.799,
+          "end": 12.535,
+          "phase": "pass",
+          "text": "頦部伸到額骨前面，是仰過頭。"
+        },
+        {
+          "start": 12.855,
+          "end": 15.395,
+          "phase": "pass",
+          "text": "頭收回一點，收到兩個重疊。"
+        }
+      ]
+    },
+    "skull_smv_tilt": {
+      "audio": "audio/skull_smv/skull_smv_tilt.mp3",
+      "duration": 14.47,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.202,
+          "phase": "bad",
+          "text": "看髁突到顱骨外緣的距離。"
+        },
+        {
+          "start": 2.522,
+          "end": 4.084,
+          "phase": "bad",
+          "text": "左右兩邊要一樣寬。"
+        },
+        {
+          "start": 4.404,
+          "end": 7.292,
+          "phase": "fix",
+          "text": "病人右側比較窄，是頭頂歪向左。"
+        },
+        {
+          "start": 7.612,
+          "end": 9.062,
+          "phase": "fix",
+          "text": "把頭頂往右扶正。"
+        },
+        {
+          "start": 9.382,
+          "end": 12.26,
+          "phase": "pass",
+          "text": "病人左側比較窄，是頭頂歪向右。"
+        },
+        {
+          "start": 12.58,
+          "end": 14.02,
+          "phase": "pass",
+          "text": "把頭頂往左扶正。"
+        }
+      ]
+    },
+    "skull_smv_rotation": {
+      "audio": "audio/skull_smv/skull_smv_rotation.mp3",
+      "duration": 15.251,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.27,
+          "phase": "bad",
+          "text": "看下巴到枕骨大孔的中線。"
+        },
+        {
+          "start": 2.59,
+          "end": 4.596,
+          "phase": "bad",
+          "text": "它要和片子的邊緣平行。"
+        },
+        {
+          "start": 4.916,
+          "end": 6.798,
+          "phase": "fix",
+          "text": "下巴偏向病人的右側。"
+        },
+        {
+          "start": 7.118,
+          "end": 9.721,
+          "phase": "fix",
+          "text": "往左轉回來，轉到中線變正。"
+        },
+        {
+          "start": 10.041,
+          "end": 11.951,
+          "phase": "pass",
+          "text": "下巴偏向病人的左側。"
+        },
+        {
+          "start": 12.271,
+          "end": 14.8,
+          "phase": "pass",
+          "text": "往右轉回來，轉到中線變正。"
+        }
+      ]
+    },
+    "skull_smv_stiff": {
+      "audio": "audio/skull_smv/skull_smv_stiff.mp3",
+      "duration": 8.827,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.618,
+          "phase": "bad",
+          "text": "病人的脖子仰不夠。"
+        },
+        {
+          "start": 1.938,
+          "end": 3.565,
+          "phase": "bad",
+          "text": "不要強迫病人後仰。"
+        },
+        {
+          "start": 3.885,
+          "end": 6.068,
+          "phase": "fix",
+          "text": "頭停在這裡，改轉射束。"
+        },
+        {
+          "start": 6.388,
+          "end": 8.377,
+          "phase": "pass",
+          "text": "轉到射束垂直於 IOML。"
+        }
+      ]
+    },
+    "skull_smv_condyle": {
+      "audio": "audio/skull_smv/skull_smv_condyle.mp3",
+      "duration": 9.223,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.623,
+          "phase": "bad",
+          "text": "先找一側的髁突。"
+        },
+        {
+          "start": 1.943,
+          "end": 4.029,
+          "phase": "fix",
+          "text": "下方比較白的，是岩骨。"
+        },
+        {
+          "start": 4.349,
+          "end": 6.086,
+          "phase": "fix",
+          "text": "髁突要在岩骨的前方。"
+        },
+        {
+          "start": 6.406,
+          "end": 8.773,
+          "phase": "pass",
+          "text": "再比另一側，兩邊要對稱。"
+        }
+      ]
+    },
+    "skull_smv_foramen": {
+      "audio": "audio/skull_smv/skull_smv_foramen.mp3",
+      "duration": 8.514,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.169,
+          "phase": "bad",
+          "text": "先找中線上的枕骨大孔。"
+        },
+        {
+          "start": 2.489,
+          "end": 5.269,
+          "phase": "fix",
+          "text": "裡面這塊，是第二頸椎的齒突。"
+        },
+        {
+          "start": 5.589,
+          "end": 8.064,
+          "phase": "pass",
+          "text": "沿中線往上，看到鼻中隔。"
+        }
+      ]
+    },
+    "skull_smv_detail": {
+      "audio": "audio/skull_smv/skull_smv_detail.mp3",
+      "duration": 9.11,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.519,
+          "phase": "bad",
+          "text": "先看一側的顴弓。"
+        },
+        {
+          "start": 1.839,
+          "end": 4.206,
+          "phase": "fix",
+          "text": "再比另一側，兩邊要對稱。"
+        },
+        {
+          "start": 4.526,
+          "end": 7.236,
+          "phase": "pass",
+          "text": "黑色箭頭指的，是軟組織鈣化。"
+        },
+        {
+          "start": 7.556,
+          "end": 8.66,
+          "phase": "pass",
+          "text": "它不是骨頭。"
+        }
+      ]
+    },
+    "skull_smv_review": {
+      "audio": "audio/skull_smv/skull_smv_review.mp3",
+      "duration": 8.243,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.758,
+          "phase": "bad",
+          "text": "拿側位片一起對照。"
+        },
+        {
+          "start": 2.078,
+          "end": 3.481,
+          "phase": "bad",
+          "text": "先找額骨前緣。"
+        },
+        {
+          "start": 3.801,
+          "end": 4.852,
+          "phase": "fix",
+          "text": "再找下顎角。"
+        },
+        {
+          "start": 5.172,
+          "end": 7.793,
+          "phase": "pass",
+          "text": "最後看牙齒，兩張都找得到。"
+        }
+      ]
+    }
+  },
+  "skull_stenvers": {
+    "skull_stenvers_marker": {
+      "audio": "audio/skull_stenvers/skull_stenvers_marker.mp3",
+      "duration": 14.063,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.805,
+          "phase": "bad",
+          "text": "受檢側的顴骨靠板。"
+        },
+        {
+          "start": 2.125,
+          "end": 3.284,
+          "phase": "bad",
+          "text": "臉轉向對側。"
+        },
+        {
+          "start": 3.604,
+          "end": 5.353,
+          "phase": "bad",
+          "text": "先找受檢側的乳突。"
+        },
+        {
+          "start": 5.673,
+          "end": 7.944,
+          "phase": "fix",
+          "text": "內側這條，是眼眶外緣。"
+        },
+        {
+          "start": 8.264,
+          "end": 10.452,
+          "phase": "pass",
+          "text": "外側最下面，是乳突尖。"
+        },
+        {
+          "start": 10.772,
+          "end": 13.613,
+          "phase": "pass",
+          "text": "這張片沒有側標，要查病例紀錄。"
+        }
+      ]
+    },
+    "skull_stenvers_coverage": {
+      "audio": "audio/skull_stenvers/skull_stenvers_coverage.mp3",
+      "duration": 10.245,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.568,
+          "phase": "bad",
+          "text": "先看外側，乳突尖要完整。"
+        },
+        {
+          "start": 2.888,
+          "end": 5.56,
+          "phase": "fix",
+          "text": "往上看，乳突氣室都要入片。"
+        },
+        {
+          "start": 5.88,
+          "end": 7.296,
+          "phase": "pass",
+          "text": "往內要到岩骨尖。"
+        },
+        {
+          "start": 7.616,
+          "end": 9.795,
+          "phase": "pass",
+          "text": "有切邊，就重新對中心。"
+        }
+      ]
+    },
+    "skull_stenvers_center": {
+      "audio": "audio/skull_stenvers/skull_stenvers_center.mp3",
+      "duration": 10.437,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.874,
+          "phase": "bad",
+          "text": "射束從後面往前打。"
+        },
+        {
+          "start": 2.194,
+          "end": 3.702,
+          "phase": "bad",
+          "text": "往頭側打十二度。"
+        },
+        {
+          "start": 4.022,
+          "end": 5.55,
+          "phase": "fix",
+          "text": "先摸到枕外粗隆。"
+        },
+        {
+          "start": 5.87,
+          "end": 7.547,
+          "phase": "fix",
+          "text": "再找離板側的外耳道。"
+        },
+        {
+          "start": 7.867,
+          "end": 9.987,
+          "phase": "pass",
+          "text": "兩點的中點，就是中心。"
+        }
+      ]
+    },
+    "skull_stenvers_turn": {
+      "audio": "audio/skull_stenvers/skull_stenvers_turn.mp3",
+      "duration": 13.111,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.253,
+          "phase": "bad",
+          "text": "岩骨在頭裡面，是斜的。"
+        },
+        {
+          "start": 2.573,
+          "end": 5.088,
+          "phase": "bad",
+          "text": "臉朝正前方，岩骨就會縮短。"
+        },
+        {
+          "start": 5.408,
+          "end": 8.166,
+          "phase": "fix",
+          "text": "額頭、鼻子和受檢側顴骨靠板。"
+        },
+        {
+          "start": 8.486,
+          "end": 10.296,
+          "phase": "pass",
+          "text": "岩骨要接近平行於板。"
+        },
+        {
+          "start": 10.616,
+          "end": 12.661,
+          "phase": "pass",
+          "text": "把臉轉向對側四十五度。"
+        }
+      ]
+    },
+    "skull_stenvers_rotation": {
+      "audio": "audio/skull_stenvers/skull_stenvers_rotation.mp3",
+      "duration": 15.242,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.963,
+          "phase": "bad",
+          "text": "看眼眶外緣和岩骨尖。"
+        },
+        {
+          "start": 2.283,
+          "end": 3.347,
+          "phase": "bad",
+          "text": "兩個要分開。"
+        },
+        {
+          "start": 3.667,
+          "end": 6.062,
+          "phase": "fix",
+          "text": "兩個靠太近，是旋轉不足。"
+        },
+        {
+          "start": 6.382,
+          "end": 9.074,
+          "phase": "fix",
+          "text": "臉再轉向對側，轉到四十五度。"
+        },
+        {
+          "start": 9.394,
+          "end": 11.522,
+          "phase": "pass",
+          "text": "離得太遠，是旋轉過度。"
+        },
+        {
+          "start": 11.842,
+          "end": 14.791,
+          "phase": "pass",
+          "text": "臉往受檢側轉回，轉到四十五度。"
+        }
+      ]
+    },
+    "skull_stenvers_chin": {
+      "audio": "audio/skull_stenvers/skull_stenvers_chin.mp3",
+      "duration": 15.376,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.848,
+          "phase": "bad",
+          "text": "先找岩骨嵴，再找顱底後緣。"
+        },
+        {
+          "start": 3.168,
+          "end": 4.429,
+          "phase": "bad",
+          "text": "上下要分得開。"
+        },
+        {
+          "start": 4.749,
+          "end": 6.896,
+          "phase": "fix",
+          "text": "離得太遠，是下巴太高。"
+        },
+        {
+          "start": 7.216,
+          "end": 9.719,
+          "phase": "fix",
+          "text": "收下巴，收到 OML 抬高五度。"
+        },
+        {
+          "start": 10.039,
+          "end": 12.131,
+          "phase": "pass",
+          "text": "靠得太近，是下巴太低。"
+        },
+        {
+          "start": 12.451,
+          "end": 14.926,
+          "phase": "pass",
+          "text": "抬下巴，抬到 OML 抬高五度。"
+        }
+      ]
+    },
+    "skull_stenvers_beam": {
+      "audio": "audio/skull_stenvers/skull_stenvers_beam.mp3",
+      "duration": 16.512,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.778,
+          "phase": "bad",
+          "text": "OML 已經對了，距離還是不對。"
+        },
+        {
+          "start": 3.098,
+          "end": 5.721,
+          "phase": "bad",
+          "text": "這時候頭不要動，去看管球。"
+        },
+        {
+          "start": 6.041,
+          "end": 8.223,
+          "phase": "fix",
+          "text": "離得太遠，是角度不足。"
+        },
+        {
+          "start": 8.543,
+          "end": 10.936,
+          "phase": "fix",
+          "text": "加大頭側角，調回十二度。"
+        },
+        {
+          "start": 11.256,
+          "end": 13.333,
+          "phase": "pass",
+          "text": "靠得太近，是角度太大。"
+        },
+        {
+          "start": 13.653,
+          "end": 16.062,
+          "phase": "pass",
+          "text": "減少頭側角，調回十二度。"
+        }
+      ]
+    },
+    "skull_stenvers_tell": {
+      "audio": "audio/skull_stenvers/skull_stenvers_tell.mp3",
+      "duration": 13.652,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.132,
+          "phase": "bad",
+          "text": "左右的距離，看旋轉。"
+        },
+        {
+          "start": 2.452,
+          "end": 4.423,
+          "phase": "bad",
+          "text": "上下的距離，看下巴。"
+        },
+        {
+          "start": 4.743,
+          "end": 7.113,
+          "phase": "fix",
+          "text": "左右靠太近，是旋轉不足。"
+        },
+        {
+          "start": 7.433,
+          "end": 8.907,
+          "phase": "fix",
+          "text": "把臉再轉向對側。"
+        },
+        {
+          "start": 9.227,
+          "end": 11.645,
+          "phase": "pass",
+          "text": "上下靠太近，是下巴太低。"
+        },
+        {
+          "start": 11.965,
+          "end": 13.202,
+          "phase": "pass",
+          "text": "把下巴抬回來。"
+        }
+      ]
+    },
+    "skull_stenvers_ridge": {
+      "audio": "audio/skull_stenvers/skull_stenvers_ridge.mp3",
+      "duration": 7.994,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.624,
+          "phase": "bad",
+          "text": "先看外側，這條是岩骨嵴。"
+        },
+        {
+          "start": 2.944,
+          "end": 5.142,
+          "phase": "fix",
+          "text": "順著往內，走到岩骨尖。"
+        },
+        {
+          "start": 5.462,
+          "end": 7.543,
+          "phase": "pass",
+          "text": "再往內，是眼眶外緣。"
+        }
+      ]
+    },
+    "skull_stenvers_canal": {
+      "audio": "audio/skull_stenvers/skull_stenvers_canal.mp3",
+      "duration": 11.299,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.445,
+          "phase": "bad",
+          "text": "先找到岩骨嵴。"
+        },
+        {
+          "start": 1.765,
+          "end": 4.091,
+          "phase": "fix",
+          "text": "往內下方，找橫的透亮帶。"
+        },
+        {
+          "start": 4.411,
+          "end": 5.839,
+          "phase": "fix",
+          "text": "這條就是內耳道。"
+        },
+        {
+          "start": 6.159,
+          "end": 8.096,
+          "phase": "pass",
+          "text": "再往內，就是岩骨尖。"
+        },
+        {
+          "start": 8.416,
+          "end": 10.849,
+          "phase": "pass",
+          "text": "看不清楚，先回頭查擺位。"
+        }
+      ]
+    },
+    "skull_stenvers_detail": {
+      "audio": "audio/skull_stenvers/skull_stenvers_detail.mp3",
+      "duration": 10.028,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.821,
+          "phase": "bad",
+          "text": "先看乳突氣室，像蜂窩一樣。"
+        },
+        {
+          "start": 3.141,
+          "end": 4.231,
+          "phase": "fix",
+          "text": "再看乳突尖。"
+        },
+        {
+          "start": 4.551,
+          "end": 6.918,
+          "phase": "pass",
+          "text": "最後看顱骨外緣，要銳利。"
+        },
+        {
+          "start": 7.238,
+          "end": 9.578,
+          "phase": "pass",
+          "text": "邊緣都模糊，先想到移動。"
+        }
+      ]
+    },
+    "skull_stenvers_review": {
+      "audio": "audio/skull_stenvers/skull_stenvers_review.mp3",
+      "duration": 10.667,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.693,
+          "phase": "bad",
+          "text": "拿 PA 片一起對照。"
+        },
+        {
+          "start": 2.013,
+          "end": 3.409,
+          "phase": "bad",
+          "text": "先找眼眶外緣。"
+        },
+        {
+          "start": 3.729,
+          "end": 5.908,
+          "phase": "fix",
+          "text": "PA 的岩骨，疊在眼眶裡。"
+        },
+        {
+          "start": 6.228,
+          "end": 8.389,
+          "phase": "fix",
+          "text": "Stenvers 的，移到眼眶外側。"
+        },
+        {
+          "start": 8.709,
+          "end": 10.217,
+          "phase": "pass",
+          "text": "最後看乳突氣室。"
+        }
+      ]
+    }
+  },
+  "mandible_oblique": {
+    "mandible_oblique_marker": {
+      "audio": "audio/mandible_oblique/mandible_oblique_marker.mp3",
+      "duration": 12.881,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.555,
+          "phase": "bad",
+          "text": "先看側標 R，這張是右側。"
+        },
+        {
+          "start": 2.875,
+          "end": 5.042,
+          "phase": "bad",
+          "text": "受檢側的臉頰，貼著板。"
+        },
+        {
+          "start": 5.362,
+          "end": 7.379,
+          "phase": "fix",
+          "text": "從最前面的頦部開始看。"
+        },
+        {
+          "start": 7.699,
+          "end": 9.623,
+          "phase": "pass",
+          "text": "往後走，看到下顎角。"
+        },
+        {
+          "start": 9.943,
+          "end": 12.431,
+          "phase": "pass",
+          "text": "左右兩側，要分開各照一張。"
+        }
+      ]
+    },
+    "mandible_oblique_coverage": {
+      "audio": "audio/mandible_oblique/mandible_oblique_coverage.mp3",
+      "duration": 13.106,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.47,
+          "phase": "bad",
+          "text": "先看後面，找髁突的區域。"
+        },
+        {
+          "start": 2.79,
+          "end": 5.122,
+          "phase": "bad",
+          "text": "它和顱底重疊，要仔細找。"
+        },
+        {
+          "start": 5.442,
+          "end": 7.615,
+          "phase": "fix",
+          "text": "往下看，下顎角要完整。"
+        },
+        {
+          "start": 7.935,
+          "end": 10.157,
+          "phase": "pass",
+          "text": "往前看到頦部，不能切到。"
+        },
+        {
+          "start": 10.477,
+          "end": 12.655,
+          "phase": "pass",
+          "text": "有切邊，就重新對中心。"
+        }
+      ]
+    },
+    "mandible_oblique_center": {
+      "audio": "audio/mandible_oblique/mandible_oblique_center.mp3",
+      "duration": 7.826,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.007,
+          "phase": "bad",
+          "text": "先摸到離板側的下顎角。"
+        },
+        {
+          "start": 2.327,
+          "end": 4.656,
+          "phase": "fix",
+          "text": "往下量約五公分，對中心。"
+        },
+        {
+          "start": 4.976,
+          "end": 7.375,
+          "phase": "pass",
+          "text": "射束往頭側，打二十五度。"
+        }
+      ]
+    },
+    "mandible_oblique_neck": {
+      "audio": "audio/mandible_oblique/mandible_oblique_neck.mp3",
+      "duration": 15.319,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.299,
+          "phase": "bad",
+          "text": "先問外傷史，再看醫囑。"
+        },
+        {
+          "start": 2.619,
+          "end": 5.044,
+          "phase": "bad",
+          "text": "頸椎沒排除，不可移動脖子。"
+        },
+        {
+          "start": 5.364,
+          "end": 7.727,
+          "phase": "fix",
+          "text": "下巴收太多，會靠近頸椎。"
+        },
+        {
+          "start": 8.047,
+          "end": 9.845,
+          "phase": "fix",
+          "text": "下顎枝就可能被擋住。"
+        },
+        {
+          "start": 10.165,
+          "end": 12.264,
+          "phase": "pass",
+          "text": "確認可以動，才抬下巴。"
+        },
+        {
+          "start": 12.584,
+          "end": 14.869,
+          "phase": "pass",
+          "text": "下巴往前抬，離開頸椎。"
+        }
+      ]
+    },
+    "mandible_oblique_beam": {
+      "audio": "audio/mandible_oblique/mandible_oblique_beam.mp3",
+      "duration": 12.939,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.979,
+          "phase": "bad",
+          "text": "先找對側的下顎下緣。"
+        },
+        {
+          "start": 2.299,
+          "end": 4.441,
+          "phase": "bad",
+          "text": "兩側重疊，就看不清楚。"
+        },
+        {
+          "start": 4.761,
+          "end": 6.275,
+          "phase": "fix",
+          "text": "這是頭側角不足。"
+        },
+        {
+          "start": 6.595,
+          "end": 8.595,
+          "phase": "fix",
+          "text": "頭不要動，去看管球。"
+        },
+        {
+          "start": 8.915,
+          "end": 10.56,
+          "phase": "pass",
+          "text": "加到頭側二十五度。"
+        },
+        {
+          "start": 10.88,
+          "end": 12.489,
+          "phase": "pass",
+          "text": "兩側下顎就分開了。"
+        }
+      ]
+    },
+    "mandible_oblique_tilt": {
+      "audio": "audio/mandible_oblique/mandible_oblique_tilt.mp3",
+      "duration": 15.578,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.273,
+          "phase": "bad",
+          "text": "兩眼連線，要垂直於板。"
+        },
+        {
+          "start": 2.593,
+          "end": 4.604,
+          "phase": "bad",
+          "text": "再看兩側下顎分開多少。"
+        },
+        {
+          "start": 4.924,
+          "end": 7.277,
+          "phase": "fix",
+          "text": "重疊變多，是頭頂歪離板。"
+        },
+        {
+          "start": 7.597,
+          "end": 9.901,
+          "phase": "fix",
+          "text": "把頭頂扶向板，扶到垂直。"
+        },
+        {
+          "start": 10.221,
+          "end": 12.52,
+          "phase": "pass",
+          "text": "分得太開，是頭頂歪向板。"
+        },
+        {
+          "start": 12.84,
+          "end": 15.128,
+          "phase": "pass",
+          "text": "把頭頂扶離板，扶到垂直。"
+        }
+      ]
+    },
+    "mandible_oblique_part": {
+      "audio": "audio/mandible_oblique/mandible_oblique_part.mp3",
+      "duration": 13.443,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.388,
+          "phase": "bad",
+          "text": "先問清楚，要看哪個部位。"
+        },
+        {
+          "start": 2.708,
+          "end": 5.022,
+          "phase": "fix",
+          "text": "頭轉零度，主要看下顎枝。"
+        },
+        {
+          "start": 5.342,
+          "end": 7.296,
+          "phase": "fix",
+          "text": "這時候，頦部會縮短。"
+        },
+        {
+          "start": 7.616,
+          "end": 9.925,
+          "phase": "pass",
+          "text": "看頦部，轉向板四十五度。"
+        },
+        {
+          "start": 10.245,
+          "end": 12.993,
+          "phase": "pass",
+          "text": "看體部三十度，看整側十五度。"
+        }
+      ]
+    },
+    "mandible_oblique_away": {
+      "audio": "audio/mandible_oblique/mandible_oblique_away.mp3",
+      "duration": 11.018,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.477,
+          "phase": "bad",
+          "text": "先看下顎枝，要完整露出。"
+        },
+        {
+          "start": 2.797,
+          "end": 5.167,
+          "phase": "fix",
+          "text": "被對側蓋住，是臉轉離板。"
+        },
+        {
+          "start": 5.487,
+          "end": 8.017,
+          "phase": "pass",
+          "text": "把臉轉回來，朝向板十五度。"
+        },
+        {
+          "start": 8.337,
+          "end": 10.567,
+          "phase": "pass",
+          "text": "受檢側的下顎枝就露出來。"
+        }
+      ]
+    },
+    "mandible_oblique_ramus": {
+      "audio": "audio/mandible_oblique/mandible_oblique_ramus.mp3",
+      "duration": 9.442,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.866,
+          "phase": "bad",
+          "text": "先找髁突的大概區域。"
+        },
+        {
+          "start": 2.186,
+          "end": 4.34,
+          "phase": "fix",
+          "text": "順著下顎枝後緣往下看。"
+        },
+        {
+          "start": 4.66,
+          "end": 6.829,
+          "phase": "fix",
+          "text": "骨緣要連續，不能中斷。"
+        },
+        {
+          "start": 7.149,
+          "end": 8.992,
+          "phase": "pass",
+          "text": "走到底，就是下顎角。"
+        }
+      ]
+    },
+    "mandible_oblique_body": {
+      "audio": "audio/mandible_oblique/mandible_oblique_body.mp3",
+      "duration": 12.124,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.823,
+          "phase": "bad",
+          "text": "先沿著體部下緣看。"
+        },
+        {
+          "start": 2.143,
+          "end": 3.801,
+          "phase": "bad",
+          "text": "看骨緣有沒有中斷。"
+        },
+        {
+          "start": 4.121,
+          "end": 6.609,
+          "phase": "fix",
+          "text": "裡面細長的暗帶，是下顎管。"
+        },
+        {
+          "start": 6.929,
+          "end": 9.234,
+          "phase": "fix",
+          "text": "這是正常構造，不是骨折。"
+        },
+        {
+          "start": 9.554,
+          "end": 11.674,
+          "phase": "pass",
+          "text": "再往後走，看到下顎角。"
+        }
+      ]
+    },
+    "mandible_oblique_supine": {
+      "audio": "audio/mandible_oblique/mandible_oblique_supine.mp3",
+      "duration": 12.092,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.076,
+          "phase": "bad",
+          "text": "病人不能動，就仰臥照。"
+        },
+        {
+          "start": 2.396,
+          "end": 3.516,
+          "phase": "bad",
+          "text": "不要移動脖子。"
+        },
+        {
+          "start": 3.836,
+          "end": 6.12,
+          "phase": "fix",
+          "text": "板直立，貼著受檢側的臉。"
+        },
+        {
+          "start": 6.44,
+          "end": 8.893,
+          "phase": "pass",
+          "text": "射束水平，往頭側三十度。"
+        },
+        {
+          "start": 9.213,
+          "end": 11.643,
+          "phase": "pass",
+          "text": "肩膀擋住，先把肩膀放低。"
+        }
+      ]
+    },
+    "mandible_oblique_review": {
+      "audio": "audio/mandible_oblique/mandible_oblique_review.mp3",
+      "duration": 12.531,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.098,
+          "phase": "bad",
+          "text": "整張片，再核對一次。"
+        },
+        {
+          "start": 2.418,
+          "end": 4.705,
+          "phase": "bad",
+          "text": "先看兩側下顎有沒有分開。"
+        },
+        {
+          "start": 5.025,
+          "end": 7.337,
+          "phase": "fix",
+          "text": "再看頸椎有沒有擋住下顎枝。"
+        },
+        {
+          "start": 7.657,
+          "end": 9.307,
+          "phase": "pass",
+          "text": "最後看髁突到頦部。"
+        },
+        {
+          "start": 9.627,
+          "end": 12.081,
+          "phase": "pass",
+          "text": "有一項不對，就回頭找原因。"
+        }
+      ]
+    }
+  },
+  "mandible_pa": {
+    "mandible_pa_marker": {
+      "audio": "audio/mandible_pa/mandible_pa_marker.mp3",
+      "duration": 14.018,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.757,
+          "phase": "bad",
+          "text": "這是頭顱 PA 片，拿來看下顎。"
+        },
+        {
+          "start": 3.077,
+          "end": 4.309,
+          "phase": "bad",
+          "text": "頦部要在中線。"
+        },
+        {
+          "start": 4.629,
+          "end": 7.095,
+          "phase": "fix",
+          "text": "射束從後腦進，從臉出來。"
+        },
+        {
+          "start": 7.415,
+          "end": 9.153,
+          "phase": "fix",
+          "text": "先看這一側的下顎角。"
+        },
+        {
+          "start": 9.473,
+          "end": 11.135,
+          "phase": "pass",
+          "text": "再比另一側的下顎角。"
+        },
+        {
+          "start": 11.455,
+          "end": 13.568,
+          "phase": "pass",
+          "text": "曝光前，先核對側標。"
+        }
+      ]
+    },
+    "mandible_pa_coverage": {
+      "audio": "audio/mandible_pa/mandible_pa_coverage.mp3",
+      "duration": 10.557,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.717,
+          "phase": "bad",
+          "text": "先看上面，兩側都有髁突。"
+        },
+        {
+          "start": 3.037,
+          "end": 5.209,
+          "phase": "fix",
+          "text": "往下看，下顎角要完整。"
+        },
+        {
+          "start": 5.529,
+          "end": 7.608,
+          "phase": "pass",
+          "text": "最後看頦部，不能切到。"
+        },
+        {
+          "start": 7.928,
+          "end": 10.107,
+          "phase": "pass",
+          "text": "有切邊，就重新對中心。"
+        }
+      ]
+    },
+    "mandible_pa_center": {
+      "audio": "audio/mandible_pa/mandible_pa_center.mp3",
+      "duration": 11.485,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.8,
+          "phase": "bad",
+          "text": "先摸到一側的下顎角。"
+        },
+        {
+          "start": 2.12,
+          "end": 3.759,
+          "phase": "fix",
+          "text": "再摸另一側的下顎角。"
+        },
+        {
+          "start": 4.079,
+          "end": 5.649,
+          "phase": "fix",
+          "text": "中心就在這個高度。"
+        },
+        {
+          "start": 5.969,
+          "end": 8.459,
+          "phase": "pass",
+          "text": "在中線對中心，射束垂直。"
+        },
+        {
+          "start": 8.779,
+          "end": 11.035,
+          "phase": "pass",
+          "text": "射束會從嘴唇的高度出來。"
+        }
+      ]
+    },
+    "mandible_pa_oml": {
+      "audio": "audio/mandible_pa/mandible_pa_oml.mp3",
+      "duration": 12.993,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.224,
+          "phase": "bad",
+          "text": "只有鼻子貼板，還不夠。"
+        },
+        {
+          "start": 2.544,
+          "end": 4.184,
+          "phase": "bad",
+          "text": "OML 沒有垂直於板。"
+        },
+        {
+          "start": 4.504,
+          "end": 6.328,
+          "phase": "fix",
+          "text": "這時候，下巴太高。"
+        },
+        {
+          "start": 6.648,
+          "end": 8.268,
+          "phase": "fix",
+          "text": "下顎枝會疊到顳骨。"
+        },
+        {
+          "start": 8.588,
+          "end": 10.706,
+          "phase": "pass",
+          "text": "收下巴，額頭也要貼板。"
+        },
+        {
+          "start": 11.026,
+          "end": 12.543,
+          "phase": "pass",
+          "text": "OML 就垂直於板。"
+        }
+      ]
+    },
+    "mandible_pa_rotation": {
+      "audio": "audio/mandible_pa/mandible_pa_rotation.mp3",
+      "duration": 14.837,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.305,
+          "phase": "bad",
+          "text": "比下顎枝到顱骨外緣的間距。"
+        },
+        {
+          "start": 2.625,
+          "end": 4.247,
+          "phase": "bad",
+          "text": "標準是兩側一樣寬。"
+        },
+        {
+          "start": 4.567,
+          "end": 6.815,
+          "phase": "fix",
+          "text": "右側較窄，是臉轉向右。"
+        },
+        {
+          "start": 7.135,
+          "end": 9.324,
+          "phase": "fix",
+          "text": "往左轉回，轉到一樣寬。"
+        },
+        {
+          "start": 9.644,
+          "end": 11.9,
+          "phase": "pass",
+          "text": "左側較窄，是臉轉向左。"
+        },
+        {
+          "start": 12.22,
+          "end": 14.387,
+          "phase": "pass",
+          "text": "往右轉回，轉到一樣寬。"
+        }
+      ]
+    },
+    "mandible_pa_tilt": {
+      "audio": "audio/mandible_pa/mandible_pa_tilt.mp3",
+      "duration": 14.102,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.157,
+          "phase": "bad",
+          "text": "頭有沒有歪，看下顎角。"
+        },
+        {
+          "start": 2.477,
+          "end": 4.105,
+          "phase": "bad",
+          "text": "標準是兩側一樣高。"
+        },
+        {
+          "start": 4.425,
+          "end": 6.794,
+          "phase": "fix",
+          "text": "右側較高，是頭頂歪向左。"
+        },
+        {
+          "start": 7.114,
+          "end": 9.228,
+          "phase": "fix",
+          "text": "把頭頂扶正，扶到同高。"
+        },
+        {
+          "start": 9.548,
+          "end": 11.914,
+          "phase": "pass",
+          "text": "左側較高，是頭頂歪向右。"
+        },
+        {
+          "start": 12.234,
+          "end": 13.652,
+          "phase": "pass",
+          "text": "一樣把頭頂扶正。"
+        }
+      ]
+    },
+    "mandible_pa_chin": {
+      "audio": "audio/mandible_pa/mandible_pa_chin.mp3",
+      "duration": 11.141,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.804,
+          "phase": "bad",
+          "text": "先看下顎枝的上段。"
+        },
+        {
+          "start": 2.124,
+          "end": 4.096,
+          "phase": "bad",
+          "text": "它和顳骨會有一點重疊。"
+        },
+        {
+          "start": 4.416,
+          "end": 6.601,
+          "phase": "fix",
+          "text": "重疊太多，是下巴太高。"
+        },
+        {
+          "start": 6.921,
+          "end": 9.101,
+          "phase": "pass",
+          "text": "收下巴，OML 垂直於板。"
+        },
+        {
+          "start": 9.421,
+          "end": 10.691,
+          "phase": "pass",
+          "text": "重疊就減少了。"
+        }
+      ]
+    },
+    "mandible_pa_axial": {
+      "audio": "audio/mandible_pa/mandible_pa_axial.mp3",
+      "duration": 12.315,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.033,
+          "phase": "bad",
+          "text": "零度，是標準的照法。"
+        },
+        {
+          "start": 2.353,
+          "end": 4.518,
+          "phase": "bad",
+          "text": "這時候，髁突頸比較短。"
+        },
+        {
+          "start": 4.838,
+          "end": 7.331,
+          "phase": "fix",
+          "text": "要看清楚髁突頸，頭不要動。"
+        },
+        {
+          "start": 7.651,
+          "end": 10.105,
+          "phase": "pass",
+          "text": "射束往頭側二十到二十五度。"
+        },
+        {
+          "start": 10.425,
+          "end": 11.865,
+          "phase": "pass",
+          "text": "髁突頸就拉長了。"
+        }
+      ]
+    },
+    "mandible_pa_ramus": {
+      "audio": "audio/mandible_pa/mandible_pa_ramus.mp3",
+      "duration": 11.887,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.282,
+          "phase": "bad",
+          "text": "從髁突開始，往下看。"
+        },
+        {
+          "start": 2.602,
+          "end": 4.222,
+          "phase": "fix",
+          "text": "沿著下顎枝外緣走。"
+        },
+        {
+          "start": 4.542,
+          "end": 6.711,
+          "phase": "fix",
+          "text": "骨緣要連續，不能中斷。"
+        },
+        {
+          "start": 7.031,
+          "end": 8.874,
+          "phase": "pass",
+          "text": "走到底，就是下顎角。"
+        },
+        {
+          "start": 9.194,
+          "end": 11.437,
+          "phase": "pass",
+          "text": "左窗圈起來的，是骨折。"
+        }
+      ]
+    },
+    "mandible_pa_body": {
+      "audio": "audio/mandible_pa/mandible_pa_body.mp3",
+      "duration": 11.097,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.823,
+          "phase": "bad",
+          "text": "先沿著體部下緣看。"
+        },
+        {
+          "start": 2.143,
+          "end": 3.223,
+          "phase": "bad",
+          "text": "骨緣要連續。"
+        },
+        {
+          "start": 3.543,
+          "end": 4.894,
+          "phase": "fix",
+          "text": "再看中線的頦部。"
+        },
+        {
+          "start": 5.214,
+          "end": 7.846,
+          "phase": "pass",
+          "text": "這裡和頸椎重疊，是正常的。"
+        },
+        {
+          "start": 8.166,
+          "end": 10.647,
+          "phase": "pass",
+          "text": "看不清楚，再加照 PA 斜位。"
+        }
+      ]
+    },
+    "mandible_pa_condyle": {
+      "audio": "audio/mandible_pa/mandible_pa_condyle.mp3",
+      "duration": 12.105,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.801,
+          "phase": "bad",
+          "text": "先看這一側的髁突。"
+        },
+        {
+          "start": 2.121,
+          "end": 4.438,
+          "phase": "bad",
+          "text": "它和顳骨重疊，要仔細找。"
+        },
+        {
+          "start": 4.758,
+          "end": 6.344,
+          "phase": "fix",
+          "text": "再比另一側的髁突。"
+        },
+        {
+          "start": 6.664,
+          "end": 9.005,
+          "phase": "pass",
+          "text": "邊緣都模糊，先想到移動。"
+        },
+        {
+          "start": 9.325,
+          "end": 11.655,
+          "phase": "pass",
+          "text": "固定頭部，暫停呼吸再照。"
+        }
+      ]
+    },
+    "mandible_pa_review": {
+      "audio": "audio/mandible_pa/mandible_pa_review.mp3",
+      "duration": 10.133,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.69,
+          "phase": "bad",
+          "text": "左窗是斜側位，先找髁突。"
+        },
+        {
+          "start": 3.01,
+          "end": 4.059,
+          "phase": "fix",
+          "text": "再找下顎角。"
+        },
+        {
+          "start": 4.379,
+          "end": 5.88,
+          "phase": "fix",
+          "text": "斜側位只看一側。"
+        },
+        {
+          "start": 6.2,
+          "end": 7.299,
+          "phase": "pass",
+          "text": "最後看頦部。"
+        },
+        {
+          "start": 7.619,
+          "end": 9.683,
+          "phase": "pass",
+          "text": "PA 看的是左右對不對稱。"
+        }
+      ]
+    }
+  },
+  "tmj_closed": {
+    "tmj_closed_marker": {
+      "audio": "audio/tmj_closed/tmj_closed_marker.mp3",
+      "duration": 12.659,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.555,
+          "phase": "bad",
+          "text": "先看側標 R，這張是右側。"
+        },
+        {
+          "start": 2.875,
+          "end": 5.042,
+          "phase": "fix",
+          "text": "再看標示，這張是閉口。"
+        },
+        {
+          "start": 5.362,
+          "end": 7.261,
+          "phase": "fix",
+          "text": "每張都要標張口或閉口。"
+        },
+        {
+          "start": 7.581,
+          "end": 9.344,
+          "phase": "pass",
+          "text": "受檢側的關節在這裡。"
+        },
+        {
+          "start": 9.664,
+          "end": 12.209,
+          "phase": "pass",
+          "text": "左右兩側都要照，才能比較。"
+        }
+      ]
+    },
+    "tmj_closed_coverage": {
+      "audio": "audio/tmj_closed/tmj_closed_coverage.mp3",
+      "duration": 10.024,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.18,
+          "phase": "bad",
+          "text": "先找髁突，它要入片。"
+        },
+        {
+          "start": 2.5,
+          "end": 4.693,
+          "phase": "fix",
+          "text": "上方的弧線，是關節窩。"
+        },
+        {
+          "start": 5.013,
+          "end": 7.075,
+          "phase": "pass",
+          "text": "再往前，找關節結節。"
+        },
+        {
+          "start": 7.395,
+          "end": 9.574,
+          "phase": "pass",
+          "text": "有切邊，就重新對中心。"
+        }
+      ]
+    },
+    "tmj_closed_center": {
+      "audio": "audio/tmj_closed/tmj_closed_center.mp3",
+      "duration": 13.077,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.016,
+          "phase": "bad",
+          "text": "先摸離板側的外耳道口。"
+        },
+        {
+          "start": 2.336,
+          "end": 4.441,
+          "phase": "bad",
+          "text": "片上標的，是受檢側。"
+        },
+        {
+          "start": 4.761,
+          "end": 6.194,
+          "phase": "fix",
+          "text": "往前一點三公分。"
+        },
+        {
+          "start": 6.514,
+          "end": 8.313,
+          "phase": "fix",
+          "text": "再往上，量五公分。"
+        },
+        {
+          "start": 8.633,
+          "end": 10.456,
+          "phase": "pass",
+          "text": "射束往尾側二十五度。"
+        },
+        {
+          "start": 10.776,
+          "end": 12.627,
+          "phase": "pass",
+          "text": "從靠板側的關節出來。"
+        }
+      ]
+    },
+    "tmj_closed_lateral": {
+      "audio": "audio/tmj_closed/tmj_closed_lateral.mp3",
+      "duration": 9.795,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.095,
+          "phase": "bad",
+          "text": "受檢側的臉，貼著板。"
+        },
+        {
+          "start": 2.415,
+          "end": 4.568,
+          "phase": "fix",
+          "text": "兩眼連線，要垂直於板。"
+        },
+        {
+          "start": 4.888,
+          "end": 7.275,
+          "phase": "pass",
+          "text": "正中矢狀面，要平行於板。"
+        },
+        {
+          "start": 7.595,
+          "end": 9.345,
+          "phase": "pass",
+          "text": "兩個都對，再曝光。"
+        }
+      ]
+    },
+    "tmj_closed_beam": {
+      "audio": "audio/tmj_closed/tmj_closed_beam.mp3",
+      "duration": 14.612,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.557,
+          "phase": "bad",
+          "text": "對側關節，要離開受檢側。"
+        },
+        {
+          "start": 2.877,
+          "end": 5.307,
+          "phase": "bad",
+          "text": "疊上來，關節窩就看不清楚。"
+        },
+        {
+          "start": 5.627,
+          "end": 7.404,
+          "phase": "fix",
+          "text": "先看頭位有沒有擺正。"
+        },
+        {
+          "start": 7.724,
+          "end": 9.865,
+          "phase": "fix",
+          "text": "頭位對了，才查射束角。"
+        },
+        {
+          "start": 10.185,
+          "end": 12.224,
+          "phase": "pass",
+          "text": "射束加到尾側二十五度。"
+        },
+        {
+          "start": 12.544,
+          "end": 14.162,
+          "phase": "pass",
+          "text": "兩側關節就分開了。"
+        }
+      ]
+    },
+    "tmj_closed_rotation": {
+      "audio": "audio/tmj_closed/tmj_closed_rotation.mp3",
+      "duration": 15.892,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.3,
+          "phase": "bad",
+          "text": "臉有沒有轉，從上面看。"
+        },
+        {
+          "start": 2.62,
+          "end": 5.041,
+          "phase": "bad",
+          "text": "標準是兩側髁突前後對齊。"
+        },
+        {
+          "start": 5.361,
+          "end": 7.753,
+          "phase": "fix",
+          "text": "對側往前移，是臉轉向板。"
+        },
+        {
+          "start": 8.073,
+          "end": 10.252,
+          "phase": "fix",
+          "text": "把臉轉離板，轉到平行。"
+        },
+        {
+          "start": 10.572,
+          "end": 12.954,
+          "phase": "pass",
+          "text": "對側往後移，是臉轉離板。"
+        },
+        {
+          "start": 13.274,
+          "end": 15.442,
+          "phase": "pass",
+          "text": "把臉轉向板，轉到平行。"
+        }
+      ]
+    },
+    "tmj_closed_tilt": {
+      "audio": "audio/tmj_closed/tmj_closed_tilt.mp3",
+      "duration": 15.147,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.424,
+          "phase": "bad",
+          "text": "頭有沒有歪，看兩眼連線。"
+        },
+        {
+          "start": 2.744,
+          "end": 4.179,
+          "phase": "bad",
+          "text": "標準是垂直於板。"
+        },
+        {
+          "start": 4.499,
+          "end": 6.785,
+          "phase": "fix",
+          "text": "對側太近，是頭頂歪向板。"
+        },
+        {
+          "start": 7.105,
+          "end": 9.393,
+          "phase": "fix",
+          "text": "把頭頂扶離板，扶到垂直。"
+        },
+        {
+          "start": 9.713,
+          "end": 12.073,
+          "phase": "pass",
+          "text": "對側太遠，是頭頂歪離板。"
+        },
+        {
+          "start": 12.393,
+          "end": 14.697,
+          "phase": "pass",
+          "text": "把頭頂扶向板，扶到垂直。"
+        }
+      ]
+    },
+    "tmj_closed_law": {
+      "audio": "audio/tmj_closed/tmj_closed_law.mp3",
+      "duration": 10.552,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.53,
+          "phase": "bad",
+          "text": "Law 是另一種照法。"
+        },
+        {
+          "start": 1.851,
+          "end": 3.341,
+          "phase": "bad",
+          "text": "臉向板轉十五度。"
+        },
+        {
+          "start": 3.661,
+          "end": 5.77,
+          "phase": "fix",
+          "text": "Law 的射束，尾側十五度。"
+        },
+        {
+          "start": 6.09,
+          "end": 7.959,
+          "phase": "pass",
+          "text": "本課用 Schuller，真側位。"
+        },
+        {
+          "start": 8.279,
+          "end": 10.102,
+          "phase": "pass",
+          "text": "射束往尾側二十五度。"
+        }
+      ]
+    },
+    "tmj_closed_fossa": {
+      "audio": "audio/tmj_closed/tmj_closed_fossa.mp3",
+      "duration": 9.386,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.798,
+          "phase": "bad",
+          "text": "先找關節窩的弧線。"
+        },
+        {
+          "start": 2.118,
+          "end": 4.055,
+          "phase": "fix",
+          "text": "閉口時，髁突在窩裡。"
+        },
+        {
+          "start": 4.375,
+          "end": 6.35,
+          "phase": "pass",
+          "text": "再往下，接到髁突頸。"
+        },
+        {
+          "start": 6.67,
+          "end": 8.934,
+          "phase": "pass",
+          "text": "關節盤在 X 光片上看不到。"
+        }
+      ]
+    },
+    "tmj_closed_eminence": {
+      "audio": "audio/tmj_closed/tmj_closed_eminence.mp3",
+      "duration": 9.04,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.319,
+          "phase": "bad",
+          "text": "先找到髁突。"
+        },
+        {
+          "start": 1.639,
+          "end": 4.082,
+          "phase": "fix",
+          "text": "前方的隆起，是關節結節。"
+        },
+        {
+          "start": 4.402,
+          "end": 5.967,
+          "phase": "fix",
+          "text": "這裡只標大概位置。"
+        },
+        {
+          "start": 6.287,
+          "end": 8.59,
+          "phase": "pass",
+          "text": "後方的暗影，在外耳道附近。"
+        }
+      ]
+    },
+    "tmj_closed_neck": {
+      "audio": "audio/tmj_closed/tmj_closed_neck.mp3",
+      "duration": 11.979,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.313,
+          "phase": "bad",
+          "text": "先看髁突，骨緣要連續。"
+        },
+        {
+          "start": 2.633,
+          "end": 4.048,
+          "phase": "fix",
+          "text": "往下看到髁突頸。"
+        },
+        {
+          "start": 4.368,
+          "end": 6.519,
+          "phase": "fix",
+          "text": "這裡重疊多，要慢慢看。"
+        },
+        {
+          "start": 6.839,
+          "end": 9.235,
+          "phase": "pass",
+          "text": "再看關節窩，邊緣要清楚。"
+        },
+        {
+          "start": 9.555,
+          "end": 11.529,
+          "phase": "pass",
+          "text": "都模糊，先想到移動。"
+        }
+      ]
+    },
+    "tmj_closed_review": {
+      "audio": "audio/tmj_closed/tmj_closed_review.mp3",
+      "duration": 11.603,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.414,
+          "phase": "bad",
+          "text": "左窗是張口片，比髁突。"
+        },
+        {
+          "start": 2.734,
+          "end": 4.855,
+          "phase": "bad",
+          "text": "張口時，髁突往前移。"
+        },
+        {
+          "start": 5.175,
+          "end": 7.331,
+          "phase": "fix",
+          "text": "再看關節窩，裡面空了。"
+        },
+        {
+          "start": 7.651,
+          "end": 9.192,
+          "phase": "pass",
+          "text": "最後看關節結節。"
+        },
+        {
+          "start": 9.512,
+          "end": 11.153,
+          "phase": "pass",
+          "text": "髁突就滑到它附近。"
+        }
+      ]
+    }
+  },
+  "tmj_open": {
+    "tmj_open_marker": {
+      "audio": "audio/tmj_open/tmj_open_marker.mp3",
+      "duration": 9.77,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.555,
+          "phase": "bad",
+          "text": "先看側標 R，這張是右側。"
+        },
+        {
+          "start": 2.875,
+          "end": 5.112,
+          "phase": "fix",
+          "text": "再看標示，這張是張口。"
+        },
+        {
+          "start": 5.432,
+          "end": 7.437,
+          "phase": "fix",
+          "text": "曝光前，記得換標示。"
+        },
+        {
+          "start": 7.757,
+          "end": 9.319,
+          "phase": "pass",
+          "text": "髁突已經往前移了。"
+        }
+      ]
+    },
+    "tmj_open_safety": {
+      "audio": "audio/tmj_open/tmj_open_safety.mp3",
+      "duration": 9.867,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.299,
+          "phase": "bad",
+          "text": "先問外傷史，再看醫囑。"
+        },
+        {
+          "start": 2.619,
+          "end": 4.647,
+          "phase": "fix",
+          "text": "嘴巴張不開，不要強迫。"
+        },
+        {
+          "start": 4.967,
+          "end": 7.259,
+          "phase": "pass",
+          "text": "不能安全張口，就停下來。"
+        },
+        {
+          "start": 7.579,
+          "end": 9.417,
+          "phase": "pass",
+          "text": "先問醫師，再決定。"
+        }
+      ]
+    },
+    "tmj_open_center": {
+      "audio": "audio/tmj_open/tmj_open_center.mp3",
+      "duration": 11.341,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.283,
+          "phase": "bad",
+          "text": "先照閉口，頭留在原位。"
+        },
+        {
+          "start": 2.603,
+          "end": 4.722,
+          "phase": "fix",
+          "text": "射束和中心，都不用改。"
+        },
+        {
+          "start": 5.042,
+          "end": 6.844,
+          "phase": "fix",
+          "text": "一樣是尾側二十五度。"
+        },
+        {
+          "start": 7.164,
+          "end": 8.625,
+          "phase": "pass",
+          "text": "只請病人張開嘴。"
+        },
+        {
+          "start": 8.945,
+          "end": 10.891,
+          "phase": "pass",
+          "text": "頭動了，就重新擺位。"
+        }
+      ]
+    },
+    "tmj_open_glide": {
+      "audio": "audio/tmj_open/tmj_open_glide.mp3",
+      "duration": 11.834,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.057,
+          "phase": "bad",
+          "text": "閉口時，髁突在窩裡。"
+        },
+        {
+          "start": 2.377,
+          "end": 4.029,
+          "phase": "fix",
+          "text": "請病人慢慢張開嘴。"
+        },
+        {
+          "start": 4.349,
+          "end": 6.236,
+          "phase": "fix",
+          "text": "張不開，就不要強迫。"
+        },
+        {
+          "start": 6.556,
+          "end": 8.793,
+          "phase": "pass",
+          "text": "張到最大，髁突往前滑。"
+        },
+        {
+          "start": 9.113,
+          "end": 11.382,
+          "phase": "pass",
+          "text": "停住，暫停呼吸再曝光。"
+        }
+      ]
+    },
+    "tmj_open_short": {
+      "audio": "audio/tmj_open/tmj_open_short.mp3",
+      "duration": 12.158,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.566,
+          "phase": "bad",
+          "text": "先看關節窩，還沒空出來。"
+        },
+        {
+          "start": 2.886,
+          "end": 4.113,
+          "phase": "fix",
+          "text": "髁突還在窩裡。"
+        },
+        {
+          "start": 4.433,
+          "end": 6.982,
+          "phase": "fix",
+          "text": "可能張口不足，或活動受限。"
+        },
+        {
+          "start": 7.302,
+          "end": 9.487,
+          "phase": "pass",
+          "text": "能安全張口，才再張大。"
+        },
+        {
+          "start": 9.807,
+          "end": 11.708,
+          "phase": "pass",
+          "text": "張不開，就照實記錄。"
+        }
+      ]
+    },
+    "tmj_open_rotation": {
+      "audio": "audio/tmj_open/tmj_open_rotation.mp3",
+      "duration": 9.596,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.354,
+          "phase": "bad",
+          "text": "張口時，臉可能跟著轉。"
+        },
+        {
+          "start": 2.674,
+          "end": 5.066,
+          "phase": "fix",
+          "text": "對側往前移，是臉轉向板。"
+        },
+        {
+          "start": 5.386,
+          "end": 7.565,
+          "phase": "pass",
+          "text": "把臉轉離板，轉到平行。"
+        },
+        {
+          "start": 7.885,
+          "end": 9.146,
+          "phase": "pass",
+          "text": "嘴巴保持張開。"
+        }
+      ]
+    },
+    "tmj_open_tilt": {
+      "audio": "audio/tmj_open/tmj_open_tilt.mp3",
+      "duration": 9.85,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.247,
+          "phase": "bad",
+          "text": "張口時，頭可能跟著歪。"
+        },
+        {
+          "start": 2.567,
+          "end": 4.853,
+          "phase": "fix",
+          "text": "對側太近，是頭頂歪向板。"
+        },
+        {
+          "start": 5.173,
+          "end": 7.461,
+          "phase": "pass",
+          "text": "把頭頂扶離板，扶到垂直。"
+        },
+        {
+          "start": 7.781,
+          "end": 9.4,
+          "phase": "pass",
+          "text": "兩側關節就分開了。"
+        }
+      ]
+    },
+    "tmj_open_same": {
+      "audio": "audio/tmj_open/tmj_open_same.mp3",
+      "duration": 9.182,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.206,
+          "phase": "bad",
+          "text": "兩張片的顱底，要一樣。"
+        },
+        {
+          "start": 2.526,
+          "end": 4.595,
+          "phase": "fix",
+          "text": "不一樣，是中間頭動了。"
+        },
+        {
+          "start": 4.915,
+          "end": 6.632,
+          "phase": "pass",
+          "text": "頭回到閉口時的位置。"
+        },
+        {
+          "start": 6.952,
+          "end": 8.732,
+          "phase": "pass",
+          "text": "對回中心，再張口。"
+        }
+      ]
+    },
+    "tmj_open_slide": {
+      "audio": "audio/tmj_open/tmj_open_slide.mp3",
+      "duration": 7.871,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.344,
+          "phase": "bad",
+          "text": "先找關節窩，裡面空了。"
+        },
+        {
+          "start": 2.664,
+          "end": 4.726,
+          "phase": "fix",
+          "text": "再往前，找關節結節。"
+        },
+        {
+          "start": 5.046,
+          "end": 7.421,
+          "phase": "pass",
+          "text": "髁突離開窩，往前滑過來。"
+        }
+      ]
+    },
+    "tmj_open_empty": {
+      "audio": "audio/tmj_open/tmj_open_empty.mp3",
+      "duration": 10.837,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.166,
+          "phase": "bad",
+          "text": "圓形的暗影，是關節窩。"
+        },
+        {
+          "start": 2.486,
+          "end": 4.395,
+          "phase": "bad",
+          "text": "它是空的，不是病灶。"
+        },
+        {
+          "start": 4.715,
+          "end": 6.355,
+          "phase": "fix",
+          "text": "髁突已經滑到前方。"
+        },
+        {
+          "start": 6.675,
+          "end": 8.245,
+          "phase": "pass",
+          "text": "後方是外耳道附近。"
+        },
+        {
+          "start": 8.565,
+          "end": 10.387,
+          "phase": "pass",
+          "text": "關節盤在片上看不到。"
+        }
+      ]
+    },
+    "tmj_open_left": {
+      "audio": "audio/tmj_open/tmj_open_left.mp3",
+      "duration": 11.138,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.519,
+          "phase": "bad",
+          "text": "先看右側，髁突往前滑。"
+        },
+        {
+          "start": 2.839,
+          "end": 4.662,
+          "phase": "fix",
+          "text": "左窗是左側的張口片。"
+        },
+        {
+          "start": 4.982,
+          "end": 6.556,
+          "phase": "fix",
+          "text": "比髁突離開窩多少。"
+        },
+        {
+          "start": 6.876,
+          "end": 9.109,
+          "phase": "pass",
+          "text": "兩側不一樣，就照實記錄。"
+        },
+        {
+          "start": 9.429,
+          "end": 10.688,
+          "phase": "pass",
+          "text": "再由醫師判讀。"
+        }
+      ]
+    },
+    "tmj_open_review": {
+      "audio": "audio/tmj_open/tmj_open_review.mp3",
+      "duration": 11.421,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.385,
+          "phase": "bad",
+          "text": "左窗是閉口片，比髁突。"
+        },
+        {
+          "start": 2.705,
+          "end": 4.642,
+          "phase": "fix",
+          "text": "閉口時，髁突在窩裡。"
+        },
+        {
+          "start": 4.962,
+          "end": 7.074,
+          "phase": "fix",
+          "text": "張口以後，窩就空出來。"
+        },
+        {
+          "start": 7.394,
+          "end": 8.935,
+          "phase": "pass",
+          "text": "最後看關節結節。"
+        },
+        {
+          "start": 9.255,
+          "end": 10.971,
+          "phase": "pass",
+          "text": "兩張片的頭位要一樣。"
+        }
+      ]
+    }
+  },
+  "zygoma_smv": {
+    "zygoma_smv_marker": {
+      "audio": "audio/zygoma_smv/zygoma_smv_marker.mp3",
+      "duration": 11.836,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.506,
+          "phase": "bad",
+          "text": "先看側標 L，這邊是左側。"
+        },
+        {
+          "start": 2.826,
+          "end": 4.982,
+          "phase": "fix",
+          "text": "另一邊，就是病人右側。"
+        },
+        {
+          "start": 5.302,
+          "end": 7.485,
+          "phase": "fix",
+          "text": "片子上方，是臉的前面。"
+        },
+        {
+          "start": 7.805,
+          "end": 9.318,
+          "phase": "pass",
+          "text": "右側的顴弓在這裡。"
+        },
+        {
+          "start": 9.638,
+          "end": 11.386,
+          "phase": "pass",
+          "text": "射束從下巴下方進。"
+        }
+      ]
+    },
+    "zygoma_smv_safety": {
+      "audio": "audio/zygoma_smv/zygoma_smv_safety.mp3",
+      "duration": 10.916,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.299,
+          "phase": "bad",
+          "text": "先問外傷史，再看醫囑。"
+        },
+        {
+          "start": 2.619,
+          "end": 4.788,
+          "phase": "bad",
+          "text": "頸椎沒排除，就不要做。"
+        },
+        {
+          "start": 5.108,
+          "end": 6.722,
+          "phase": "fix",
+          "text": "不可強迫病人後仰。"
+        },
+        {
+          "start": 7.042,
+          "end": 8.986,
+          "phase": "pass",
+          "text": "後仰會痛，就停下來。"
+        },
+        {
+          "start": 9.306,
+          "end": 10.466,
+          "phase": "pass",
+          "text": "先回報醫師。"
+        }
+      ]
+    },
+    "zygoma_smv_center": {
+      "audio": "audio/zygoma_smv/zygoma_smv_center.mp3",
+      "duration": 10.326,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.688,
+          "phase": "bad",
+          "text": "先找這一側的顴弓。"
+        },
+        {
+          "start": 2.008,
+          "end": 3.505,
+          "phase": "fix",
+          "text": "再找另一側的顴弓。"
+        },
+        {
+          "start": 3.825,
+          "end": 5.458,
+          "phase": "fix",
+          "text": "中心在兩側的中間。"
+        },
+        {
+          "start": 5.778,
+          "end": 7.872,
+          "phase": "pass",
+          "text": "下巴聯合下方約四公分。"
+        },
+        {
+          "start": 8.192,
+          "end": 9.876,
+          "phase": "pass",
+          "text": "射束垂直於 IOML。"
+        }
+      ]
+    },
+    "zygoma_smv_ioml": {
+      "audio": "audio/zygoma_smv/zygoma_smv_ioml.mp3",
+      "duration": 9.53,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.213,
+          "phase": "bad",
+          "text": "頭還沒仰夠。"
+        },
+        {
+          "start": 1.533,
+          "end": 3.305,
+          "phase": "bad",
+          "text": "IOML 沒有平行於板。"
+        },
+        {
+          "start": 3.625,
+          "end": 5.003,
+          "phase": "fix",
+          "text": "先把設備準備好。"
+        },
+        {
+          "start": 5.323,
+          "end": 6.955,
+          "phase": "fix",
+          "text": "再請病人慢慢後仰。"
+        },
+        {
+          "start": 7.275,
+          "end": 9.079,
+          "phase": "pass",
+          "text": "仰到 IOML 平行於板。"
+        }
+      ]
+    },
+    "zygoma_smv_extension": {
+      "audio": "audio/zygoma_smv/zygoma_smv_extension.mp3",
+      "duration": 11.978,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.383,
+          "phase": "bad",
+          "text": "顴弓變形，或是被擋住。"
+        },
+        {
+          "start": 2.703,
+          "end": 4.535,
+          "phase": "bad",
+          "text": "先查有沒有仰頭不足。"
+        },
+        {
+          "start": 4.855,
+          "end": 7.057,
+          "phase": "fix",
+          "text": "確認可以動，才請他再仰。"
+        },
+        {
+          "start": 7.377,
+          "end": 9.181,
+          "phase": "pass",
+          "text": "仰到 IOML 平行於板。"
+        },
+        {
+          "start": 9.501,
+          "end": 11.528,
+          "phase": "pass",
+          "text": "做不到就停，不要強迫。"
+        }
+      ]
+    },
+    "zygoma_smv_tilt": {
+      "audio": "audio/zygoma_smv/zygoma_smv_tilt.mp3",
+      "duration": 12.39,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.44,
+          "phase": "bad",
+          "text": "兩側顴弓，要露出一樣多。"
+        },
+        {
+          "start": 2.76,
+          "end": 5.091,
+          "phase": "fix",
+          "text": "右側被擋，是頭頂歪向右。"
+        },
+        {
+          "start": 5.411,
+          "end": 7.55,
+          "phase": "fix",
+          "text": "把頭頂扶正，就露出來。"
+        },
+        {
+          "start": 7.87,
+          "end": 10.202,
+          "phase": "pass",
+          "text": "左側被擋，是頭頂歪向左。"
+        },
+        {
+          "start": 10.522,
+          "end": 11.94,
+          "phase": "pass",
+          "text": "一樣把頭頂扶正。"
+        }
+      ]
+    },
+    "zygoma_smv_rotation": {
+      "audio": "audio/zygoma_smv/zygoma_smv_rotation.mp3",
+      "duration": 15.434,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.354,
+          "phase": "bad",
+          "text": "左右不對稱，先看中線。"
+        },
+        {
+          "start": 2.674,
+          "end": 4.781,
+          "phase": "bad",
+          "text": "中線直，才想到受傷。"
+        },
+        {
+          "start": 5.101,
+          "end": 7.115,
+          "phase": "fix",
+          "text": "下巴偏右，是頭轉了。"
+        },
+        {
+          "start": 7.435,
+          "end": 9.579,
+          "phase": "fix",
+          "text": "往左轉回，中線就直。"
+        },
+        {
+          "start": 9.899,
+          "end": 12.288,
+          "actionStart": 11.147,
+          "phase": "pass",
+          "text": "下巴偏左，就往右轉回。"
+        },
+        {
+          "start": 12.608,
+          "end": 14.982,
+          "phase": "pass",
+          "text": "這張的左側，是真的骨折。"
+        }
+      ]
+    },
+    "zygoma_smv_stiff": {
+      "audio": "audio/zygoma_smv/zygoma_smv_stiff.mp3",
+      "duration": 10.173,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.143,
+          "phase": "bad",
+          "text": "脖子仰不夠。"
+        },
+        {
+          "start": 1.463,
+          "end": 3.236,
+          "phase": "bad",
+          "text": "IOML 沒有平行於板。"
+        },
+        {
+          "start": 3.556,
+          "end": 5.712,
+          "phase": "fix",
+          "text": "不要強迫，頭停在原位。"
+        },
+        {
+          "start": 6.032,
+          "end": 7.816,
+          "phase": "pass",
+          "text": "改轉射束，不動頭。"
+        },
+        {
+          "start": 8.136,
+          "end": 9.723,
+          "phase": "pass",
+          "text": "讓它垂直於 IOML。"
+        }
+      ]
+    },
+    "zygoma_smv_arch": {
+      "audio": "audio/zygoma_smv/zygoma_smv_arch.mp3",
+      "duration": 10.826,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.594,
+          "phase": "bad",
+          "text": "先找前面的顴骨。"
+        },
+        {
+          "start": 1.914,
+          "end": 3.442,
+          "phase": "fix",
+          "text": "沿著顴弓往後看。"
+        },
+        {
+          "start": 3.761,
+          "end": 5.964,
+          "phase": "fix",
+          "text": "線條要連續，不能中斷。"
+        },
+        {
+          "start": 6.284,
+          "end": 8.317,
+          "phase": "pass",
+          "text": "走到後面，是顳骨端。"
+        },
+        {
+          "start": 8.637,
+          "end": 10.375,
+          "phase": "pass",
+          "text": "它很靠近照野下緣。"
+        }
+      ]
+    },
+    "zygoma_smv_compare": {
+      "audio": "audio/zygoma_smv/zygoma_smv_compare.mp3",
+      "duration": 12.051,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.238,
+          "phase": "bad",
+          "text": "先看右側，線條連續。"
+        },
+        {
+          "start": 2.558,
+          "end": 4.699,
+          "phase": "fix",
+          "text": "再看左側，這裡斷開了。"
+        },
+        {
+          "start": 5.019,
+          "end": 6.978,
+          "phase": "fix",
+          "text": "這是骨折，不是擺位。"
+        },
+        {
+          "start": 7.298,
+          "end": 9.319,
+          "phase": "pass",
+          "text": "兩側都從顴骨往後看。"
+        },
+        {
+          "start": 9.639,
+          "end": 11.601,
+          "phase": "pass",
+          "text": "有中斷，就照實記錄。"
+        }
+      ]
+    },
+    "zygoma_smv_detail": {
+      "audio": "audio/zygoma_smv/zygoma_smv_detail.mp3",
+      "duration": 11.823,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.065,
+          "phase": "bad",
+          "text": "先看後端，不能切到。"
+        },
+        {
+          "start": 2.385,
+          "end": 4.066,
+          "phase": "bad",
+          "text": "這張片離片邊很近。"
+        },
+        {
+          "start": 4.386,
+          "end": 6.504,
+          "phase": "fix",
+          "text": "再看顴弓，骨緣要清楚。"
+        },
+        {
+          "start": 6.824,
+          "end": 8.799,
+          "phase": "fix",
+          "text": "都模糊，先想到移動。"
+        },
+        {
+          "start": 9.119,
+          "end": 11.373,
+          "phase": "pass",
+          "text": "往前看，顴骨也要入片。"
+        }
+      ]
+    },
+    "zygoma_smv_review": {
+      "audio": "audio/zygoma_smv/zygoma_smv_review.mp3",
+      "duration": 9.914,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.704,
+          "phase": "bad",
+          "text": "左窗是頭顱 SMV。"
+        },
+        {
+          "start": 2.024,
+          "end": 3.445,
+          "phase": "bad",
+          "text": "先比右側的顴弓。"
+        },
+        {
+          "start": 3.765,
+          "end": 5.148,
+          "phase": "fix",
+          "text": "再比左側的顴弓。"
+        },
+        {
+          "start": 5.468,
+          "end": 7.261,
+          "phase": "pass",
+          "text": "最後看下顎骨的位置。"
+        },
+        {
+          "start": 7.581,
+          "end": 9.463,
+          "phase": "pass",
+          "text": "兩張片的頭位是一樣的。"
+        }
+      ]
+    }
+  },
+  "skull_ap": {
+    "skull_ap_marker": {
+      "audio": "audio/skull_ap/skull_ap_marker.mp3",
+      "duration": 12.714,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.546,
+          "phase": "bad",
+          "text": "先看側標 R，這邊是右側。"
+        },
+        {
+          "start": 2.866,
+          "end": 4.931,
+          "phase": "bad",
+          "text": "病人背對板，後腦靠板。"
+        },
+        {
+          "start": 5.251,
+          "end": 7.735,
+          "phase": "fix",
+          "text": "射束從眉間進，從後腦出。"
+        },
+        {
+          "start": 8.055,
+          "end": 9.433,
+          "phase": "fix",
+          "text": "再看額骨的中線。"
+        },
+        {
+          "start": 9.753,
+          "end": 12.264,
+          "phase": "pass",
+          "text": "沿中線往下，看到鼻中隔。"
+        }
+      ]
+    },
+    "skull_ap_coverage": {
+      "audio": "audio/skull_ap/skull_ap_coverage.mp3",
+      "duration": 11.025,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.573,
+          "phase": "bad",
+          "text": "先看最上面，頭頂要完整。"
+        },
+        {
+          "start": 2.893,
+          "end": 5.371,
+          "phase": "fix",
+          "text": "再看兩側，皮膚緣要入片。"
+        },
+        {
+          "start": 5.691,
+          "end": 8.077,
+          "phase": "pass",
+          "text": "最後看顱底，要照到乳突。"
+        },
+        {
+          "start": 8.397,
+          "end": 10.575,
+          "phase": "pass",
+          "text": "有切邊，就重新對中心。"
+        }
+      ]
+    },
+    "skull_ap_center": {
+      "audio": "audio/skull_ap/skull_ap_center.mp3",
+      "duration": 10.182,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.526,
+          "phase": "bad",
+          "text": "射束垂直於板，對準眉間。"
+        },
+        {
+          "start": 2.846,
+          "end": 5.037,
+          "phase": "fix",
+          "text": "頭頂被切，是中心太低。"
+        },
+        {
+          "start": 5.357,
+          "end": 7.599,
+          "phase": "pass",
+          "text": "顱底被切，是中心太高。"
+        },
+        {
+          "start": 7.919,
+          "end": 9.732,
+          "phase": "pass",
+          "text": "把中心移回眉間就好。"
+        }
+      ]
+    },
+    "skull_ap_oml": {
+      "audio": "audio/skull_ap/skull_ap_oml.mp3",
+      "duration": 11.888,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.246,
+          "phase": "bad",
+          "text": "後腦靠板，其實還不夠。"
+        },
+        {
+          "start": 2.566,
+          "end": 5.126,
+          "phase": "bad",
+          "text": "下巴翹著，OML 就沒有垂直。"
+        },
+        {
+          "start": 5.446,
+          "end": 7.899,
+          "phase": "fix",
+          "text": "OML 是外眼角到外耳道的連線。"
+        },
+        {
+          "start": 8.219,
+          "end": 9.422,
+          "phase": "pass",
+          "text": "把下巴收一點。"
+        },
+        {
+          "start": 9.742,
+          "end": 11.438,
+          "phase": "pass",
+          "text": "收到 OML 垂直於板。"
+        }
+      ]
+    },
+    "skull_ap_rotation": {
+      "audio": "audio/skull_ap/skull_ap_rotation.mp3",
+      "duration": 14.978,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.506,
+          "phase": "bad",
+          "text": "看眼眶外緣，到顱骨外緣。"
+        },
+        {
+          "start": 2.826,
+          "end": 4.388,
+          "phase": "bad",
+          "text": "左右兩邊要一樣寬。"
+        },
+        {
+          "start": 4.708,
+          "end": 6.956,
+          "phase": "fix",
+          "text": "右側較窄，是臉轉向右。"
+        },
+        {
+          "start": 7.276,
+          "end": 9.466,
+          "phase": "fix",
+          "text": "往左轉回，轉到一樣寬。"
+        },
+        {
+          "start": 9.786,
+          "end": 12.041,
+          "phase": "pass",
+          "text": "左側較窄，是臉轉向左。"
+        },
+        {
+          "start": 12.361,
+          "end": 14.528,
+          "phase": "pass",
+          "text": "往右轉回，轉到一樣寬。"
+        }
+      ]
+    },
+    "skull_ap_chin": {
+      "audio": "audio/skull_ap/skull_ap_chin.mp3",
+      "duration": 16.075,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.841,
+          "phase": "bad",
+          "text": "先找眼眶上緣，再找岩骨嵴。"
+        },
+        {
+          "start": 3.161,
+          "end": 5.297,
+          "phase": "bad",
+          "text": "岩骨嵴要靠近眼眶上緣。"
+        },
+        {
+          "start": 5.617,
+          "end": 7.977,
+          "phase": "fix",
+          "text": "岩骨嵴太低，是下巴太高。"
+        },
+        {
+          "start": 8.297,
+          "end": 10.498,
+          "phase": "fix",
+          "text": "收下巴，OML 回到垂直。"
+        },
+        {
+          "start": 10.818,
+          "end": 13.1,
+          "phase": "pass",
+          "text": "岩骨嵴太高，是下巴太低。"
+        },
+        {
+          "start": 13.42,
+          "end": 15.625,
+          "phase": "pass",
+          "text": "抬下巴，OML 回到垂直。"
+        }
+      ]
+    },
+    "skull_ap_beam": {
+      "audio": "audio/skull_ap/skull_ap_beam.mp3",
+      "duration": 15.89,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.551,
+          "phase": "bad",
+          "text": "AP 的射束角，和 PA 相反。"
+        },
+        {
+          "start": 2.871,
+          "end": 4.973,
+          "phase": "bad",
+          "text": "OML 對了，才查管球。"
+        },
+        {
+          "start": 5.293,
+          "end": 7.697,
+          "phase": "fix",
+          "text": "岩骨嵴太低，是太偏頭側。"
+        },
+        {
+          "start": 8.017,
+          "end": 10.233,
+          "phase": "fix",
+          "text": "減少頭側角，調回零度。"
+        },
+        {
+          "start": 10.553,
+          "end": 12.895,
+          "phase": "pass",
+          "text": "岩骨嵴太高，是太偏尾側。"
+        },
+        {
+          "start": 13.215,
+          "end": 15.44,
+          "phase": "pass",
+          "text": "減少尾側角，調回零度。"
+        }
+      ]
+    },
+    "skull_ap_stiff": {
+      "audio": "audio/skull_ap/skull_ap_stiff.mp3",
+      "duration": 10.082,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.397,
+          "phase": "bad",
+          "text": "下巴收不下來。"
+        },
+        {
+          "start": 1.717,
+          "end": 3.357,
+          "phase": "bad",
+          "text": "OML 沒有垂直於板。"
+        },
+        {
+          "start": 3.677,
+          "end": 5.832,
+          "phase": "fix",
+          "text": "不要強迫，頭停在原位。"
+        },
+        {
+          "start": 6.152,
+          "end": 7.42,
+          "phase": "pass",
+          "text": "管球往尾側轉。"
+        },
+        {
+          "start": 7.74,
+          "end": 9.632,
+          "phase": "pass",
+          "text": "讓射束和 OML 平行。"
+        }
+      ]
+    },
+    "skull_ap_versus": {
+      "audio": "audio/skull_ap/skull_ap_versus.mp3",
+      "duration": 12.227,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.451,
+          "phase": "bad",
+          "text": "AP 的眼眶，離板比較遠。"
+        },
+        {
+          "start": 2.771,
+          "end": 4.886,
+          "phase": "bad",
+          "text": "片上的眼眶，就會放大。"
+        },
+        {
+          "start": 5.206,
+          "end": 7.778,
+          "phase": "fix",
+          "text": "眼睛靠近管球，劑量也較高。"
+        },
+        {
+          "start": 8.098,
+          "end": 10.264,
+          "phase": "pass",
+          "text": "轉成 PA，眼眶靠近板。"
+        },
+        {
+          "start": 10.584,
+          "end": 11.777,
+          "phase": "pass",
+          "text": "放大就變少了。"
+        }
+      ]
+    },
+    "skull_ap_ridge": {
+      "audio": "audio/skull_ap/skull_ap_ridge.mp3",
+      "duration": 8.768,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.599,
+          "phase": "bad",
+          "text": "先找眼眶上緣。"
+        },
+        {
+          "start": 1.919,
+          "end": 3.773,
+          "phase": "fix",
+          "text": "再往下，找岩骨嵴。"
+        },
+        {
+          "start": 4.093,
+          "end": 5.975,
+          "phase": "fix",
+          "text": "它在眼眶的上三分之一。"
+        },
+        {
+          "start": 6.295,
+          "end": 8.318,
+          "phase": "pass",
+          "text": "眼眶裡較白的，是岩骨。"
+        }
+      ]
+    },
+    "skull_ap_detail": {
+      "audio": "audio/skull_ap/skull_ap_detail.mp3",
+      "duration": 11.143,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.3,
+          "phase": "bad",
+          "text": "先看顱骨外緣，要銳利。"
+        },
+        {
+          "start": 2.62,
+          "end": 4.074,
+          "phase": "fix",
+          "text": "再看額竇的邊緣。"
+        },
+        {
+          "start": 4.394,
+          "end": 6.368,
+          "phase": "fix",
+          "text": "都模糊，先想到移動。"
+        },
+        {
+          "start": 6.688,
+          "end": 8.128,
+          "phase": "pass",
+          "text": "這裡是乳突氣室。"
+        },
+        {
+          "start": 8.448,
+          "end": 10.693,
+          "phase": "pass",
+          "text": "耳環和髮夾，要先取下。"
+        }
+      ]
+    },
+    "skull_ap_review": {
+      "audio": "audio/skull_ap/skull_ap_review.mp3",
+      "duration": 9.154,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.804,
+          "phase": "bad",
+          "text": "左窗是 PA 課的片，先找額竇。"
+        },
+        {
+          "start": 3.124,
+          "end": 4.53,
+          "phase": "fix",
+          "text": "再找眼眶上緣。"
+        },
+        {
+          "start": 4.85,
+          "end": 6.571,
+          "phase": "pass",
+          "text": "最後比岩骨嵴的高低。"
+        },
+        {
+          "start": 6.891,
+          "end": 8.704,
+          "phase": "pass",
+          "text": "兩張片是不同的病人。"
+        }
+      ]
+    }
+  },
+  "nasal_lateral": {
+    "nasal_lateral_marker": {
+      "audio": "audio/nasal_lateral/nasal_lateral_marker.mp3",
+      "duration": 9.897,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.171,
+          "phase": "bad",
+          "text": "這張片沒有 R，也沒有 L。"
+        },
+        {
+          "start": 2.491,
+          "end": 4.677,
+          "phase": "fix",
+          "text": "頭擺側位，受檢側貼板。"
+        },
+        {
+          "start": 4.997,
+          "end": 7.135,
+          "phase": "pass",
+          "text": "側標，標靠板的那一側。"
+        },
+        {
+          "start": 7.455,
+          "end": 9.447,
+          "phase": "pass",
+          "text": "曝光前，先核對醫囑。"
+        }
+      ]
+    },
+    "nasal_lateral_coverage": {
+      "audio": "audio/nasal_lateral/nasal_lateral_coverage.mp3",
+      "duration": 9.74,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.386,
+          "phase": "bad",
+          "text": "先看上面，要有額鼻縫。"
+        },
+        {
+          "start": 2.706,
+          "end": 4.931,
+          "phase": "fix",
+          "text": "再看下面，要有前鼻棘。"
+        },
+        {
+          "start": 5.251,
+          "end": 7.007,
+          "phase": "pass",
+          "text": "最後看鼻尖的軟組織。"
+        },
+        {
+          "start": 7.327,
+          "end": 9.29,
+          "phase": "pass",
+          "text": "照野約十公分見方就好。"
+        }
+      ]
+    },
+    "nasal_lateral_center": {
+      "audio": "audio/nasal_lateral/nasal_lateral_center.mp3",
+      "duration": 8.696,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.943,
+          "phase": "bad",
+          "text": "先摸鼻根最凹的地方。"
+        },
+        {
+          "start": 2.263,
+          "end": 3.552,
+          "phase": "bad",
+          "text": "那裡就是 nasion。"
+        },
+        {
+          "start": 3.872,
+          "end": 5.601,
+          "phase": "fix",
+          "text": "再往下一點二五公分。"
+        },
+        {
+          "start": 5.921,
+          "end": 8.246,
+          "phase": "pass",
+          "text": "射束垂直於板，對準這裡。"
+        }
+      ]
+    },
+    "nasal_lateral_safety": {
+      "audio": "audio/nasal_lateral/nasal_lateral_safety.mp3",
+      "duration": 10.586,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.502,
+          "phase": "bad",
+          "text": "病人受傷，先別急著轉頭。"
+        },
+        {
+          "start": 2.822,
+          "end": 5.159,
+          "phase": "fix",
+          "text": "先問受傷經過，再看醫囑。"
+        },
+        {
+          "start": 5.479,
+          "end": 7.683,
+          "phase": "pass",
+          "text": "頸椎沒確認，就停下來。"
+        },
+        {
+          "start": 8.003,
+          "end": 10.135,
+          "phase": "pass",
+          "text": "先問醫師，不要扶下巴。"
+        }
+      ]
+    },
+    "nasal_lateral_rotation": {
+      "audio": "audio/nasal_lateral/nasal_lateral_rotation.mp3",
+      "duration": 15.644,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.18,
+          "phase": "bad",
+          "text": "前後分開，就是旋轉。"
+        },
+        {
+          "start": 2.5,
+          "end": 4.765,
+          "phase": "bad",
+          "text": "往哪邊轉，要看病人的臉。"
+        },
+        {
+          "start": 5.085,
+          "end": 7.298,
+          "phase": "fix",
+          "text": "臉朝向板，前後會分開。"
+        },
+        {
+          "start": 7.618,
+          "end": 9.902,
+          "phase": "fix",
+          "text": "轉離板，轉到前後重疊。"
+        },
+        {
+          "start": 10.222,
+          "end": 12.631,
+          "phase": "pass",
+          "text": "臉離開板，前後也會分開。"
+        },
+        {
+          "start": 12.951,
+          "end": 15.194,
+          "phase": "pass",
+          "text": "轉向板，轉到前後重疊。"
+        }
+      ]
+    },
+    "nasal_lateral_tilt": {
+      "audio": "audio/nasal_lateral/nasal_lateral_tilt.mp3",
+      "duration": 15.773,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.128,
+          "phase": "bad",
+          "text": "上下分開，就是側傾。"
+        },
+        {
+          "start": 2.448,
+          "end": 4.716,
+          "phase": "bad",
+          "text": "往哪邊歪，要看病人的頭。"
+        },
+        {
+          "start": 5.036,
+          "end": 7.39,
+          "phase": "fix",
+          "text": "頭頂歪向板，上下會分開。"
+        },
+        {
+          "start": 7.71,
+          "end": 9.916,
+          "phase": "fix",
+          "text": "扶離板，扶到上下重疊。"
+        },
+        {
+          "start": 10.236,
+          "end": 12.793,
+          "phase": "pass",
+          "text": "頭頂歪離板，上下也會分開。"
+        },
+        {
+          "start": 13.113,
+          "end": 15.323,
+          "phase": "pass",
+          "text": "扶向板，扶到上下重疊。"
+        }
+      ]
+    },
+    "nasal_lateral_chin": {
+      "audio": "audio/nasal_lateral/nasal_lateral_chin.mp3",
+      "duration": 14.509,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.312,
+          "phase": "bad",
+          "text": "IOML 是眶下緣到外耳道。"
+        },
+        {
+          "start": 2.632,
+          "end": 4.654,
+          "phase": "bad",
+          "text": "它要和板的上下緣平行。"
+        },
+        {
+          "start": 4.974,
+          "end": 7.178,
+          "phase": "fix",
+          "text": "前端太高，是下巴太高。"
+        },
+        {
+          "start": 7.498,
+          "end": 9.407,
+          "phase": "fix",
+          "text": "收下巴，收到平行。"
+        },
+        {
+          "start": 9.727,
+          "end": 11.904,
+          "phase": "pass",
+          "text": "前端太低，是下巴太低。"
+        },
+        {
+          "start": 12.224,
+          "end": 14.059,
+          "phase": "pass",
+          "text": "抬下巴，抬到平行。"
+        }
+      ]
+    },
+    "nasal_lateral_high": {
+      "audio": "audio/nasal_lateral/nasal_lateral_high.mp3",
+      "duration": 9.125,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.581,
+          "phase": "bad",
+          "text": "前鼻棘沒有入片。"
+        },
+        {
+          "start": 1.901,
+          "end": 3.329,
+          "phase": "bad",
+          "text": "這是中心太高了。"
+        },
+        {
+          "start": 3.649,
+          "end": 5.471,
+          "phase": "fix",
+          "text": "頭不要動，只移中心。"
+        },
+        {
+          "start": 5.791,
+          "end": 6.932,
+          "phase": "pass",
+          "text": "中心往下移。"
+        },
+        {
+          "start": 7.252,
+          "end": 8.675,
+          "phase": "pass",
+          "text": "前鼻棘就入片了。"
+        }
+      ]
+    },
+    "nasal_lateral_bone": {
+      "audio": "audio/nasal_lateral/nasal_lateral_bone.mp3",
+      "duration": 8.205,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.854,
+          "phase": "bad",
+          "text": "先找額鼻縫，鼻骨從這裡開始。"
+        },
+        {
+          "start": 3.174,
+          "end": 5.478,
+          "phase": "fix",
+          "text": "沿著骨緣，往前下方看。"
+        },
+        {
+          "start": 5.798,
+          "end": 7.755,
+          "phase": "pass",
+          "text": "看到下端，骨頭很薄。"
+        }
+      ]
+    },
+    "nasal_lateral_spine": {
+      "audio": "audio/nasal_lateral/nasal_lateral_spine.mp3",
+      "duration": 9.701,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.553,
+          "phase": "bad",
+          "text": "先找前鼻棘，它是小尖刺。"
+        },
+        {
+          "start": 2.873,
+          "end": 4.41,
+          "phase": "fix",
+          "text": "再看鼻部的軟組織。"
+        },
+        {
+          "start": 4.73,
+          "end": 6.63,
+          "phase": "pass",
+          "text": "最後看鼻尖的皮膚緣。"
+        },
+        {
+          "start": 6.95,
+          "end": 9.251,
+          "phase": "pass",
+          "text": "太黑看不到，就檢查曝光。"
+        }
+      ]
+    },
+    "nasal_lateral_line": {
+      "audio": "audio/nasal_lateral/nasal_lateral_line.mp3",
+      "duration": 13.733,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.183,
+          "phase": "bad",
+          "text": "看到細線，先看方向。"
+        },
+        {
+          "start": 2.503,
+          "end": 5.03,
+          "phase": "fix",
+          "text": "和鼻樑平行，可能是正常的。"
+        },
+        {
+          "start": 5.35,
+          "end": 7.841,
+          "phase": "fix",
+          "text": "骨縫和神經溝，都可能這樣。"
+        },
+        {
+          "start": 8.161,
+          "end": 10.565,
+          "phase": "pass",
+          "text": "橫過鼻樑，才要懷疑骨折。"
+        },
+        {
+          "start": 10.885,
+          "end": 13.283,
+          "phase": "pass",
+          "text": "是不是骨折，由醫師判定。"
+        }
+      ]
+    },
+    "nasal_lateral_review": {
+      "audio": "audio/nasal_lateral/nasal_lateral_review.mp3",
+      "duration": 9.834,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.769,
+          "phase": "bad",
+          "text": "左窗是骨折片，先找額鼻縫。"
+        },
+        {
+          "start": 3.089,
+          "end": 5.592,
+          "phase": "fix",
+          "text": "再看鼻骨，有一條線橫過去。"
+        },
+        {
+          "start": 5.912,
+          "end": 7.25,
+          "phase": "pass",
+          "text": "最後找前鼻棘。"
+        },
+        {
+          "start": 7.57,
+          "end": 9.384,
+          "phase": "pass",
+          "text": "兩張片是不同的病人。"
+        }
+      ]
+    }
+  },
+  "mastoid_schuller": {
+    "mastoid_schuller_marker": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_marker.mp3",
+      "duration": 9.767,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.171,
+          "phase": "bad",
+          "text": "這張片沒有 R，也沒有 L。"
+        },
+        {
+          "start": 2.491,
+          "end": 4.63,
+          "phase": "fix",
+          "text": "側標，標靠板的那一側。"
+        },
+        {
+          "start": 4.95,
+          "end": 7.006,
+          "phase": "pass",
+          "text": "左右都要照，一邊一張。"
+        },
+        {
+          "start": 7.326,
+          "end": 9.317,
+          "phase": "pass",
+          "text": "曝光前，先核對醫囑。"
+        }
+      ]
+    },
+    "mastoid_schuller_coverage": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_coverage.mp3",
+      "duration": 8.18,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.376,
+          "phase": "bad",
+          "text": "先看上面，氣室要完整。"
+        },
+        {
+          "start": 2.696,
+          "end": 5.224,
+          "phase": "fix",
+          "text": "再看後面，後方最容易切掉。"
+        },
+        {
+          "start": 5.544,
+          "end": 7.73,
+          "phase": "pass",
+          "text": "最後往下，看到乳突尖。"
+        }
+      ]
+    },
+    "mastoid_schuller_center": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_center.mp3",
+      "duration": 9.803,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.016,
+          "phase": "bad",
+          "text": "先摸離板側的外耳道口。"
+        },
+        {
+          "start": 2.336,
+          "end": 4.981,
+          "phase": "fix",
+          "text": "往上五公分，往後二點五公分。"
+        },
+        {
+          "start": 5.301,
+          "end": 7.16,
+          "phase": "pass",
+          "text": "射束向尾側二十五度。"
+        },
+        {
+          "start": 7.48,
+          "end": 9.353,
+          "phase": "pass",
+          "text": "從受檢側的乳突出來。"
+        }
+      ]
+    },
+    "mastoid_schuller_lateral": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_lateral.mp3",
+      "duration": 8.56,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.575,
+          "phase": "bad",
+          "text": "正中矢狀面，要和板平行。"
+        },
+        {
+          "start": 2.895,
+          "end": 5.256,
+          "phase": "fix",
+          "text": "兩眼的連線，要和板垂直。"
+        },
+        {
+          "start": 5.576,
+          "end": 8.11,
+          "phase": "pass",
+          "text": "耳廓往前折，不要蓋住氣室。"
+        }
+      ]
+    },
+    "mastoid_schuller_beam": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_beam.mp3",
+      "duration": 10.484,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.674,
+          "phase": "bad",
+          "text": "對側的乳突，疊到受檢側上。"
+        },
+        {
+          "start": 2.994,
+          "end": 5.755,
+          "phase": "fix",
+          "text": "先看頭位，頭位對了再查管球。"
+        },
+        {
+          "start": 6.075,
+          "end": 8.113,
+          "phase": "pass",
+          "text": "射束加到尾側二十五度。"
+        },
+        {
+          "start": 8.433,
+          "end": 10.034,
+          "phase": "pass",
+          "text": "兩側乳突就分開了。"
+        }
+      ]
+    },
+    "mastoid_schuller_rotation": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_rotation.mp3",
+      "duration": 16.035,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.422,
+          "phase": "bad",
+          "text": "兩側乳突，要前後對齊。"
+        },
+        {
+          "start": 2.742,
+          "end": 5.006,
+          "phase": "bad",
+          "text": "往哪邊轉，要看病人的臉。"
+        },
+        {
+          "start": 5.326,
+          "end": 7.718,
+          "phase": "fix",
+          "text": "對側往前移，是臉轉向板。"
+        },
+        {
+          "start": 8.038,
+          "end": 10.315,
+          "phase": "fix",
+          "text": "轉離板，轉到前後對齊。"
+        },
+        {
+          "start": 10.635,
+          "end": 13.016,
+          "phase": "pass",
+          "text": "對側往後移，是臉轉離板。"
+        },
+        {
+          "start": 13.336,
+          "end": 15.585,
+          "phase": "pass",
+          "text": "轉向板，轉到前後對齊。"
+        }
+      ]
+    },
+    "mastoid_schuller_tilt": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_tilt.mp3",
+      "duration": 15.496,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.273,
+          "phase": "bad",
+          "text": "兩眼連線，要垂直於板。"
+        },
+        {
+          "start": 2.593,
+          "end": 4.861,
+          "phase": "bad",
+          "text": "往哪邊歪，要看病人的頭。"
+        },
+        {
+          "start": 5.181,
+          "end": 7.467,
+          "phase": "fix",
+          "text": "對側太近，是頭頂歪向板。"
+        },
+        {
+          "start": 7.787,
+          "end": 9.914,
+          "phase": "fix",
+          "text": "扶離板，扶到連線垂直。"
+        },
+        {
+          "start": 10.234,
+          "end": 12.595,
+          "phase": "pass",
+          "text": "對側太遠，是頭頂歪離板。"
+        },
+        {
+          "start": 12.915,
+          "end": 15.046,
+          "phase": "pass",
+          "text": "扶向板，扶到連線垂直。"
+        }
+      ]
+    },
+    "mastoid_schuller_forward": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_forward.mp3",
+      "duration": 9.863,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.923,
+          "phase": "bad",
+          "text": "後方的氣室沒有入片。"
+        },
+        {
+          "start": 2.243,
+          "end": 3.827,
+          "phase": "bad",
+          "text": "這是中心太前面了。"
+        },
+        {
+          "start": 4.147,
+          "end": 5.969,
+          "phase": "fix",
+          "text": "頭不要動，只移中心。"
+        },
+        {
+          "start": 6.289,
+          "end": 7.433,
+          "phase": "pass",
+          "text": "中心往後移。"
+        },
+        {
+          "start": 7.753,
+          "end": 9.413,
+          "phase": "pass",
+          "text": "後方氣室就入片了。"
+        }
+      ]
+    },
+    "mastoid_schuller_cells": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_cells.mp3",
+      "duration": 7.972,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.502,
+          "phase": "bad",
+          "text": "先看氣室，在外耳道後方。"
+        },
+        {
+          "start": 2.822,
+          "end": 5.039,
+          "phase": "fix",
+          "text": "往上看，上方也有氣室。"
+        },
+        {
+          "start": 5.359,
+          "end": 7.522,
+          "phase": "pass",
+          "text": "再往下看，找到乳突尖。"
+        }
+      ]
+    },
+    "mastoid_schuller_canal": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_canal.mp3",
+      "duration": 7.943,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.32,
+          "phase": "bad",
+          "text": "先找外耳道，是圓的暗影。"
+        },
+        {
+          "start": 2.64,
+          "end": 4.997,
+          "phase": "fix",
+          "text": "往前看，是顳顎關節附近。"
+        },
+        {
+          "start": 5.317,
+          "end": 7.493,
+          "phase": "pass",
+          "text": "往後看，就是乳突氣室。"
+        }
+      ]
+    },
+    "mastoid_schuller_detail": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_detail.mp3",
+      "duration": 8.498,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.502,
+          "phase": "bad",
+          "text": "氣室的隔間，是細的白線。"
+        },
+        {
+          "start": 2.822,
+          "end": 5.166,
+          "phase": "fix",
+          "text": "全部都模糊，先想到移動。"
+        },
+        {
+          "start": 5.486,
+          "end": 8.048,
+          "phase": "pass",
+          "text": "固定頭部，請病人暫停呼吸。"
+        }
+      ]
+    },
+    "mastoid_schuller_review": {
+      "audio": "audio/mastoid_schuller/mastoid_schuller_review.mp3",
+      "duration": 9.756,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.107,
+          "phase": "bad",
+          "text": "左右兩張，先比氣室。"
+        },
+        {
+          "start": 2.427,
+          "end": 4.711,
+          "phase": "fix",
+          "text": "再找外耳道，當成對照點。"
+        },
+        {
+          "start": 5.031,
+          "end": 6.678,
+          "phase": "pass",
+          "text": "最後比下方的氣室。"
+        },
+        {
+          "start": 6.998,
+          "end": 9.306,
+          "phase": "pass",
+          "text": "有沒有問題，由醫師判定。"
+        }
+      ]
+    }
+  },
+  "neck_soft_ap": {
+    "neck_soft_ap_marker": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_marker.mp3",
+      "duration": 9.622,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.43,
+          "phase": "bad",
+          "text": "先看側標，這側是右側。"
+        },
+        {
+          "start": 2.75,
+          "end": 4.977,
+          "phase": "fix",
+          "text": "病人背靠板，臉朝管球。"
+        },
+        {
+          "start": 5.297,
+          "end": 6.86,
+          "phase": "pass",
+          "text": "側標不要蓋到氣道。"
+        },
+        {
+          "start": 7.18,
+          "end": 9.172,
+          "phase": "pass",
+          "text": "曝光前，先核對醫囑。"
+        }
+      ]
+    },
+    "neck_soft_ap_coverage": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_coverage.mp3",
+      "duration": 7.522,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.313,
+          "phase": "bad",
+          "text": "上面，從咽喉開始看。"
+        },
+        {
+          "start": 2.633,
+          "end": 4.513,
+          "phase": "fix",
+          "text": "順著中間的氣柱往下。"
+        },
+        {
+          "start": 4.833,
+          "end": 7.072,
+          "phase": "pass",
+          "text": "下面，要看到近端氣管。"
+        }
+      ]
+    },
+    "neck_soft_ap_center": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_center.mp3",
+      "duration": 7.274,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.516,
+          "phase": "bad",
+          "text": "病人站直，下巴稍微抬高。"
+        },
+        {
+          "start": 2.836,
+          "end": 4.815,
+          "phase": "fix",
+          "text": "中心在中線，對 C4。"
+        },
+        {
+          "start": 5.135,
+          "end": 6.823,
+          "phase": "pass",
+          "text": "射束垂直於偵測板。"
+        }
+      ]
+    },
+    "neck_soft_ap_safety": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_safety.mp3",
+      "duration": 10.157,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.736,
+          "phase": "bad",
+          "text": "照相之前，先看病人的呼吸。"
+        },
+        {
+          "start": 3.056,
+          "end": 5.257,
+          "phase": "fix",
+          "text": "喘不過氣，就先停下來。"
+        },
+        {
+          "start": 5.577,
+          "end": 8.127,
+          "phase": "pass",
+          "text": "讓病人坐直，不要強迫躺下。"
+        },
+        {
+          "start": 8.447,
+          "end": 9.707,
+          "phase": "pass",
+          "text": "馬上通知醫師。"
+        }
+      ]
+    },
+    "neck_soft_ap_chin": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_chin.mp3",
+      "duration": 9.922,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.042,
+          "phase": "bad",
+          "text": "下顎蓋住了上段的氣道。"
+        },
+        {
+          "start": 2.362,
+          "end": 3.731,
+          "phase": "bad",
+          "text": "這是下巴太低了。"
+        },
+        {
+          "start": 4.051,
+          "end": 6.051,
+          "phase": "fix",
+          "text": "身體不要動，只動頭。"
+        },
+        {
+          "start": 6.371,
+          "end": 7.768,
+          "phase": "pass",
+          "text": "把下巴稍微抬高。"
+        },
+        {
+          "start": 8.088,
+          "end": 9.472,
+          "phase": "pass",
+          "text": "氣道就露出來了。"
+        }
+      ]
+    },
+    "neck_soft_ap_rotation": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_rotation.mp3",
+      "duration": 13.798,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.604,
+          "phase": "bad",
+          "text": "棘突要在中線上。"
+        },
+        {
+          "start": 1.924,
+          "end": 4.256,
+          "phase": "bad",
+          "text": "偏哪一邊，就能看出旋轉。"
+        },
+        {
+          "start": 4.576,
+          "end": 6.681,
+          "phase": "fix",
+          "text": "棘突偏左，是轉向右。"
+        },
+        {
+          "start": 7.001,
+          "end": 8.852,
+          "phase": "fix",
+          "text": "往左轉，轉回正面。"
+        },
+        {
+          "start": 9.172,
+          "end": 11.18,
+          "phase": "pass",
+          "text": "棘突偏右，是轉向左。"
+        },
+        {
+          "start": 11.5,
+          "end": 13.348,
+          "phase": "pass",
+          "text": "往右轉，轉回正面。"
+        }
+      ]
+    },
+    "neck_soft_ap_tilt": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_tilt.mp3",
+      "duration": 14.1,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.244,
+          "phase": "bad",
+          "text": "頸部要直，不要斜一邊。"
+        },
+        {
+          "start": 2.563,
+          "end": 4.84,
+          "phase": "bad",
+          "text": "歪哪一邊，要看病人的頭。"
+        },
+        {
+          "start": 5.16,
+          "end": 6.785,
+          "phase": "fix",
+          "text": "頭歪向病人的右側。"
+        },
+        {
+          "start": 7.105,
+          "end": 9.241,
+          "phase": "fix",
+          "text": "往左扶，扶到頸部變直。"
+        },
+        {
+          "start": 9.561,
+          "end": 11.197,
+          "phase": "pass",
+          "text": "頭歪向病人的左側。"
+        },
+        {
+          "start": 11.517,
+          "end": 13.65,
+          "phase": "pass",
+          "text": "往右扶，扶到頸部變直。"
+        }
+      ]
+    },
+    "neck_soft_ap_breath": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_breath.mp3",
+      "duration": 9.455,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.903,
+          "phase": "bad",
+          "text": "慢慢吸氣的時候曝光。"
+        },
+        {
+          "start": 2.223,
+          "end": 4.269,
+          "phase": "fix",
+          "text": "吐氣時，氣柱會變窄。"
+        },
+        {
+          "start": 4.589,
+          "end": 6.667,
+          "phase": "pass",
+          "text": "吞口水，影像會模糊。"
+        },
+        {
+          "start": 6.987,
+          "end": 9.005,
+          "phase": "pass",
+          "text": "曝光前，先練習一次。"
+        }
+      ]
+    },
+    "neck_soft_ap_airway": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_airway.mp3",
+      "duration": 10.483,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.255,
+          "phase": "bad",
+          "text": "氣道裡有空氣，比較黑。"
+        },
+        {
+          "start": 2.575,
+          "end": 5.044,
+          "phase": "fix",
+          "text": "它在中線，和頸椎疊在一起。"
+        },
+        {
+          "start": 5.364,
+          "end": 7.688,
+          "phase": "pass",
+          "text": "順著暗的直條，看到氣管。"
+        },
+        {
+          "start": 8.008,
+          "end": 10.033,
+          "phase": "pass",
+          "text": "椎間隙也暗，不要認錯。"
+        }
+      ]
+    },
+    "neck_soft_ap_exposure": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_exposure.mp3",
+      "duration": 9.103,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.119,
+          "phase": "bad",
+          "text": "先看頸部兩側的軟組織。"
+        },
+        {
+          "start": 2.439,
+          "end": 4.065,
+          "phase": "fix",
+          "text": "再看氣柱清不清楚。"
+        },
+        {
+          "start": 4.385,
+          "end": 6.735,
+          "phase": "pass",
+          "text": "只有骨頭清楚，不算合格。"
+        },
+        {
+          "start": 7.055,
+          "end": 8.653,
+          "phase": "pass",
+          "text": "要用軟組織的條件。"
+        }
+      ]
+    },
+    "neck_soft_ap_foreign": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_foreign.mp3",
+      "duration": 9.336,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.215,
+          "phase": "bad",
+          "text": "AP 的氣道，疊著頸椎。"
+        },
+        {
+          "start": 2.535,
+          "end": 4.296,
+          "phase": "fix",
+          "text": "異物可能被頸椎擋住。"
+        },
+        {
+          "start": 4.616,
+          "end": 6.347,
+          "phase": "pass",
+          "text": "依醫囑，加照側位。"
+        },
+        {
+          "start": 6.667,
+          "end": 8.886,
+          "phase": "pass",
+          "text": "有沒有異物，由醫師判定。"
+        }
+      ]
+    },
+    "neck_soft_ap_review": {
+      "audio": "audio/neck_soft_ap/neck_soft_ap_review.mp3",
+      "duration": 9.202,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.006,
+          "phase": "bad",
+          "text": "兩張片，先找氣柱。"
+        },
+        {
+          "start": 2.326,
+          "end": 4.141,
+          "phase": "fix",
+          "text": "再往下，找到氣管。"
+        },
+        {
+          "start": 4.461,
+          "end": 6.05,
+          "phase": "pass",
+          "text": "最後看下顎的位置。"
+        },
+        {
+          "start": 6.37,
+          "end": 8.752,
+          "phase": "pass",
+          "text": "側位看前後，AP 看左右。"
+        }
+      ]
+    }
+  },
+  "neck_soft_lateral": {
+    "neck_soft_lateral_marker": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_marker.mp3",
+      "duration": 9.85,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.185,
+          "phase": "bad",
+          "text": "先看側標，片上有 R。"
+        },
+        {
+          "start": 2.505,
+          "end": 4.726,
+          "phase": "fix",
+          "text": "再看投照名稱，是側位。"
+        },
+        {
+          "start": 5.046,
+          "end": 7.088,
+          "phase": "pass",
+          "text": "頭和頸，都要擺真側位。"
+        },
+        {
+          "start": 7.408,
+          "end": 9.4,
+          "phase": "pass",
+          "text": "曝光前，先核對醫囑。"
+        }
+      ]
+    },
+    "neck_soft_lateral_coverage": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_coverage.mp3",
+      "duration": 7.348,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.877,
+          "phase": "bad",
+          "text": "上面，要看到顱底。"
+        },
+        {
+          "start": 2.197,
+          "end": 4.086,
+          "phase": "fix",
+          "text": "順著氣柱，往下看。"
+        },
+        {
+          "start": 4.406,
+          "end": 6.897,
+          "phase": "pass",
+          "text": "下面，要看到頸根部的氣管。"
+        }
+      ]
+    },
+    "neck_soft_lateral_center": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_center.mp3",
+      "duration": 9.059,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.691,
+          "phase": "bad",
+          "text": "先找到 C4 的高度。"
+        },
+        {
+          "start": 2.011,
+          "end": 4.541,
+          "phase": "fix",
+          "text": "射束水平，對準這裡的氣道。"
+        },
+        {
+          "start": 4.861,
+          "end": 6.465,
+          "phase": "pass",
+          "text": "距離一百八十公分。"
+        },
+        {
+          "start": 6.785,
+          "end": 8.609,
+          "phase": "pass",
+          "text": "肩膀放低，再曝光。"
+        }
+      ]
+    },
+    "neck_soft_lateral_safety": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_safety.mp3",
+      "duration": 8.565,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.634,
+          "phase": "bad",
+          "text": "疑似會厭炎，不要強迫躺下。"
+        },
+        {
+          "start": 2.954,
+          "end": 5.425,
+          "phase": "fix",
+          "text": "保持坐直，不要讓病人緊張。"
+        },
+        {
+          "start": 5.745,
+          "end": 8.115,
+          "phase": "pass",
+          "text": "先停下來，馬上通知醫師。"
+        }
+      ]
+    },
+    "neck_soft_lateral_chin": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_chin.mp3",
+      "duration": 11.509,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.234,
+          "phase": "bad",
+          "text": "下顎角蓋住了上段的氣道。"
+        },
+        {
+          "start": 2.554,
+          "end": 3.923,
+          "phase": "bad",
+          "text": "這是下巴太低了。"
+        },
+        {
+          "start": 4.243,
+          "end": 6.619,
+          "phase": "fix",
+          "text": "疑似頸椎外傷，先問醫師。"
+        },
+        {
+          "start": 6.939,
+          "end": 9.353,
+          "phase": "pass",
+          "text": "可以動，就把下巴稍微抬高。"
+        },
+        {
+          "start": 9.673,
+          "end": 11.059,
+          "phase": "pass",
+          "text": "下顎角就離開了。"
+        }
+      ]
+    },
+    "neck_soft_lateral_rotation": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_rotation.mp3",
+      "duration": 14.573,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.573,
+          "phase": "bad",
+          "text": "左右關節柱，要前後重疊。"
+        },
+        {
+          "start": 2.893,
+          "end": 4.953,
+          "phase": "bad",
+          "text": "前後分開，就是旋轉。"
+        },
+        {
+          "start": 5.273,
+          "end": 6.997,
+          "phase": "fix",
+          "text": "離板側的肩膀偏前。"
+        },
+        {
+          "start": 7.317,
+          "end": 9.591,
+          "phase": "fix",
+          "text": "往後轉，轉到前後重疊。"
+        },
+        {
+          "start": 9.911,
+          "end": 11.524,
+          "phase": "pass",
+          "text": "離板側的肩膀偏後。"
+        },
+        {
+          "start": 11.844,
+          "end": 14.123,
+          "phase": "pass",
+          "text": "往前轉，轉到前後重疊。"
+        }
+      ]
+    },
+    "neck_soft_lateral_tilt": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_tilt.mp3",
+      "duration": 14.534,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.195,
+          "phase": "bad",
+          "text": "左右關節柱，要一樣高。"
+        },
+        {
+          "start": 2.515,
+          "end": 4.64,
+          "phase": "bad",
+          "text": "上下分開，就是頭歪了。"
+        },
+        {
+          "start": 4.96,
+          "end": 7.015,
+          "phase": "fix",
+          "text": "頭歪向板，左右不等高。"
+        },
+        {
+          "start": 7.335,
+          "end": 9.461,
+          "phase": "fix",
+          "text": "往離板側扶，扶到等高。"
+        },
+        {
+          "start": 9.781,
+          "end": 11.78,
+          "phase": "pass",
+          "text": "頭歪離板，也會不等高。"
+        },
+        {
+          "start": 12.1,
+          "end": 14.084,
+          "phase": "pass",
+          "text": "往板側扶，扶到等高。"
+        }
+      ]
+    },
+    "neck_soft_lateral_shoulder": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_shoulder.mp3",
+      "duration": 9.569,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.683,
+          "phase": "bad",
+          "text": "先看肩膀的上緣。"
+        },
+        {
+          "start": 2.003,
+          "end": 4.364,
+          "phase": "fix",
+          "text": "再看頸根部，有沒有被擋住。"
+        },
+        {
+          "start": 4.684,
+          "end": 6.776,
+          "phase": "pass",
+          "text": "擋住了，就是肩膀太高。"
+        },
+        {
+          "start": 7.096,
+          "end": 9.119,
+          "phase": "pass",
+          "text": "肩膀放鬆，往後往下。"
+        }
+      ]
+    },
+    "neck_soft_lateral_prevertebral": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_prevertebral.mp3",
+      "duration": 10.039,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 1.54,
+          "phase": "bad",
+          "text": "它在頸椎的前面。"
+        },
+        {
+          "start": 1.86,
+          "end": 4.238,
+          "phase": "fix",
+          "text": "上段比較薄，下段比較厚。"
+        },
+        {
+          "start": 4.558,
+          "end": 6.887,
+          "phase": "pass",
+          "text": "變寬，先查姿勢和呼吸。"
+        },
+        {
+          "start": 7.207,
+          "end": 9.588,
+          "phase": "pass",
+          "text": "是不是腫脹，由醫師判讀。"
+        }
+      ]
+    },
+    "neck_soft_lateral_airway": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_airway.mp3",
+      "duration": 8.22,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.458,
+          "phase": "bad",
+          "text": "先找舌骨，在下顎的下方。"
+        },
+        {
+          "start": 2.778,
+          "end": 5.381,
+          "phase": "fix",
+          "text": "會厭在舌骨後方，伸進氣道。"
+        },
+        {
+          "start": 5.701,
+          "end": 7.77,
+          "phase": "pass",
+          "text": "再順著氣柱，往下看。"
+        }
+      ]
+    },
+    "neck_soft_lateral_calcium": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_calcium.mp3",
+      "duration": 10.518,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.1,
+          "phase": "bad",
+          "text": "左窗是另一位病人的片。"
+        },
+        {
+          "start": 2.42,
+          "end": 4.964,
+          "phase": "fix",
+          "text": "先找舌骨，再看黃圈的白點。"
+        },
+        {
+          "start": 5.284,
+          "end": 7.445,
+          "phase": "pass",
+          "text": "這種白點，可能是鈣化。"
+        },
+        {
+          "start": 7.765,
+          "end": 10.068,
+          "phase": "pass",
+          "text": "是不是異物，由醫師判讀。"
+        }
+      ]
+    },
+    "neck_soft_lateral_review": {
+      "audio": "audio/neck_soft_lateral/neck_soft_lateral_review.mp3",
+      "duration": 9.23,
+      "voice": "zh-TW-HsiaoChenNeural",
+      "rate": "+4%",
+      "gap_sec": 0.32,
+      "cues": [
+        {
+          "start": 0.12,
+          "end": 2.006,
+          "phase": "bad",
+          "text": "兩張片，先找氣柱。"
+        },
+        {
+          "start": 2.326,
+          "end": 4.141,
+          "phase": "fix",
+          "text": "再往下，找到氣管。"
+        },
+        {
+          "start": 4.461,
+          "end": 6.051,
+          "phase": "pass",
+          "text": "最後看下顎的位置。"
+        },
+        {
+          "start": 6.371,
+          "end": 8.78,
+          "phase": "pass",
+          "text": "側位的氣道，沒有疊到頸椎。"
         }
       ]
     }

@@ -138,7 +138,7 @@
       const on=opt.film?(lateral?'range':'lat'):key,left=(lateral?'側臥':'仰臥')+'骨模 · 未配準';
       return {mode:'inspect',...opt,...(opt.move?{motionSec:1.2}:opt.moves?{motionSec:.9}:{}), // two corrections per chapter: finish, then rest before the next line
         
-        id:id+'_'+String(i+1).padStart(2,'0'),name,en,question,check,action,lines,note:extra+'示意，未校正。待放射師審訂。',
+        id:id+'_'+String(i+1).padStart(2,'0'),name,en,question,check,action,lines,note:extra+'待放射師審訂。',
         lateral,posture,layer:50,group:i<4?'setup':i<9?'turn':'review',filmKey:on,
         marks:marks.split(' ').map(k=>k.split('+').map(n=>points[on][n])),
         from:'觀察',to:'核對',label:'觀察順序',key:name,left,motionView:left,draftSeconds:Math.ceil(lines.flat().join('').length/4)+2,refs};
@@ -150,7 +150,7 @@
       rawNote:'Case courtesy of Daniel J Bell, Radiopaedia.org, rID: 66293 · CC BY-NC-SA 3.0',
       refFilm:'Case courtesy of Daniel J Bell, Radiopaedia.org，rID 66293。40 歲女性，作者判讀第一尾椎骨折，無移位。正面與側位為同一次檢查。限非商業教學。原圖未改，另疊導讀引線。'+(lateral?'第 04 章的範圍片為 Jmarchn，Wikimedia Commons，CC BY-SA 3.0，另一位病人。':''),
       refModel:'BodyParts3D © DBCLS · CC BY 4.0。腰椎、骨盆、薦骨與雙腿。尾骨和薦骨是同一塊網格，不能單獨動。與原片未配準。',
-      reviewNote:'示意，未校正。標準、角度、修正方向與側位主片的旋轉判定，經使用者（放射師）2026-12-23 確認，引線位置 2026-12-24 確認。其餘教材內容待審訂。',
+      reviewNote:'標準、角度、修正方向與側位主片的旋轉判定，經使用者（放射師）2026-12-23 確認，引線位置 2026-12-24 確認。其餘教材內容待審訂。',
       references:Object.fromEntries(refs.map(k=>[k,references[k]])),sourceLinks:refs,allRefKeys:refs,layers:['骨色','分色','聚焦'],
       viewLabels:{front:'投照方向',back:'對側看',angle:'斜看射束',side:lateral?'從腹側看':'從左側看',high:'頭端看'},
       comparison:{src:pair.src,width:pair.width,height:pair.height,filmTitle:pair.title,filmAlt:pair.alt,current:film.title,other:pair.title,

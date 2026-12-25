@@ -145,8 +145,9 @@
       const pill=(x,y,text,size,stroke,fill)=>{const bw=[...text].length*size+16;x=Math.max(bw/2+3,Math.min(w-bw/2-3,x));
         return '<rect x="'+(x-bw/2)+'" y="'+(y-size*.95)+'" width="'+bw+'" height="'+size*1.9+'" rx="'+size*.9+'" style="stroke:'+stroke+'"/><text x="'+x+'" y="'+(y+size*.36)+'" text-anchor="middle" style="font-size:'+size+'px;fill:'+fill+'">'+text+'</text>'};
       const supine=fault()==='supine'&&shown<.5;
-      // On a phone the player already shows this note in the same corner.
-      let out=w<500&&document.body.dataset.guided==='true'?'':pill(w/2,14,(supine?'仰臥':'左側臥')+' · 示意，未校正',12,'#5bdfda','#9fe9e6');
+      // On a phone the player's own label fills this corner.
+      const phone=document.body.dataset.guided==='true'&&w<500;
+      let out=phone?'':pill(w/2,14,supine?'仰臥':'左側臥',12,'#5bdfda','#9fe9e6');
       const small=Math.max(11,Math.min(14,w/30));
       if(topic.gauge){
         // Spinous tips against the line through the vertebral bodies.
@@ -165,7 +166,7 @@
         const [key,dx,dy]=item,[name,v,inLoop]=spots[key];
         if((key==='gas'&&gas.scale.y<.05)||(key==='pad'&&!pad.visible))continue;
         const owner=inLoop?loop:key==='plate'?plate:key==='beam'?beam:key==='tip'||key==='spine'?lumbar[2].mesh:['skin','pad','bed'].includes(key)?root:key==='liver'?parts.find(p=>p.kind==='liver').mesh:key==='dome'?parts.find(p=>p.kind==='diaphragm').mesh:body;
-        const [x,y]=on(owner,inLoop||v),lx=x+dx*w,ly=Math.max(36,Math.min(h-46,y+dy*h));
+        const [x,y]=on(owner,inLoop||v),lx=x+dx*w,low=phone&&lx-[...name].length*small/2-8<102?h-46-small:h-46,ly=Math.max(phone?48:36,Math.min(low,y+dy*h));
         out+='<path d="M'+x+' '+y+'L'+lx+' '+ly+'"/><circle cx="'+x+'" cy="'+y+'" r="3"/>'+pill(lx,ly,name,small,'#ffd48c','#ffdf9a');
       }
       const said=topic.corrections?(phase?topic.corrections[phase]:''):topic.fault;

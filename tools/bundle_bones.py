@@ -100,6 +100,14 @@ BUNDLES = {
     }),
     'right_wrist': ('rightWrist_anatomy.js', 'rightWrist', 15, one_side('right', WRIST)),
     'shoulder': ('shoulder_anatomy.js', 'shoulder', 3, one_side('right', ('humerus', 'scapula', 'clavicle'))),
+    # What the soft tissue neck lessons add below the skull. skull-neck.js uses these kinds.
+    # The hyoid is listed twice with the same shape, so one file is named.
+    'neck': ('neck_anatomy.js', 'neck', 13, {
+        'spine': ['atlas', 'axis', *(n + ' cervical vertebra' for n in ORDINALS[2:7]), 'first thoracic vertebra'],
+        'hyoid': ['hyoid bone@FJ3201'],
+        'trachea': ['trachea'],
+        'chest': ['manubrium', *both(['clavicle'])],
+    }),
     # Kinds are the colour groups used by skull-model.js.
     'skull': ('skull_anatomy.js', 'skull', 15, {
         'vault': ['frontal bone', 'right parietal bone', 'left parietal bone', 'occipital bone'],
@@ -133,7 +141,9 @@ def rows():
 @functools.cache
 def mesh(name):
     # Require a unique mesh, never the first entry under a compound FMA concept.
-    entry, = [r for r in rows() if r['name'] == name]
+    # "name@file" picks one file when the concept lists several.
+    name, _, wanted = name.partition('@')
+    entry, = [r for r in rows() if r['name'] == name and wanted in ('', r['element file id'])]
     file_id = entry['element file id']
     with zipfile.ZipFile(SOURCE / 'partof_BP3D_4.0_obj_99.zip') as archive:
         obj = archive.read(f'partof_BP3D_4.0_obj_99/{file_id}.obj')
@@ -157,7 +167,7 @@ def pack(parts, prefix):
             file_id, xyz, indices = mesh(name)
             if kind == 'kidney' or prefix == 'knee':
                 assert all((x > 0) == name.startswith('left') for x in xyz[::3])
-            items.append([name, kind, len(xyz), len(indices), file_id])
+            items.append([name.partition('@')[0], kind, len(xyz), len(indices), file_id])
             data.extend(struct.pack('<%dh' % len(xyz), *xyz))
             data.extend(struct.pack('<%dH' % len(indices), *indices))
     payload = (f'// {ATTRIBUTION}.\n'

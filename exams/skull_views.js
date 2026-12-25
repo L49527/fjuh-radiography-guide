@@ -1,0 +1,337 @@
+// Skull AP axial (Towne), submentovertex and Stenvers. Film coordinates are pixels of the original files.
+(function (App) {
+  const camosun = 'https://camosunmrad.opened.ca/wp-content/uploads/sites/2414/2026/01/Camosun-Image-Analysis-Guide-v5-January-2025.pdf#page=51';
+  const dartmouth = 'https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2025/12/DX-Protocol-2025-Updated.pdf#page=';
+  const commons = 'https://commons.wikimedia.org/wiki/File:';
+  const references = {
+    skull_towne:['Hellerhoff · 頭顱 Towne 片',commons+'Foramina_parietalia_in_Schaedelaufnahme_nach_Town_-_53jw.jpg'],
+    skull_towne_license:['CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'],
+    skull_smv:['Badki 等 2023 · Cureus 15(2):e35186，圖 5','https://pmc.ncbi.nlm.nih.gov/articles/PMC10030065/'],
+    skull_smv_license:['CC BY（文章頁未寫版本）','https://pmc.ncbi.nlm.nih.gov/articles/PMC10030065/'],
+    skull_pa:['Nevit Dilmen · 頭顱正面片',commons+'Medical_X-Ray_imaging_GZO04_nevit.jpg'],
+    skull_pa_license:['CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'],
+    skull_lateral:['Tomáš Vendiš · 頭顱側位',commons+'Lat_lebka.jpg'],
+    skull_lateral_license:['CC BY 3.0','https://creativecommons.org/licenses/by/3.0/'],
+    towne:['Camosun College · 30° Towne 影像評估，第 51 頁',camosun],
+    clark:["Clark's Positioning · 頭顱",'https://doctorlib.org/medical/clarks-positioning/8.html'],
+    gate:['Clinical Gate · 頭顱擺位與影像標準','https://clinicalgate.com/2015/05/03/skull-facial-bones-and-paranasal-sinuses/'],
+    r101:['Radiography101 · 頭顱擺位','https://radiography101.org/articles/skull-xray-positioning'],
+    duty:['radtechonduty · 頭顱 SMV','https://www.radtechonduty.com/2013/08/submentovertex-smv-projection-skull.html'],
+    rpSmv:['Radiopaedia · Skull (submentovertex view)','https://radiopaedia.org/articles/skull-submentovertex-view'],
+    protocol:['Dartmouth Health · 頭顱投照，第 38 頁',dartmouth+'38'],
+    protocolSmv:['Dartmouth Health · 顏面骨 90° SMV，第 12 頁',dartmouth+'12'],
+    model:['BodyParts3D · 頭骨','https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html'],
+  };
+
+  const stenversRefs = {
+    skull_stenvers:['Andrew Murphy · Radiopaedia rID 55516','https://radiopaedia.org/cases/55516'],
+    skull_stenvers_license:['CC BY-NC-SA 3.0','https://creativecommons.org/licenses/by-nc-sa/3.0/'],
+    skull_pa:references.skull_pa,
+    skull_pa_license:references.skull_pa_license,
+    clark:references.clark,
+    rad:['Radiopaedia · Temporal bone (Stenvers view)','https://radiopaedia.org/articles/temporal-bone-stenvers-view'],
+    tmuh:['北醫附醫 · Stenvers projection，第 1 頁','https://www.tmuh.org.tw/UploadFile/files/10.pdf'],
+    gund:['Gundersen Health · 頭部擺位說明','https://www.gundersenhealth.org/sites/default/files/imaging-protocol/Imaging-Protocol-XR-Head-Headwork-Positioning-Help.pdf'],
+    ce4rt:['CE4RT · 乳突擺位','https://ce4rt.com/rad-tech-talk/resources/radiographic-positioning-of-the-mastoid-process/'],
+    bones:['Radiography101 · 顳骨擺位','https://radiography101.org/articles/temporal-bones-xray-positioning'],
+    model:references.model,
+  };
+
+  // Every leader line: name, landmark x/y, label x/y, close-up width.
+  const marks = {
+    skull_towne:{
+      vertex:['頭頂',440,45,640,170,90],
+      crest:['枕骨中線',474,610,610,480,260],
+      mastoid:['乳突氣室',130,710,330,900,240],
+      ridgeL:['岩骨嵴',200,652,290,530,260],
+      ridgeR:['岩骨嵴',690,703,620,570,260],
+      foramen:['枕骨大孔上緣',447,781,470,660,240],
+      dorsum:['鞍背',440,818,300,960,170],
+      rimL:['大孔側緣',392,835,240,960,170],
+      rimR:['大孔側緣',498,845,660,960,170],
+      occiput:['枕骨',470,560,620,430,300],
+      suture:['人字縫',172,562,330,440,200],
+      condyle:['下顎髁突',165,900,350,1010,220],
+      outer:['顱骨外緣',845,300,640,220,130],
+      petrous:['岩骨',650,745,640,590,280],
+    },
+    skull_smv:{
+      brow:['額骨前緣',395,187,560,90,200],
+      chin:['頦部參考區',392,222,400,340,220],
+      teeth:['牙齒',345,235,230,330,200],
+      condL:['髁突',150,558,270,470,190],
+      condR:['髁突',588,588,480,480,190],
+      gonL:['下顎角',178,577,290,500,190],
+      gonR:['下顎角',567,597,470,500,190],
+      petL:['岩骨',225,592,330,490,200],
+      petR:['岩骨',505,602,430,490,190],
+      archL:['顴弓',112,430,240,370,200],
+      archR:['顴弓',637,440,520,370,200],
+      foramen:['枕骨大孔',341,622,240,520,150],
+      dens:['齒突',375,608,480,520,160],
+      septum:['鼻中隔',387,340,500,290,260],
+      occiput:['枕骨接近片邊',375,650,400,560,100],
+      side:['顱骨外緣',122,560,260,450,180],
+      calc:['軟組織鈣化',149,289,250,150,160],
+    },
+    skull_stenvers:{
+      rim:['眼眶外緣',222,300,120,200,150],
+      apex:['岩骨尖大概區域',268,330,300,190,130],
+      ridge:['岩骨嵴',440,264,350,170,150],
+      canal:['內耳道',311,364,250,470,120],
+      cells:['乳突氣室',480,290,420,130,140],
+      tip:['乳突尖',478,502,350,540,150],
+      base:['顱底後緣',430,402,330,500,150],
+      outer:['顱骨外緣',527,130,420,70,130],
+    },
+  };
+  // The same landmarks on the two older skull films, for the last chapter of each lesson.
+  const pairs = {
+    skull_towne:{film:'skull_pa',vertex:[1040,125,240],outer:[1655,700,340],petrous:[1270,1250,520]},
+    skull_smv:{film:'skull_lateral',brow:[279,516,380],gonL:[715,1174,340],teeth:[352,1285,360]},
+    skull_stenvers:{film:'skull_pa',rim:[1408,1195,440],ridge:[1270,1250,520],cells:[1560,1290,480]},
+  };
+
+  const faults = {
+    skull_towne_rotation:['鞍背在大孔正中','右側間距較小，臉轉向右 → 往左轉回','左側間距較小，臉轉向左 → 往右轉回'],
+    skull_towne_chin:['鞍背在枕骨大孔內','下巴太高，鞍背高於大孔 → 收下巴','下巴太低，鞍背太低 → 抬下巴'],
+    skull_towne_beam:['射束往尾側 30°','角度不足，鞍背高於大孔 → 加大尾側角','角度太大，鞍背太低 → 減少尾側角'],
+    skull_smv_extension:['頦部和額骨前緣重疊','仰頭不足，頦部退到後方 → 再後仰','仰頭過度，頦部伸到前方 → 頭收回'],
+    skull_smv_tilt:['兩側髁突到外緣等距','右側較窄，頭頂歪向左 → 頭頂扶正','左側較窄，頭頂歪向右 → 頭頂扶正'],
+    skull_smv_rotation:['中線平行片子邊緣','下巴偏向病人右側 → 往左轉回','下巴偏向病人左側 → 往右轉回'],
+    skull_stenvers_rotation:['眼眶外緣和岩骨尖分開','靠太近，旋轉不足 → 臉再轉向對側','離太遠，旋轉過度 → 臉往受檢側轉回'],
+    skull_stenvers_chin:['岩骨和枕骨分開','離顱底後緣太遠，下巴太高 → 收下巴','太靠近顱底後緣，下巴太低 → 抬下巴'],
+    skull_stenvers_beam:['射束往頭側 12°','角度不足，離得太遠 → 加大頭側角','角度太大，靠得太近 → 減少頭側角'],
+    skull_stenvers_tell:['左右、上下的距離都對','左右靠太近，旋轉不足 → 臉再轉向對側','上下靠太近，下巴太低 → 抬下巴'],
+  };
+  const single = {
+    skull_towne_oml:['下巴還沒收','OML 垂直於板'],
+    skull_towne_stiff:['下巴收不下來','射束和 OML 夾 30°'],
+    skull_smv_ioml:['頭還沒仰夠','IOML 平行於板'],
+    skull_smv_stiff:['脖子仰不夠','射束垂直於 IOML'],
+    skull_stenvers_turn:['臉還朝正前方','臉轉向對側 45°'],
+  };
+
+  // [slug, name, English, group, view, marks, question, check, action, note, refs, captions, paired]
+  const lessons = {
+    skull_towne:[
+      ['marker','AP 方向與中線','AP direction and midline','position','side',['crest','foramen','dorsum'],
+        '射束從哪一面進去？','病人後腦靠板。射束從額頭進，從枕部出，所以是 AP。','先看枕骨中線，再往下找枕骨大孔和鞍背。',
+        '這張片沒有側標，不能從片子判斷左右。骨模從側面看，左邊是臉。',['skull_towne','clark'],
+        ['先看枕骨中線。','往下找枕骨大孔。','再找裡面的鞍背。']],
+      ['coverage','頭頂、枕骨與顱底','Coverage','position','front',['vertex','occiput','mastoid'],
+        '整個枕骨都有入片嗎？','上面要有頭頂，下面要到顱底。枕骨、兩側岩骨和乳突都要入片。','由上往下看，再比兩側。有切邊就重新對中心，再調整照野。',
+        '這張片下方還看得到下顎髁突。頭顱 Towne 的下界以顱底為準。',['towne','clark','protocol'],
+        ['先看頭頂有沒有切到。','再看整個枕骨。','最後看兩側乳突。']],
+      ['center','中心：眉間上方 6 公分','Centring','position','side',['vertex','foramen','mastoid'],
+        '射束要從哪裡進去？','射束往尾側 30°，從眉間上方約 6 公分進去。','先摸到眉間，沿中線往上量約 6 公分，再對中心。',
+        'Clark’s 寫 5 公分。中心點在額頭上，這張片看不出來，要在現場確認。',['towne','gate','r101','clark'],
+        ['先摸到眉間。','沿中線往上約 6 公分。','頭頂到顱底都要入片。']],
+      ['oml','收下巴，OML 垂直於板','Orbitomeatal line','position','side',['foramen','dorsum','ridgeR'],
+        '後腦靠板就夠了嗎？','OML 是外眼角到外耳道的連線。它要垂直於板。','後腦靠板後，從側面看 OML。前端偏高就收下巴，直到 OML 垂直於板。',
+        '從片上看不到 OML，要在現場確認。也可以讓 IOML 垂直於板，射束改用 37°。',['clark','gate','r101'],
+        ['OML 是外眼角到外耳道的連線。','前端偏高，就要收下巴。','收到 OML 垂直於板。']],
+      ['rotation','旋轉：看鞍背偏哪邊','Rotation','fault','front',['dorsum','rimL','rimR'],
+        '鞍背在枕骨大孔的正中嗎？','標準是鞍背到大孔兩側等距。右側間距較小，是臉轉向病人右側。左側間距較小，是臉轉向病人左側。','臉轉向右，就往左轉回。臉轉向左，就往右轉回。轉到兩側一樣寬。',
+        '判斷方向的來源只有 Camosun，骨模試算的方向相同。',['towne','clark','gate']],
+      ['chin','下巴：看鞍背高低','Chin position','fault','side',['foramen','dorsum','ridgeR'],
+        '鞍背在枕骨大孔的哪裡？','標準是鞍背落在枕骨大孔內。鞍背高於大孔，是下巴太高。鞍背太低，是下巴太低。','下巴太高就收下巴。下巴太低就抬下巴。調到 OML 垂直於板。',
+        '射束角也會造成同一個樣子。先查 OML，再查管球角度。',['towne','r101','clark']],
+      ['beam','射束角：頭不動，查管球','Beam angle','fault','side',['foramen','dorsum','petrous'],
+        'OML 已經垂直，鞍背還是不對？','標準是尾側 30°。角度不足，鞍背會高於大孔。角度太大，鞍背會太低，大孔內還會看到 C1 後弓。','頭不要動。角度不足就加大尾側角。角度太大就減少尾側角。調回 30°。',
+        '骨模沒有 C1，後弓只能在片上看。Radiography101 寫的是 C1 前弓，本課採用 Clark’s 的後弓。',['towne','clark','r101']],
+      ['stiff','下巴收不下來怎麼辦','Limited neck flexion','fault','side',['ridgeL','foramen','ridgeR'],
+        '病人的下巴收不下來？','標準是射束和 OML 夾 30°。大孔沒有露在岩骨嵴上方，多半是下巴沒收到底。','不要強迫病人低頭。頭停住，加大尾側角，讓射束和 OML 仍夾 30°。',
+        '這個做法只有 Clark’s 一個來源。角度加大，影像變形也會變大。',['clark'],
+        ['下巴收不下來，OML 就不垂直。','不要強迫病人低頭。','加大尾側角，和 OML 仍夾 30°。']],
+      ['foramen','枕骨大孔與鞍背','Foramen magnum and dorsum sellae','anatomy','front',['foramen','dorsum','rimR'],
+        '怎麼找到鞍背？','先找兩側岩骨中間的枕骨大孔。鞍背在大孔裡面，是一條短的橫線。','先找大孔的上緣，再看裡面的橫線，最後看側緣。',
+        '骨模從射束方向看，畫出大孔和鞍背的位置。',['towne','clark','protocol'],
+        ['先找枕骨大孔的上緣。','裡面的短橫線是鞍背。','再看大孔的側緣。']],
+      ['ridge','兩側岩骨嵴','Petrous ridges','anatomy','front',['ridgeL','ridgeR','mastoid'],
+        '兩側岩骨對稱嗎？','兩側岩骨嵴的高度和寬度要接近。外側是蜂窩狀的乳突氣室。','先比兩側岩骨嵴，再往外看乳突。',
+        '這張片畫面右側的岩骨嵴較低，目測約 4°，頭可能有側傾。放射師同意繼續當標準片。',['gate','r101','protocol'],
+        ['先看一側的岩骨嵴。','再比另一側。','往外看乳突氣室。']],
+      ['detail','枕骨、人字縫與清晰度','Occipital bone and sharpness','anatomy','front',['occiput','suture','outer'],
+        '枕骨和骨縫清楚嗎？','枕骨是 Towne 的重點。人字縫和顱骨外緣要銳利。','髮夾和活動假牙先取下。邊緣都模糊，先想到移動。固定頭部，暫停呼吸，再曝光。',
+        '這張片中間上方的兩個小圓洞是頂骨孔。來源寫是偶然發現，沒有病理意義。',['clark','gate','skull_towne'],
+        ['先看枕骨。','再找旁邊的人字縫。','最後看顱骨外緣。']],
+      ['review','和 PA 對照','Compare with the PA','anatomy','front',['vertex','outer','petrous'],
+        '同一個地標在 PA 的哪裡？','PA 的岩骨在眼眶內。Towne 的岩骨在枕骨大孔兩旁。','先在 Towne 找到地標，再切到局部放大看 PA。',
+        '兩張片來自不同作者，不是同一組影像。Towne 是 AP，PA 片來源沒有寫方向。',['skull_towne','skull_pa'],
+        ['先找頭頂。','再看顱骨外緣。','最後比岩骨的位置。'],true],
+    ],
+    skull_smv:[
+      ['marker','方向：下巴下方進，頭頂出','Submentovertex direction','position','side',['chin','teeth','foramen'],
+        '射束從哪裡進，從哪裡出？','脖子後仰，頭頂靠板。射束從下巴下方進，從頭頂出。','先看片子上方的頦部和牙齒，再往下找枕骨大孔。',
+        '這張片沒有側標。文章寫病灶在右臉，病灶在畫面左側，由此推得畫面左側是病人右側。',['skull_smv','clark','protocolSmv'],
+        ['片子上方是下巴和牙齒。','射束從下巴下方進。','往下找枕骨大孔。']],
+      ['safety','先排除頸椎外傷，再看照野','Neck safety and coverage','position','front',['brow','side','occiput'],
+        '可以請病人後仰嗎？','懷疑頸椎受傷，或還沒排除，就不要做。照野要包含下顎、兩側顱骨外緣和枕骨。','先問外傷史，看醫囑。有疑慮就停下來，回報醫師。後仰時疼痛，也要停。',
+        '這張片的枕骨後方被切掉，不能當照野的標準。',['r101','duty','gate'],
+        ['頸椎沒確認，就不要後仰。','再看額骨和顱骨兩側。','這張片的枕骨被切到。']],
+      ['center','中心：兩側下顎角的中點','Centring','position','front',['gonL','gonR','foramen'],
+        '中心要對哪裡？','射束垂直於 IOML，中心在兩側下顎角的中點。','先摸到兩側下顎角，在中間對中心。再確認兩側顱骨外緣都在照野內。',
+        'Clark’s 寫的中心是兩側外耳道的中點。Radiopaedia 寫頦點下方 4 公分。',['gate','r101','duty','clark','rpSmv'],
+        ['先摸到一側的下顎角。','再摸另一側。','中點就是中心。']],
+      ['ioml','IOML 平行於板','Infraorbitomeatal line','position','side',['brow','chin','petR'],
+        '頭要仰到什麼程度？','IOML 是眶下緣到外耳道的連線。它要平行於板。','頭頂靠板後，從側面看 IOML。還沒平行，就請病人再慢慢後仰。',
+        '這個姿勢很不舒服。先準備好設備，再請病人後仰。Clark’s 用 OML 平面當基準。',['gate','r101','duty','clark'],
+        ['IOML 是眶下緣到外耳道的連線。','先備好設備，再請病人後仰。','仰到 IOML 平行於板。']],
+      ['extension','仰頭：看頦部和額骨','Neck extension','fault','side',['brow','chin','condL'],
+        '頦部和額骨前緣有重疊嗎？','標準是頦部和額骨前緣重疊，髁突在岩骨前方。頦部退到額骨後方，是仰頭不足。頦部伸到額骨前方，是仰頭過度。','仰頭不足，就再後仰。仰頭過度，就把頭收回一點。調到 IOML 平行於板。',
+        '這張片的頦部和額骨前緣沒有完全重疊。Radiopaedia 的標準是頦部在篩竇稍前方。太前面就收回，太後面就再後仰，和骨模試算的方向相同。頦部和牙齒重疊，只標大概區域。',['duty','gate','r101','rpSmv']],
+      ['tilt','側傾：比兩側髁突','Tilt','fault','front',['condL','condR','side'],
+        '兩側髁突到顱骨外緣一樣寬嗎？','標準是左右等距。右側較窄，是頭頂歪向病人左側。左側較窄，是頭頂歪向病人右側。','把頭頂扶正，讓正中矢狀面垂直於板。',
+        'Radiopaedia 寫右側間距變大，是頭歪向右，和骨模試算的方向相同。它量的是下顎枝，本課量髁突。',['gate','duty','rpSmv']],
+      ['rotation','旋轉：中線斜一邊','Rotation','fault','front',['septum','dens','foramen'],
+        '中線有沒有平行片子的邊緣？','標準是下巴朝正上方，中線和片子邊緣平行。中線斜一邊，就是頭在板上轉了。','看下巴偏向哪一側，就往反方向轉回。轉到中線和片子邊緣平行。',
+        '下巴往哪一邊偏，片子上看得到。現場再核對一次病人的左右。',['gate','protocolSmv']],
+      ['stiff','脖子仰不夠怎麼辦','Limited neck extension','fault','side',['brow','chin','petL'],
+        '病人仰不到位？','標準是射束垂直於 IOML。頭仰不夠，IOML 就沒有平行於板。','不要強迫後仰。頭停住，轉射束，讓它垂直於 IOML。',
+        '直立時，板也可以跟著調整角度。',['gate','duty','r101','rpSmv'],
+        ['仰不夠，IOML 就沒有平行。','不要強迫病人後仰。','轉射束，讓它垂直於 IOML。']],
+      ['condyle','髁突與岩骨','Condyles and petrous bones','anatomy','front',['condL','petL','condR'],
+        '髁突在岩骨的哪一邊？','髁突要在岩骨的前方。片子上，前方就是上方。','先找一側的髁突，再往下找岩骨，最後比另一側。',
+        '這張片的髁突和下顎角很靠近。圓突是下顎角，外側的斜邊是髁突。',['gate','r101','duty'],
+        ['先找一側的髁突。','下方較白的是岩骨。','再比另一側的髁突。']],
+      ['foramen','枕骨大孔、齒突與鼻中隔','Foramen magnum and midline','anatomy','front',['foramen','dens','septum'],
+        '顱底的中線怎麼找？','枕骨大孔在中線上，裡面看得到齒突。往上接到鼻中隔。卵圓孔和棘孔要左右對稱。','先找枕骨大孔，再看齒突，沿中線往上看鼻中隔。',
+        '這張片的卵圓孔和棘孔不容易辨認，所以沒有標。骨模沒有頸椎，齒突只在原片上看。',['gate','clark','duty'],
+        ['先找枕骨大孔。','裡面是齒突。','往上接到鼻中隔。']],
+      ['detail','顴弓、清晰度與異物','Zygomatic arches and artefacts','anatomy','front',['archL','archR','calc'],
+        '兩側顴弓看得到嗎？','兩側顴弓在顱骨外側，要左右對稱。骨緣要銳利。','耳環和活動假牙先取下。邊緣都模糊，先想到移動。固定頭部，暫停呼吸，再曝光。',
+        '黑色箭頭是原圖就有的。箭頭指的是右臉血管瘤內的鈣化，不是骨頭。',['r101','duty','skull_smv'],
+        ['先看一側的顴弓。','再比另一側。','箭頭指的是軟組織鈣化。']],
+      ['review','和側位對照','Compare with the lateral','anatomy','front',['brow','gonL','teeth'],
+        '同一個地標在側位的哪裡？','額骨、下顎角和牙齒，在兩張片都找得到。','先在 SMV 找到地標，再切到局部放大看側位。',
+        '兩張片來自不同作者，不是同一組影像。側位放大的是下顎枝後緣，下顎角就在它下方。',['skull_smv','skull_lateral'],
+        ['先找額骨前緣。','再找下顎角。','最後看牙齒。'],true],
+    ],
+    skull_stenvers:[
+      ['marker','受檢側與側標','Side and marker','position','high',['cells','rim','tip'],
+        '這張片照的是哪一側？','受檢側的顴骨靠板，臉轉向對側。片上看得最清楚的岩骨和乳突，就是受檢側。','曝光前先核對醫囑和側標。兩側都要照時，左右各照一張，分開標示。',
+        '這張片沒有 R 或 L 側標。病例頁寫的是左側外耳道。骨模也用左側示範，從上往下看，下方是臉。',['skull_stenvers','gund','ce4rt'],
+        ['先找受檢側的乳突。','眼眶在另一邊，臉轉向對側。','這張片沒有側標，要查病例紀錄。']],
+      ['coverage','照野：乳突到岩骨尖','Coverage','position','front',['tip','cells','apex'],
+        '受檢側的岩骨都入片了嗎？','外側要有乳突和乳突尖，內側要到岩骨尖。','由外往內看。有切邊就重新對中心，再調整照野。',
+        '岩骨尖和其他骨頭重疊，引線只標大概區域。',['clark','gund'],
+        ['先看外側的乳突尖。','再看乳突氣室。','往內要到岩骨尖。']],
+      ['center','中心與射束','Centring and beam','position','back',['tip','ridge','apex'],
+        '射束要從哪裡進去？','射束從後面往前打，向頭側 12°。中心在枕外粗隆和離板側 EAM 的中點。','先摸到枕外粗隆，再找離板側的 EAM，在中間對中心。',
+        '中心點在後腦，片上看不出來，要在現場確認。骨模從背後看。中心的寫法來自 Clark’s。',['clark','tmuh','rad'],
+        ['先摸到枕外粗隆。','再找離板側的 EAM。','兩點的中點，就是中心。']],
+      ['turn','臉轉向對側 45°','45-degree rotation','position','high',['rim','apex','ridge'],
+        '為什麼要轉 45°？','岩骨是斜的。臉轉向對側 45°，受檢側岩骨就接近平行於板。','額頭、鼻子和受檢側顴骨靠板。正中矢狀面和板夾 45°，OML 前端抬高 5°。',
+        '每個人的岩骨角度不同。這副骨模轉 45° 後，和板還差約 14°。Clark’s 寫轉向受檢側，本課依放射師確認，臉轉向對側。',['clark','gund','ce4rt'],
+        ['岩骨在頭裡面是斜的。','臉朝正前方，岩骨就會縮短。','臉轉向對側四十五度。']],
+      ['rotation','旋轉：看眼眶外緣','Rotation','fault','front',['rim','apex','ridge'],
+        '眼眶外緣和岩骨尖分開嗎？','標準是岩骨呈側影，眼眶外緣不蓋住岩骨尖。靠太近，是旋轉不足。離太遠，岩骨也變短，是旋轉過度。','旋轉不足，臉再轉向對側。旋轉過度，臉往受檢側轉回。轉到 45°。',
+        '岩骨側影的標準有來源。兩種偏差的樣子由骨模推得，放射師同意採用。單看片子量不出轉了幾度。',['clark','gund','bones']],
+      ['chin','下巴：看岩骨和枕骨','Chin position','fault','side',['ridge','base','canal'],
+        '岩骨嵴和顱底後緣分得開嗎？','標準是岩骨和枕骨分開。離得太遠，是下巴太高。靠得太近，是下巴太低。','下巴太高就收下巴。下巴太低就抬下巴。調到 OML 前端抬高 5°。',
+        '分開的標準有來源。兩種偏差的樣子由骨模推得，放射師同意採用。射束角也會造成同一個樣子，先查 OML。',['clark','bones']],
+      ['beam','射束角：頭不動，查管球','Beam angle','fault','side',['ridge','base','canal'],
+        'OML 已經對了，距離還是不對？','標準是頭側 12°。角度不足，岩骨嵴會離顱底後緣太遠。角度太大，會靠得太近。','頭不要動。角度不足就加大頭側角。角度太大就減少頭側角。調回 12°。',
+        '有些資料寫向足側 10° 到 15°。本課依放射師確認，用向頭側 12°。偏差的樣子由骨模推得。',['clark','tmuh','rad','gund']],
+      ['tell','分辨旋轉和下巴','Rotation or chin','fault','front',['rim','base','apex'],
+        '岩骨看不清楚，先查哪裡？','左右的距離看旋轉，上下的距離看下巴。兩個都對，岩骨才看得完整。','先比眼眶外緣和岩骨尖。再比岩骨嵴和顱底後緣。一次只改一項。',
+        '兩種偏差由骨模推得，放射師同意採用。上下的距離不對，還要查射束角。',['clark','bones']],
+      ['ridge','岩骨嵴與眼眶外緣','Petrous ridge and orbital rim','anatomy','front',['ridge','apex','rim'],
+        '怎麼順著找岩骨？','岩骨嵴從乳突上方開始，往內側斜下來，走向岩骨尖。眼眶外緣在更內側。','從外側清楚的一段開始，順著往內找。',
+        '岩骨嵴靠內側的一段和其他骨頭重疊。弓狀隆起也是標準要看的構造，這張片認不清楚，所以沒有標。',['bones','clark','skull_stenvers'],
+        ['先看外側的岩骨嵴。','順著往內到岩骨尖。','更內側是眼眶外緣。']],
+      ['canal','內耳道','Internal acoustic canal','anatomy','front',['ridge','canal','apex'],
+        '內耳道在哪裡？','內耳道在岩骨的內側半，是一條橫的、比較透亮的帶。','先找岩骨嵴，再往內下方找橫的透亮帶。看不清楚，就回頭查旋轉、下巴和射束角。',
+        '位置由放射師在這張片上指定。旁邊還有別的透亮區，不要認錯。骨模看不到內耳道。',['rad','tmuh','bones'],
+        ['先找岩骨嵴。','往內下方，這條透亮帶是內耳道。','再往內就是岩骨尖。']],
+      ['detail','乳突氣室、乳突尖與清晰度','Mastoid and sharpness','anatomy','front',['cells','tip','outer'],
+        '乳突氣室的隔間清楚嗎？','乳突氣室像蜂窩，隔間要銳利。乳突尖和顱骨外緣要清楚。','耳環、髮夾和助聽器先取下。邊緣都模糊，先想到移動。固定頭部，再曝光。',
+        '半規管也是標準要看的構造，這張片認不清楚，所以沒有標。骨模沒有氣室。',['tmuh','clark','bones'],
+        ['先看乳突氣室。','再看乳突尖。','最後看顱骨外緣。']],
+      ['review','和 PA 對照','Compare with the PA','anatomy','front',['rim','ridge','cells'],
+        '同一個地標在 PA 的哪裡？','PA 的岩骨疊在眼眶裡。Stenvers 的岩骨移到眼眶外側，整條攤開。','先在 Stenvers 找到地標，再切到局部放大看 PA。',
+        '兩張片來自不同作者，不是同一組影像。',['skull_stenvers','skull_pa'],
+        ['先找眼眶外緣。','再比岩骨的位置。','最後看乳突氣室。'],true],
+    ],
+  };
+
+  const groups = [
+    {id:'position',label:'擺位與照野'},
+    {id:'fault',label:'Criteria｜偏差與修正'},
+    {id:'anatomy',label:'骨性地標與細節'},
+  ];
+
+  function drawLandmark({t,choice,W,stroke,circle,drawLabel,mint,navy}) {
+    const [x,y,,name] = t.roi[choice], [tx,ty] = t.roiLandmarks[choice];
+    const weight = W/400, color = choice === 1 ? '#ffbf59' : mint;
+    stroke('M'+x+' '+y+'L'+tx+' '+ty,color,2.5*weight);
+    circle(x,y,5*weight,navy,2*weight,color);
+    drawLabel(tx,ty,name,color,navy,20*weight);
+    if (t.corrections) return {kind:'inspect',label:['看標準','修正第一種偏差','修正第二種偏差'][choice]};
+    if (t.to) return {kind:'inspect',label:[t.from,'調整中',t.to][choice]};
+  }
+
+  function topic(exam,[slug,name,en,group,view,keys,question,check,action,note,refs,lines,paired]) {
+    const id = exam+'_'+slug, corrections = faults[id], ends = single[id];
+    const list = keys.map(key => marks[exam][key]);
+    const spoken = lines || corrections.map(text => text.replace(' → ','，')+'。');
+    return {
+      id,group,name,en,question,check,action,note,refs,view,layer:0,
+      lines:spoken,label:corrections || ends ? '修正步驟' : '解剖地標',
+      key:[...new Set(list.map(m => m[0]))].join(' → '),
+      roi:list.map(([label,x,y,,,span]) => [x,y,span,label]),
+      roiLandmarks:list.map(([,,,tx,ty]) => [tx,ty]),
+      left:paired ? '左窗放大另一張片的相同地標。' : '左窗放大右側引線指向的地標。',
+      ...(paired && {pairRoi:keys.map(key => pairs[exam][key])}),
+      ...(corrections || ends ? {motionSec:({skull_stenvers_tell:1,skull_stenvers_rotation:0.9,skull_stenvers_chin:1.1,skull_towne_oml:1.05,skull_smv_ioml:1.05})[id] || 1.6} : {mode:'inspect'}),
+      ...(corrections && {corrections,from:corrections[1].split(' → ')[0],to:corrections[2].split(' → ')[0]}),
+      ...(ends && {from:ends[0],to:ends[1]}),
+      motionView:'頭骨模型 · '+({side:'從側面看',high:'從上往下看',back:'從背後看'}[view] || '從射束方向看'),
+    };
+  }
+
+  const setup = {
+    skull_towne:{
+      width:916,height:1098,label:'Towne',position:'AP 軸位，尾側 30°',caption:'頭骨模型 · 從射束方向看',
+      overview:'先確認 OML、中心和射束角，再用鞍背在枕骨大孔的位置判斷偏差，最後看岩骨和枕骨。',
+      rawNote:'Hellerhoff · Wikimedia Commons · CC BY-SA 3.0 · 公開 JPEG',
+      refFilm:'來源以德文註明為 Towne 頭顱攝影，頂骨孔是偶然發現，沒有病理意義。日期 2018-09-23。射束角、中心、體位與側別沒有紀錄。',
+      pairName:'PA',pairWidth:1974,pairHeight:2486,button:'Towne／PA 對照',
+    },
+    skull_smv:{
+      width:750,height:703,label:'SMV',position:'頭頂靠板，射束垂直 IOML',caption:'頭骨模型 · 從射束方向看',
+      overview:'先排除頸椎外傷，再確認 IOML 和中心，用頦部、髁突和中線判斷偏差，最後看顱底和顴弓。',
+      rawNote:'Badki 等 2023 · Cureus 圖 5 · CC BY · 公開 JPEG',
+      refFilm:'22 歲男性，右臉血管瘤。這不是正常片，原圖有箭頭，枕骨後方被切掉。射束角、中心與體位沒有紀錄。',
+      pairName:'側位',pairWidth:1616,pairHeight:1760,button:'SMV／側位對照',
+    },
+    skull_stenvers:{
+      width:629,height:630,ext:'png',label:'Stenvers',position:'PA 斜位，頭轉 45°，頭側 12°',caption:'頭骨模型 · 從射束方向看',
+      overview:'先確認受檢側、45° 旋轉和射束角，再用眼眶外緣和顱底後緣判斷偏差，最後看岩骨嵴、內耳道和乳突。',
+      rawNote:'Andrew Murphy · Radiopaedia rID 55516 · CC BY-NC-SA 3.0 · 公開 PNG',
+      refFilm:'病例頁寫左側外耳道找異物，沒有看到確定的異物。片上沒有側標。旋轉角、射束角與中心沒有紀錄。',
+      pairName:'PA',pairWidth:1974,pairHeight:2486,button:'Stenvers／PA 對照',refs:stenversRefs,front:'射束方向',
+      review:'標準、題目、修正方向、配音稿、引線與第 05 到 08 章的 3D 動態已由放射師確認（2026-12-24 定稿），內耳道位置由放射師指定。',
+    },
+  };
+  for (const [id,s] of Object.entries(setup)) {
+    const {title,en} = App.getItem(id), pair = pairs[id].film;
+    App.registerExam(id,{
+      id,title,en,model:'skull',position:s.position,overview:s.overview,modelCaption:s.caption,
+      viewLabels:{front:s.front || (id === 'skull_towne' ? '射束方向' : '下方（射束方向）'),back:'背面',side:'側面',angle:'斜前方',high:'上方'},
+      filmTitle:'頭顱 '+s.label+' · 公開原片',filmSrc:'assets/'+id+'_film.'+(s.ext || 'jpg'),filmWidth:s.width,filmHeight:s.height,
+      filmAlt:'頭顱 '+s.label+' X 光影像',rawNote:s.rawNote,refFilm:s.refFilm,
+      refModel:'BodyParts3D 頭骨 15 個網格，沒有頸椎和下排牙齒。與原片未配準，偏差角度只供示意。',
+      reviewNote:s.review || '標準、題目、修正方向、配音稿、主要引線與教材內容已由放射師確認（2026-12-24）。',
+      references:s.refs || references,sourceLinks:[id,id+'_license',pair,pair+'_license','model'],allRefKeys:Object.keys(s.refs || references),
+      comparison:{
+        src:'assets/'+pair+'_film.jpg',width:s.pairWidth,height:s.pairHeight,
+        other:s.pairName,current:s.label,order:['current','other'],
+        button:s.button,title:'頭顱 '+s.label+' 與 '+s.pairName+' 對照',
+        note:'兩張片來自不同作者，不是同一組影像。各片顯示倍率獨立。',
+      },
+      groups,topics:lessons[id].map(row => topic(id,row)),drawProjection:drawLandmark,
+    });
+  }
+})(window.XrayApp);

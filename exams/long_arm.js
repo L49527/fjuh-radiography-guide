@@ -87,7 +87,7 @@
       rawNote:'Nevit Dilmen · CC BY-SA 3.0 · 2011',
       refFilm:'Nevit Dilmen，Wikimedia Commons，2011 年，' + (forearm ? lesson.film : lesson.film + '、' + pair.film) + '。等比縮成 982 × 1200，保留全幅、方向和 R 標記，另加標註。作者沒有寫投照方向、年齡或診斷，也沒有說是正常片。投照方向依影像判斷，待放射師核對。',
       refModel:'右側肱骨、橈骨、尺骨' + (forearm ? '、腕骨與掌骨' : '、肩胛骨與鎖骨') + '。彎肘軸和前臂旋轉軸由骨面量出，骨模與原片來源不同，未配準。修正章節的角度放大示意。',
-      reviewNote:'示意未校正。' + {forearm_ap:'原片選用', forearm_lateral:'第 09 章搜尋區', humerus_ap:'第 05、07、09 章的待判斷項目', humerus_lateral:'第 05 章搜尋區'}[id] + '經放射師確認（2026-12-23），其餘待審訂。', references, sourceLinks, allRefKeys:[...keys,...sourceLinks],
+      reviewNote:{forearm_ap:'原片選用', forearm_lateral:'第 09 章搜尋區', humerus_ap:'第 05、07、09 章的待判斷項目', humerus_lateral:'第 05 章搜尋區'}[id] + '經放射師確認（2026-12-23），其餘待審訂。', references, sourceLinks, allRefKeys:[...keys,...sourceLinks],
       layers:['骨色','分色','聚焦'], viewLabels:lesson.viewLabels, extraViews:{outside:'外側看',frontOblique:'內側斜看'},
       groups:[{id:'position',label:'方向與照野'},{id:'alignment',label:lateral && forearm ? '旋轉與高低' : '旋轉與關節'},{id:'review',label:'細節與對照'}],
       topics:topics.map((t,i) => ({

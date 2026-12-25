@@ -279,7 +279,7 @@
     id: 'chest_pa',
     title: '胸部後前位',
     en: 'Chest PA',
-    subtitle: '成人站立 · 男性白模 · 未校正',
+    subtitle: '成人站立 · 男性白模',
     model: 'chest-pa',
     drawProjection,
     filmSrc: window.XRAY_DATA?.chestPaFilmDataUrl || 'assets/chest_pa_film.png',

@@ -113,14 +113,24 @@ async function run() {
         };
         window.voiceObserver = new MutationObserver(inspect);
         voiceObserver.observe(document.querySelector('#subtitleOverlay'),{subtree:true,attributes:true,childList:true});
-        if (['lspine','coccyx','calcaneus'].includes(exam.model)) {
-          const svg = document.querySelector({lspine:'#lumbarLabels',calcaneus:'#calcaneusLabels'}[exam.model] || '#thoracicLabels');
+        if (['lspine','coccyx','calcaneus','merchant'].includes(exam.model)) {
+          const svg = document.querySelector({lspine:'#lumbarLabels',calcaneus:'#calcaneusLabels',merchant:'#merchantLabels'}[exam.model] || '#thoracicLabels');
           window.poseObserver?.disconnect();
           window.poseObserver = new MutationObserver(()=>{
             const {topic,phase,progress} = svg.dataset;
             if (topic!==document.body.dataset.topic || phase==='0' || !+progress) return;
             const sample = {time:media.currentTime,progress:+progress};
             (window.log.actions[topic+'/'+phase/2] ||= {first:sample}).last = sample;
+          });
+          poseObserver.observe(svg,{attributes:true});
+        }
+        if (exam.model === 'skull') {
+          const svg = document.querySelector('[data-skull-guides]'), keys = ['yaw','pitch','roll','beam','jaw','slide','shift','rise','ahead'];
+          window.poseObserver?.disconnect();
+          window.log.poses = [];
+          window.poseObserver = new MutationObserver(()=>{
+            const topic = document.body.dataset.topic, pose = keys.map(k=>svg.dataset[k]).join(' '), last = window.log.poses.at(-1);
+            if (last?.topic !== topic || last.pose !== pose) window.log.poses.push({topic,time:media.currentTime,pose});
           });
           poseObserver.observe(svg,{attributes:true});
         }
@@ -135,7 +145,7 @@ async function run() {
           if(!media.ended && media.currentTime < media.duration-.1) console.log('Voice: PAUSED OUTSIDE at '+media.currentTime.toFixed(2)+' '+media.getAttribute('src'));
         },opts);
         media.addEventListener('error',()=>window.log.errors.push(media.error?.message || 'audio error'),opts);
-        return exam.topics.map(t=>({id:t.id,moves:!!t.corrections,single:!!t.move,double:!!t.move2,startPhase:t.startPhase,fault:t.fault,error:t.error,...XraySubtitles[exam.id][t.id]}));
+        return exam.topics.map(t=>({id:t.id,moves:!!t.corrections,skull:exam.model==='skull' && !!t.motionSec,motionFirst:t.motionFirst,single:!!t.move,double:!!t.move2,startPhase:t.startPhase,fault:t.fault,error:t.error,...XraySubtitles[exam.id][t.id]}));
       });
       const duration = expected.reduce((sum,e)=>sum+e.duration,0)/rate; // wall-clock seconds
       for (let i = 0; i < 6 && parseFloat(await q('#speedToggle').textContent()) !== rate; i++) await q('#speedToggle').click();
@@ -165,8 +175,17 @@ async function run() {
         assert(a.first.offset*sign > Math.abs(t.error)*.5,'direction '+why);
         assert(a.last.progress===1 && Math.abs(a.last.offset)<.01 && a.settled<=said.end+.05,'criterion '+why);
       }
+      // Head lessons: the fault is held until the correction is spoken, then the pose moves.
+      for(const t of expected.filter(t=>t.skull)) for(const phase of t.moves?['fix','pass']:['pass']) {
+        const cues = t.cues.filter(c=>c.phase===phase), poses = observed.poses.filter(p=>p.topic===t.id);
+        const from = cues.find(c=>c.actionStart!=null)?.actionStart ?? (t.moves && !t.motionFirst ? cues.at(-1) : cues[0]).start;
+        const early = poses.filter(p=>p.time>cues[0].start+.4 && p.time<from-.05), moved = poses.filter(p=>p.time>=from-.05 && p.time<=cues.at(-1).end+.3);
+        const why = t.id+' '+phase+' from '+from+' '+JSON.stringify([early.slice(0,2),moved[0],moved.at(-1)]);
+        assert(!early.length,'moved before the correction '+why);
+        assert(moved.length>3 && moved[0].time-from<.5,'motion onset '+why);
+      }
       for(const t of expected) for(const c of t.cues) {
-        if(!c.actionStart || id.startsWith('standing_knee_') || id.startsWith('calcaneus_')) continue;
+        if(!c.actionStart || t.skull || id.startsWith('standing_knee_') || id.startsWith('calcaneus_') || id === 'knee_merchant') continue;
         const i = c.phase==='fix'?1:2;
         const a = observed.actions[t.id+'/'+(i/2)];
         if (id.startsWith('lspine_') || id.startsWith('coccyx_')) {
@@ -191,9 +210,9 @@ async function run() {
         const said=t.cues.filter(c=>c.phase==='pass').at(-1), a=observed.actions[t.id+'/1'];
         assert(a && a.first.time-said.start>-.05 && a.first.time-said.start<.5 && a.last.progress===1, t.id+' pass motion '+JSON.stringify(a));
       }
-      // Calcaneus: each fault is held until its correction is spoken, then settles on the criterion.
-      if(id.startsWith('calcaneus_')) for(const t of expected.filter(t=>t.fault)) for(const i of t.double?[1,2]:[t.startPhase]) {
-        const said=t.cues.find(c=>c.phase===['bad','fix','pass'][i]), a=observed.actions[t.id+'/'+i/2], from=said.actionStart??said.start;
+      // Calcaneus and Merchant: each fault is held until its correction is spoken, then settles on the criterion.
+      if(id.startsWith('calcaneus_') || id === 'knee_merchant') for(const t of expected.filter(t=>t.fault)) for(const i of t.double?[1,2]:[t.startPhase]) {
+        const said=t.cues.filter(c=>c.phase===['bad','fix','pass'][i]).at(id === 'knee_merchant' ? -1 : 0), a=observed.actions[t.id+'/'+i/2], from=said.actionStart??said.start;
         assert(a && a.first.time-from>-.05 && a.first.time-from<.5 && a.last.progress===1, t.id+' motion '+i+' '+JSON.stringify(a)+' '+from);
       }
       assert.deepEqual(observed.chapters.map(c=>c.topic),expected.map(c=>c.id),id);

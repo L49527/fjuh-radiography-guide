@@ -62,7 +62,7 @@ async function layout({page,go,resize,shot,click,q,free,playing,settle}) {
       const inspect = () => page.evaluate(()=>{
         const rect = el=>el.getBoundingClientRect();
         const hit = (a,b)=>a.right>b.left+1 && a.left<b.right-1 && a.bottom>b.top+1 && a.top<b.bottom-1;
-        const els = Array.from(document.querySelectorAll('#jointExpand,#playerTopbar button,#guidedBar button,#timecode,#chapterTimeline,#playerBigPlay,.player-corner-label,#volumeSlider,#subtitleOverlay,#kneeLabels g rect,#elbowLabels g rect,#rightWristLabels g rect,#wristLabels g rect,#shoulderLabels g rect')).filter(el=>{
+        const els = Array.from(document.querySelectorAll('#jointExpand,#playerTopbar button,#playerCredit,#guidedBar button,#timecode,#chapterTimeline,#playerBigPlay,.player-corner-label,#volumeSlider,#subtitleOverlay,#kneeLabels g rect,#elbowLabels g rect,#rightWristLabels g rect,#wristLabels g rect,#shoulderLabels g rect')).filter(el=>{
           const b=rect(el);
           return b.width && b.height && getComputedStyle(el).opacity!=='0';
         });
@@ -113,6 +113,7 @@ async function layout({page,go,resize,shot,click,q,free,playing,settle}) {
   assert.equal(issues.length,0);
 }
 async function run() {
+  await exercise('credit',credit);
   await exercise('foot',foot);
   await exercise('ankle',ankle);
   await exercise('annotations',annotations);
@@ -137,13 +138,75 @@ async function run() {
 }
 run().catch(e=>{console.error(e);process.exitCode=1;});
 
+// The source and the terms of use stay on screen in every chapter, on every
+// screen size, and also after the controls hide themselves.
+async function credit({page,go,q,txt,click,resize,playing}) {
+  const notice='僅供輔大醫院影像醫學科內部使用，不得作商業用途';
+  await page.goto(base);
+  await q('#regionDialog[open]').waitFor();
+  assert((await txt('#regionDialog .region-use')).includes(notice));
+  const checkLessons=async (tab,list)=>{
+    for (const id of list) {
+      await tab.goto(base+'#'+id);
+      await tab.waitForSelector('body[data-exam="'+id+'"][data-ready=yes]');
+      const issues=await tab.evaluate(()=>{
+        const out=[], source=document.querySelector('.credit-source'), film=document.querySelector('#playerFilmCredit');
+        const n=XrayApp.exams[document.body.dataset.exam].topics.length;
+        for (let i=0;i<n;i++) {
+          if (!/CC|公共領域/.test(film.textContent)||film.textContent.includes('待補')||!film.textContent.includes(' · ')) out.push([i+1,film.textContent]);
+          if (source.scrollWidth>source.clientWidth||source.offsetTop<0||source.parentElement.scrollHeight>source.parentElement.clientHeight) out.push([i+1,'cut',film.textContent]);
+          document.querySelector('#nextBtn').click();
+        }
+        return out;
+      });
+      assert.deepEqual(issues,[],id);
+    }
+  };
+  const all=[...ids,...drafts], tabs=await Promise.all([0,1,2].map(async ()=>{
+    const tab=await page.context().browser().newPage({viewport:{width:320,height:680}});
+    await tab.context().setOffline(true);
+    return tab;
+  }));
+  // Every lesson on the narrowest phone, split over three tabs. Then the lessons with two authors on wider screens.
+  await Promise.all(tabs.map((tab,n)=>checkLessons(tab,all.filter((_,i)=>i%3===n))));
+  for (const [w,h] of [[820,1180],[667,375],[1366,768]]) {
+    await tabs[0].setViewportSize({width:w,height:h});
+    await checkLessons(tabs[0],['skull_pa','sinus_waters','coccyx_lat','skull_stenvers']);
+  }
+  await Promise.all(tabs.map(tab=>tab.close()));
+  await go('coccyx_lat');
+  const chapter=async (i,name)=>{
+    await click('#chaptersToggle');
+    await click('.drawer-chapter-item[data-index="'+i+'"]');
+    await playing(true);
+    assert((await txt('#playerFilmCredit')).startsWith(name),name);
+  };
+  await chapter(3,'Jmarchn');
+  await chapter(4,'Daniel J Bell');
+  await page.waitForSelector('body[data-controls-idle=true]');
+  for (const [w,h] of [[1366,768],[390,844],[667,375]]) {
+    await resize(w,h);
+    assert(await page.evaluate(()=>{
+      const bar=document.querySelector('#playerCredit'), b=bar.getBoundingClientRect(), s=document.querySelector('#subtitleOverlay').getBoundingClientRect();
+      return getComputedStyle(bar).opacity==='1' && b.height>0 && b.bottom<=innerHeight+.5 && (!s.height||s.bottom<=b.top);
+    }),'credit hidden or covered at '+w);
+    assert.equal((await txt('.credit-use')).trim(),notice);
+  }
+  await click('#playerCredit');
+  await q('#referencesDialog[open]').waitFor();
+  await playing(false);
+  assert((await txt('#referencesDialog .use-notice')).includes(notice));
+  assert((await q('#refCredits a').count())>0);
+  await click('#referencesDialog [data-close]');
+}
+
 async function bench({page,go,wait,q,free,txt,attr,click,shot,settle,mode,playing}) {
   await go('knee_ap');
   await free();
   if(await attr('#autoPlayToggle','aria-pressed')==='true')await click('#autoPlayToggle');
   assert.equal(await attr('#autoPlayToggle','aria-pressed'),'false');
   const n = await page.evaluate(()=>[XrayApp.groups.length,XrayApp.catalog.length,Object.keys(XrayApp.exams).length]);
-  assert.deepEqual(n,[7,69,ids.length+drafts.length]);
+  assert.deepEqual(n,[7,82,ids.length+drafts.length]);
   // Reuse the reference canvas so repeated pixel reads choose the same raster
   // path as the app's persistent lens (Chromium can switch GPU to CPU).
   await page.evaluate(()=>{
@@ -229,14 +292,19 @@ async function bench({page,go,wait,q,free,txt,attr,click,shot,settle,mode,playin
           if (t.pairRoi && t.drawDetail) {
             // A second film with its own leader line: right film, square and unflipped crop
             // inside the film, and nothing but the leader line and its label on top.
+            // The whole film may also be shown, centred with bars, at one scale for both axes.
             const [src,x,y,w,h,...to]=drawn.at(-1)||[];
             const ok=!!src&&[el('otherFilm'),el('extraFilm')].includes(src)&&src.naturalWidth>0;
             verify(ok,t.id+' pair '+value+' film');
             if(ok){
-              verify(w>0&&w===h&&to.join()==='0,0,600,600',t.id+' pair '+value+' shape');
+              const near=(a,b)=>Math.abs(a-b)<.01,k=600/Math.max(w,h),[tx,ty,tw,th]=to;
+              const whole=x===0&&y===0&&w===src.naturalWidth&&h===src.naturalHeight&&near(tw,w*k)&&near(th,h*k)&&near(tx,(600-w*k)/2)&&near(ty,(600-h*k)/2);
+              verify(w>0&&(w===h&&to.join()==='0,0,600,600'||whole),t.id+' pair '+value+' shape');
               verify(x>=0&&y>=0&&x+w<=src.naturalWidth&&y+h<=src.naturalHeight,t.id+' pair '+value+' bounds');
               const twin=window.expectedCrop.getContext('2d');
-              twin.drawImage(src,x,y,w,h,0,0,600,600);
+              twin.fillStyle='#02050a';
+              twin.fillRect(0,0,600,600);
+              twin.drawImage(src,x,y,w,h,...to);
               const expected=twin.getImageData(0,0,600,600).data,seen=lensCtx.getImageData(0,0,600,600).data;
               let marked=0;
               for(let k=0;k<expected.length;k+=4)if(expected[k]!==seen[k]||expected[k+1]!==seen[k+1]||expected[k+2]!==seen[k+2])marked++;
@@ -397,10 +465,10 @@ async function flow({page,go,wait,q,txt,attr,click,shot,free,mode,playing,resize
   assert.equal(await q('#roiSelect').inputValue(),'1');
   await key('Space');
   await playing(false);
-  await move(11,2);
+  await move(11,3);
   await topic('knee_ap',11);
   await playing(false);
-  assert.equal(await txt('#subtitleText'),scripts.knee_ap[11].cues[2].text);
+  assert.equal(await txt('#subtitleText'),scripts.knee_ap[11].cues[3].text);
   assert.equal(await q('#roiSelect').inputValue(),'2');
   await key('c');
   assert(await q('#subtitleOverlay').isHidden());
@@ -483,6 +551,9 @@ async function isolation({page,go,wait,q,txt,attr,click,shot,free,playing,resize
   await go('knee_ap');
   await click('#playerBigPlay');
   await q('#subtitleOverlay').waitFor();
+  // Every listed item has a lesson, so add a sample one to test the pending page.
+  const addPending=()=>page.evaluate(()=>XrayApp.catalog.push({id:'pending_sample',group:'chest',title:'測試項目',shortTitle:'Sample',en:'Sample',keywords:[]}));
+  await addPending();
   // Verify guided 2D SVG body map region explorer and disabled pending items.
   await click('#playerRegionBtn');
   await q('#regionDialog[open]').waitFor();
@@ -514,14 +585,14 @@ async function isolation({page,go,wait,q,txt,attr,click,shot,free,playing,resize
   await click('#runAllBtn');
   await go('knee_ap');
   assert(await q('#hipLabels').isHidden());
-  await page.goto(base+'#chest_ap');
-  await page.waitForSelector('body[data-exam=chest_ap][data-film=pending]');
+  await page.goto(base+'#pending_sample');
+  await page.waitForSelector('body[data-exam=pending_sample][data-film=pending]');
   assert(await q('#pendingOverlay').isVisible());
   assert.equal(await txt('#pendingTag'),'待補');
   for (const sel of ['#filmImg','#otherFilm','#currentFilm','#chapterAudio']) assert.equal(await attr(sel,'src'),null,sel);
   for (const sel of ['#overviewRows','#printRefs','#compareNote','#refFilm','#refCredits','#subtitleText','#refLinks']) assert.equal(await txt(sel),'',sel);
   for (const sel of ['#playerCompare','#kneeLabels','#hipLabels','#subtitleOverlay','#guidedBar','#playerBigPlay']) assert(await q(sel).isHidden(),sel);
-  await shot('pending-chest-ap');
+  await shot('pending-sample');
   await click('#pendingBackBtn');
   await wait('knee_ap');
   await playing(false);
@@ -594,6 +665,7 @@ async function isolation({page,go,wait,q,txt,attr,click,shot,free,playing,resize
   assert.equal((await q('#otherFilm').boundingBox()).y,(await q('#currentFilm').boundingBox()).y);
   await click('#compareDialog [data-close]');
   await free();
+  await addPending(); // the reload above cleared the first one
   const pending=await page.evaluate(()=>XrayApp.catalog.filter(e=>!XrayApp.exams[e.id]&&!e.lessonHref).map(e=>e.id));
   assert(pending.length>0);
   await click('#regionTrigger');

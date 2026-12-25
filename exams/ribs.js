@@ -94,7 +94,7 @@
       const [name,question,check,action,extra,lines]=row.slice(0,6).map(say),opt=row[7];
       return {view:'front',mode:'inspect',...opt,...(opt.fault?{fault:say(opt.fault)}:{}),
         id:id+'_'+String(i+1).padStart(2,'0'),name,en:'Ribs '+P,question,check,action,lines,oblique:P,
-        note:extra+'示意，未校正。待放射師審訂。',marks:row[6].split(' ').map(k=>k.split('+').map(n=>points[j][n])),
+        note:extra+'待放射師審訂。',marks:row[6].split(' ').map(k=>k.split('+').map(n=>points[j][n])),
         layer:50,group:['setup','turn','review'][Math.floor(i/4)],motionSec:1.2,motionView:'立位胸廓骨模 · 未配準',
         from:'觀察',to:'核對',label:'觀察順序',key:name,left:'立位胸廓骨模 · 未配準',
         draftSeconds:Math.ceil(lines.flat().join('').length/4)+2,refs:keys};
@@ -106,7 +106,7 @@
       rawNote:'Case courtesy of Dalia Ibrahim, Radiopaedia.org, rID: 210356 · CC BY-NC-SA 3.0',
       refFilm:'Case courtesy of Dalia Ibrahim, Radiopaedia.org，rID 210356，病例 Normal ribs series。兩張片由使用者於 2026-12-23 提供，頁面上的投照標題待核對。限非商業教學。原圖未改，另疊導讀引線。',
       refModel:'BodyParts3D © DBCLS · CC BY 4.0。C7 至 L1、十二對肋骨、胸骨、肋軟骨與橫膈。沒有肩胛骨與上臂，與原片未配準。',
-      reviewNote:'示意，未校正。待放射師審訂。',references,sourceLinks:keys,allRefKeys:keys,layers:['骨色','分色','聚焦'],
+      reviewNote:'待放射師審訂。',references,sourceLinks:keys,allRefKeys:keys,layers:['骨色','分色','聚焦'],
       viewLabels:{front:'投照方向',back:'背側看',angle:'斜看射束',side:'側面看',high:'頭端看'},
       comparison:{src:src(1-j),width:size[1-j][0],height:size[1-j][1],current:P,other:Q,button:'對照 '+Q,
         title:'肋骨 RAO 與 LAO',note:'保留各片原方向與側標。是否為同一人待確認，不直接量距離。'},

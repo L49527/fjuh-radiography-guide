@@ -2,6 +2,52 @@
 // Each move starts on a fault and returns to the pose where this bone model
 // meets the criterion. Angles are enlarged for teaching.
 (function (App) {
+  // On a phone, labels that would overlap are left out. Landmark names stay first,
+  // then the side sketch, then status words, the result caption and plain bone names.
+  // Hidden sketches and captions stay hidden in that chapter, so they do not blink.
+  // Landmark names return as soon as there is room.
+  let hidden = {key:'',names:new Set()};
+  App.hideOverlaps = function (svg,topicId,w,h) {
+    for (const e of svg.querySelectorAll('[data-overlap-hidden]')) { e.style.visibility = ''; e.removeAttribute('data-overlap-hidden'); }
+    if (document.body.dataset.guided !== 'true' || svg.closest('dialog') || w >= 560) return;
+    const key = [topicId,w,h].join();
+    if (hidden.key !== key) hidden = {key,names:new Set()};
+    const area = e => e.getBoundingClientRect();
+    const hit = (a,b) => a.left < b.right-1 && a.right > b.left+1 && a.top < b.bottom-1 && a.bottom > b.top+1;
+    const hide = e => { e.style.visibility = 'hidden'; e.setAttribute('data-overlap-hidden',''); };
+    const leader = rect => {
+      const dot = rect.previousElementSibling, lead = dot?.previousElementSibling, css = lead?.getAttribute('style');
+      return dot?.tagName === 'circle' && lead?.tagName === 'path' && (!css || /stroke-width:1\.5$/.test(css)) ? [dot,lead] : [];
+    };
+    const kept = ['playerLeftLabel','jointExpand'].map(id => document.getElementById(id)).filter(e => e?.getClientRects().length).map(area);
+    const items = [...svg.querySelectorAll('rect')].filter(r => r.getClientRects().length && r.nextElementSibling?.tagName === 'text').map(rect => {
+      const text = rect.nextElementSibling, name = text.textContent, d = rect.dataset;
+      const caption = 'caption' in d || text.hasAttribute('data-motion-label');
+      const rank = caption ? 3 : rect.closest('[data-bone]') ? 4 : 'inset' in d ? 1 : text.hasAttribute('data-minor') || /^(對齊|重疊|約 90 度|太直|太彎|手腕側位)$/.test(name) ? 2 : 0;
+      return {rect,text,rank,id:caption ? 'caption' : name,box:area(rect)};
+    }).sort((a,b) => a.rank-b.rank);
+    // Points along the turn arrows. A plain bone name under an arrow is left out as well.
+    const arrows = [...svg.querySelectorAll('path[marker-end]')].flatMap(p => { const n = p.getTotalLength(); return Array.from({length:13},(_,i) => p.getPointAtLength(n*i/12)); });
+    const crossed = r => { const [x,y,rw,rh] = ['x','y','width','height'].map(k => +r.getAttribute(k)); return arrows.some(p => p.x > x-3 && p.x < x+rw+3 && p.y > y-3 && p.y < y+rh+3); };
+    for (const {rect,text,rank,id,box} of items) {
+      if (!hidden.names.has(id) && !kept.some(k => hit(box,k)) && !(rank === 4 && crossed(rect))) { kept.push(box); continue; }
+      if (rank) hidden.names.add(id);
+      if (rank === 4) hide(rect.closest('[data-bone]'));
+      else if (rank === 1) {
+        // Names that merely lie over the sketch are not part of it.
+        const names = new Set(items.filter(i => i.rect !== rect).flatMap(i => [i.rect,i.text,...leader(i.rect)]));
+        for (const e of rect.parentNode.children) {
+          if (names.has(e)) continue;
+          const b = area(e);
+          if (b.left >= box.left-2 && b.right <= box.right+2 && b.top >= box.top-2 && b.bottom <= box.bottom+2) hide(e);
+        }
+      } else {
+        hide(rect); hide(text);
+        // A name takes its own thin leader line with it.
+        leader(rect).forEach(hide);
+      }
+    }
+  };
   // Drawing helpers shared by the short and long arm models. They read the projected bones.
   const range = (pts,f) => pts.reduce(([lo,hi],p) => { const v = f(p); return [Math.min(lo,v),Math.max(hi,v)]; },[Infinity,-Infinity]);
   App.armGuideKit = function ({V,move,ok,mesh,camera,w,h,small,color,line,tag,arrowPath,guided}) {
@@ -13,7 +59,7 @@
     const word = (x,y,t,c) => '<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="12"'+(c ? ' style="fill:'+c+'"' : '')+'>'+t+'</text>';
     const s = small ? 38 : 50, bw = s*2+34, x0 = 12, y0 = guided ? 54 : 16;
     const cx = x0+bw/2, ground = y0+s+42;
-    const box = title => '<rect x="'+x0+'" y="'+y0+'" width="'+bw+'" height="'+(s+68)+'" rx="8"/>'+word(cx,y0+17,title);
+    const box = title => '<rect data-inset="" x="'+x0+'" y="'+y0+'" width="'+bw+'" height="'+(s+68)+'" rx="8"/>'+word(cx,y0+17,title);
     const board = line(cx-s-6,ground,cx+s+6,ground,'#8ba3b8',4);
     const push = (x,y,up) => arrowPath('M'+x+' '+(up ? y+13 : y-13)+' L'+x+' '+(up ? y-13 : y+13));
     // Two joints beside the detector. The right-hand joint is the one to move.

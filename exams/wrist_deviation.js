@@ -38,7 +38,7 @@
     rawNote:'Mikael Häggström · CC0 · 原圖分窗',
     refFilm:'同一右腕，原圖左窗為尺偏，右窗為橈偏。依作者說明確認側別與動態舟月不穩。局部影像未提供完整照野或射束角度。',
     refModel:'右腕骨模固定於原始姿勢，供辨認骨名與方向。實際偏移請看原片與同例對照。',
-    reviewNote:'動態舟月不穩個案 · 示意未校正。'+(n?'第 02 章':'第 02、04 章')+'經放射師審訂（2026-12-23），其餘'+'待院內審訂。',references,sourceLinks:['film','cc0','anatomy'],allRefKeys:Object.keys(references),
+    reviewNote:'動態舟月不穩個案。'+(n?'第 02 章':'第 02、04 章')+'經放射師審訂（2026-12-23），其餘'+'待院內審訂。',references,sourceLinks:['film','cc0','anatomy'],allRefKeys:Object.keys(references),
     layers:['骨色','分色','聚焦'],viewLabels:{front:'掌面',back:'手背',angle:'橈側斜看',side:'尺側看',high:'斜上方'},
     extraViews:{outside:'橈側看',frontOblique:'尺側斜看'},
     groups:[{id:'position',label:'偏移方向與定位'},{id:'alignment',label:'照野與腕骨'},{id:'review',label:'細節與動態對照'}],

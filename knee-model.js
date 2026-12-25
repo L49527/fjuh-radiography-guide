@@ -839,7 +839,7 @@
               '<path d="M' + ax + ' ' + (ay - 14) + ' V' + (ay - 44) + '" style="stroke:' + color + ';stroke-width:3.5" marker-end="url(#rotArr)"/>' + tag(ax, ay, '墊高', color);
           }
           const bw = Math.min(w - 24, text.length * size + 28);
-          svg += '<rect x="' + (cx - bw / 2) + '" y="' + (py - 14) + '" width="' + bw + '" height="28" rx="14" style="fill:rgba(8,14,24,0.88);stroke:' + color + ';stroke-width:1.5"/>' +
+          svg += '<rect data-caption="" x="' + (cx - bw / 2) + '" y="' + (py - 14) + '" width="' + bw + '" height="28" rx="14" style="fill:rgba(8,14,24,0.88);stroke:' + color + ';stroke-width:1.5"/>' +
             '<text x="' + cx + '" y="' + (py + 4) + '" text-anchor="middle" font-size="' + size + '" font-weight="600" style="fill:' + color + '">' + text + '</text>';
         } else {
           const isPelvis = id === 'pap_femur';
@@ -850,9 +850,12 @@
             : ok ? (isPelvis ? '雙腿內旋 15°–20° · 股骨頸展開 ✓' : '整腿內旋 15°–20° · 股骨頸展開 ✓')
             : '內旋不足（小轉子突出）→ 整腿內轉';
           const fy = isPelvis ? h * 0.54 : h * 0.58;
+          // The player is always dark, whatever the page theme. The outline keeps the word readable over bone.
+          const ink = document.body.dataset.guided === 'true' || document.documentElement.dataset.theme === 'dark'
+            ? 'fill:' + color + ';paint-order:stroke;stroke:#08111c;stroke-width:3.5px;stroke-linejoin:round' : 'fill:#0a1422';
           const drawArc = (x1, y1, qx, qy, x2, y2, midLabel) =>
             '<path d="M' + x1 + ' ' + y1 + ' Q' + qx + ' ' + qy + ' ' + x2 + ' ' + y2 + '" style="fill:none;stroke:' + color + ';stroke-width:3.2" marker-end="url(#rotArr)"/>' +
-            (midLabel ? '<text x="' + qx + '" y="' + (qy + 16) + '" text-anchor="middle" font-size="' + (small ? 11 : 12.5) + '" font-weight="600" style="fill:' + (document.documentElement.dataset.theme === 'dark' ? color : '#0a1422') + '">' + midLabel + '</text>' : '');
+            (midLabel ? '<text x="' + qx + '" y="' + (qy + 16) + '" text-anchor="middle" font-size="' + (small ? 11 : 12.5) + '" font-weight="600" style="' + ink + '">' + midLabel + '</text>' : '');
           svg = '<defs><marker id="rotArr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">' +
             '<path d="M0,1 L7,4 L0,7 Z" style="fill:' + color + ';stroke:none"/></marker></defs>';
           if (isPelvis) {
@@ -871,7 +874,7 @@
               : drawArc(hx - r, fy, hx, fy + 26, hx + r, fy, ok ? '內旋 15°–20°' : '整腿內轉');
           }
           const bw = Math.min(w - 24, small ? 255 : 296);
-          svg += '<rect x="' + (cx - bw / 2) + '" y="' + (badgeY - 14) + '" width="' + bw + '" height="28" rx="14" fill="rgba(8,14,24,0.88)" stroke="' + color + '" stroke-width="1.5"/>' +
+          svg += '<rect data-caption="" x="' + (cx - bw / 2) + '" y="' + (badgeY - 14) + '" width="' + bw + '" height="28" rx="14" fill="rgba(8,14,24,0.88)" stroke="' + color + '" stroke-width="1.5"/>' +
             '<text x="' + cx + '" y="' + (badgeY + 4) + '" text-anchor="middle" font-size="' + (small ? 11.5 : 13) + '" font-weight="600" fill="' + color + '">' + text + '</text>';
         }
         guides.innerHTML = svg;
@@ -899,6 +902,7 @@
         guides.innerHTML = ankleGuides(ankleMoves[motionTopic.id],camera,w,h,small);
         labels.append(guides);
       }
+      App.hideOverlaps(labels,motionTopic?.id,w,h);
     }
     function ankleGuides(move,camera,w,h,small) {
       const {value,phase} = ankleState;
@@ -1045,7 +1049,7 @@
         svg += arrowPath('M'+x+' '+(y+28)+' Q'+(x+20)+' '+y+' '+x+' '+(y-28));
         guides.dataset.foot = value.toFixed(2);
       }
-      return svg+'<rect x="'+(w-bw)/2+'" y="'+(h-foot)+'" width="'+bw+'" height="28" rx="14" style="fill:rgba(8,14,24,.88);stroke:'+color+';stroke-width:1.5"/>'+
+      return svg+'<rect data-caption="" x="'+(w-bw)/2+'" y="'+(h-foot)+'" width="'+bw+'" height="28" rx="14" style="fill:rgba(8,14,24,.88);stroke:'+color+';stroke-width:1.5"/>'+
         '<text x="'+w/2+'" y="'+(h-foot+19)+'" text-anchor="middle" font-size="'+size+'" font-weight="600" style="fill:'+color+'">'+text+'</text>';
     }
     function hide() {

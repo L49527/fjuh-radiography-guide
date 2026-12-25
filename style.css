@@ -1062,6 +1062,10 @@ input[type="range"]::-moz-range-thumb {
   padding: 0 4px;
 }
 
+.use-notice { font-weight: 600; color: var(--text); }
+.region-use { display: block; color: var(--text); }
+body[data-guided="true"] #regionDialog .region-use { color: #fbdba0; }
+
 /* Dialogs */
 .modal-dialog {
   width: min(760px, calc(100vw - 24px));
@@ -1217,18 +1221,6 @@ input[type="range"]::-moz-range-thumb {
   color: var(--text-muted);
   font-weight: 500;
 }
-.region-warn-pill {
-  display: none;
-  margin-left: 4px;
-  padding: 2px 9px;
-  border-radius: 999px;
-  border: 1px solid rgba(252, 211, 77, 0.28);
-  background: rgba(252, 211, 77, 0.08);
-  color: #fde68a;
-  font-size: 11px;
-  font-weight: 600;
-  white-space: nowrap;
-}
 .region-head-actions {
   display: flex;
   align-items: center;
@@ -1258,10 +1250,6 @@ input[type="range"]::-moz-range-thumb {
   min-height: 60px;
   padding: 10px clamp(16px, 3vw, 32px);
   background: #0e1013;
-}
-.modal-region[data-mode="landing"] .region-warn-pill {
-  display: inline-flex;
-  align-items: center;
 }
 .modal-region[data-mode="landing"] [data-close] {
   display: none;
@@ -1585,9 +1573,6 @@ input[type="range"]::-moz-range-thumb {
   .body-map-svg {
     max-width: 100%;
   }
-  .region-warn-pill {
-    display: none !important;
-  }
   .region-resume-btn {
     font-size: 12px;
     padding: 4px 8px;
@@ -1836,10 +1821,10 @@ input[type="range"]::-moz-range-thumb {
   .compare-foot { padding: 10px; }
 }
 @media (max-width: 619px) {
-  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) #compareLayoutToggle { display: inline-flex; }
-  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) #compareDialog .dialog-actions { flex: none; gap: 4px; }
-  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .compare-grid:not(.is-stacked):not(.has-third) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .compare-grid:not(.is-stacked) img { height: min(78vw, max(135px, calc(86dvh - 132px))); }
+  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) #compareLayoutToggle { display: inline-flex; }
+  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) #compareDialog .dialog-actions { flex: none; gap: 4px; }
+  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .compare-grid:not(.is-stacked):not(.has-third) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body:is([data-exam^="ankle_"],[data-exam^="foot_"],[data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .compare-grid:not(.is-stacked) img { height: min(78vw, max(135px, calc(86dvh - 132px))); }
   .compare-grid { grid-template-columns: 1fr; }
   body:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) #compareLayoutToggle { display: inline-flex; }
   body:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) #compareDialog .dialog-actions { flex: none; gap: 4px; }
@@ -1899,6 +1884,7 @@ input[type="range"]::-moz-range-thumb {
 body:not([data-guided="true"]) .player-topbar,
 body:not([data-guided="true"]) .video-controls,
 body:not([data-guided="true"]) .subtitle-overlay,
+body:not([data-guided="true"]) .player-credit,
 body:not([data-guided="true"]) .player-click-shield,
 body:not([data-guided="true"]) .player-corner-label,
 body:not([data-guided="true"]) .chapters-drawer,
@@ -1909,7 +1895,9 @@ body:not([data-guided="true"]) .drawer-backdrop {
 /* Theater mode: Linear / RunwayML restrained dark studio canvas */
 body[data-guided="true"] {
   --player-top: max(62px, calc(env(safe-area-inset-top) + 54px));
-  --player-bottom: max(140px, calc(env(safe-area-inset-bottom) + 128px));
+  --credit-h: 20px;
+  --credit-top: calc(var(--credit-h) + env(safe-area-inset-bottom));
+  --player-bottom: calc(132px + var(--credit-top));
   --th-canvas: #0a0b0d;
   --th-surface: rgba(18, 20, 24, 0.95);
   --th-chip: rgba(255, 255, 255, 0.055);
@@ -2201,7 +2189,7 @@ body[data-drawer-open="true"] .player-flash {
 .subtitle-overlay {
   position: fixed;
   left: 50%;
-  bottom: max(84px,calc(env(safe-area-inset-bottom) + 72px));
+  bottom: calc(76px + var(--credit-top));
   width: max-content;
   transform: translateX(-50%);
   z-index: 34;
@@ -2211,7 +2199,7 @@ body[data-drawer-open="true"] .player-flash {
   transition: bottom 0.2s ease, opacity 0.16s ease;
 }
 body[data-controls-idle="true"] .subtitle-overlay {
-  bottom: max(32px,env(safe-area-inset-bottom));
+  bottom: calc(14px + var(--credit-top));
 }
 .subtitle-text {
   display: inline-block;
@@ -2235,9 +2223,9 @@ body[data-controls-idle="true"] .subtitle-overlay {
   position: fixed;
   left: 0;
   right: 0;
-  bottom: 0;
+  bottom: var(--credit-top);
   z-index: 36;
-  padding: 22px 18px max(12px, env(safe-area-inset-bottom));
+  padding: 22px 18px 4px;
   background: linear-gradient(to top, rgba(8, 9, 10, 0.92) 0%, rgba(8, 9, 10, 0.56) 60%, transparent 100%);
   color: var(--th-text);
   display: flex;
@@ -2245,6 +2233,36 @@ body[data-controls-idle="true"] .subtitle-overlay {
   gap: 8px;
   transition: opacity 0.22s ease;
 }
+/* Source and terms of use. Stays on screen while the controls are hidden. */
+.player-credit {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 36;
+  height: var(--credit-top);
+  padding: 0 max(18px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(18px,env(safe-area-inset-left));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border: 0;
+  background: #08090a;
+  color: rgba(244, 245, 247, 0.74);
+  font-size: 11.5px;
+  line-height: 1.25;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.player-credit:hover .credit-source { text-decoration: underline; }
+.player-credit:focus-visible { outline: 2px solid var(--th-accent); outline-offset: -2px; }
+.credit-source { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.credit-source b { color: #7dd3fc; font-weight: 600; }
+/* Two credits with a case number: a second line where one is too short. */
+[data-credit-wrap] .credit-source { white-space: normal; }
+@media (max-width: 1000px) { body[data-guided="true"][data-credit-wrap] { --credit-h: 32px; } }
+.credit-use { flex: none; color: #fbdba0; }
 body[data-controls-idle="true"] .player-topbar,
 body[data-controls-idle="true"] .video-controls {
   opacity: 0;
@@ -2719,7 +2737,8 @@ body[data-guided="true"] #regionDialog .exam-zh {
 body[data-guided="true"] #regionDialog[data-mode="landing"] .region-subgroup-list {
   border-color: transparent;
 }
-body[data-guided="true"]:not([data-ready="yes"]) .video-controls { display: none; }
+body[data-guided="true"]:not([data-ready="yes"]) :is(.video-controls,.player-credit) { display: none; }
+@media (max-width: 1240px) { .credit-model { display: none; } }
 body[data-guided="true"] .pending-overlay {
   height: 100%;
   background: #0e1013;
@@ -2745,7 +2764,8 @@ body[data-guided="true"] .pending-overlay {
 @media (max-width: 780px) {
   body[data-guided="true"] {
     --player-top: calc(60px + env(safe-area-inset-top));
-    --player-bottom: max(146px, calc(136px + env(safe-area-inset-bottom)));
+    --credit-h: 31px;
+    --player-bottom: calc(138px + var(--credit-top));
   }
   .vc-phase { display: none; }
   .player-topbar {
@@ -2769,7 +2789,7 @@ body[data-guided="true"] .pending-overlay {
     max-width: 100%;
   }
   .subtitle-overlay {
-    bottom: max(80px, calc(env(safe-area-inset-bottom) + 70px));
+    bottom: calc(72px + var(--credit-top));
     max-width: calc(100vw - 20px);
   }
   .subtitle-text {
@@ -2777,10 +2797,13 @@ body[data-guided="true"] .pending-overlay {
     padding: 5px 12px;
   }
   .video-controls {
-    padding: 20px 10px max(10px, env(safe-area-inset-bottom));
+    padding: 20px 10px 2px;
   }
   .vc-group, .vc-row { gap: 2px; }
   .vc-timecode { margin-left: 2px; font-size: 11.5px; }
+  .player-credit { flex-direction: column; align-items: flex-start; justify-content: center; gap: 1px; padding-inline: 10px; font-size: 10.5px; }
+  .credit-source { max-width: 100%; }
+  body[data-guided="true"][data-credit-wrap] { --credit-h: 44px; }
 }
 @media (max-width: 600px) {
   .player-topbar { padding-inline: 9px; }
@@ -2807,6 +2830,7 @@ body[data-guided="true"] .pending-overlay {
 @media (max-width: 360px) {
   .vc-btn { min-width: 26px; padding-inline: 3px; }
   .vc-speed { min-width: 38px; font-size: 11.5px; }
+  .player-credit { font-size: 9.5px; }
   .vc-timecode { font-size: 10.5px; }
   .vc-cc { margin-right: 0; }
   .vc-group { flex-shrink: 0; }
@@ -2817,9 +2841,12 @@ body[data-guided="true"] .pending-overlay {
 @media (max-height: 550px) and (orientation: landscape) {
   body[data-guided="true"] {
     --player-top: 46px;
-    --player-bottom: max(98px,calc(92px + env(safe-area-inset-bottom)));
+    --credit-h: 16px;
+    --player-bottom: calc(94px + var(--credit-top));
   }
+  body[data-guided="true"][data-credit-wrap] { --credit-h: 28px; }
   .player-topbar { padding: 5px max(10px,env(safe-area-inset-right)) 5px max(10px,env(safe-area-inset-left)); }
+  .player-credit { flex-direction: row; align-items: center; justify-content: space-between; gap: 10px; font-size: 10px; }
   .player-title-wrap { flex-direction: row; gap: 7px; }
   .player-exam-title { font-size: 13px; }
   .player-chapter-title { font-size: 12px; }
@@ -2827,10 +2854,10 @@ body[data-guided="true"] .pending-overlay {
   .player-corner-label.is-left::after { content: ' · 示意未校正'; color: #fbdba0; }
   .player-corner-label { top: calc(var(--player-top) + 5px); font-size: 10px; }
   .player-big-play { padding: 7px 13px; font-size: 13px; }
-  .video-controls { padding: 4px max(14px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left)); gap: 0; }
-  .subtitle-overlay { bottom: max(58px,calc(54px + env(safe-area-inset-bottom))); }
+  .video-controls { padding: 4px max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left)); gap: 0; }
+  .subtitle-overlay { bottom: calc(54px + var(--credit-top)); }
   .subtitle-text { font-size: 14px; padding: 4px 10px; }
-  body[data-controls-idle="true"] .subtitle-overlay { bottom: 20px; }
+  body[data-controls-idle="true"] .subtitle-overlay { bottom: calc(6px + var(--credit-top)); }
 }
 /* Protect the space for the bone labels beside the central button. */
 @media (min-aspect-ratio: 4/5) and (max-width: 1240px) {
@@ -2866,24 +2893,24 @@ body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exa
   --th-canvas: #0a0b0d;
 }
 body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .stage-box,
-body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .stage-box { background: #0a0b0d; }
+body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .stage-box { background: #0a0b0d; }
 body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .knee-labels,
-body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels {
+body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels {
   --guide-line: #b6f5ff;
   font-weight: 750;
 }
 body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .knee-labels path,
-body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels path {
+body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels path {
   stroke-width: 2;
   filter: drop-shadow(0 1px 0 #000) drop-shadow(0 -1px 0 #000) drop-shadow(1px 0 0 #000) drop-shadow(-1px 0 0 #000);
 }
 body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .knee-labels rect,
-body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels rect {
+body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels rect {
   fill: #01050a;
   stroke-width: 1.6;
 }
 body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .knee-labels text,
-body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels text { fill: white; }
+body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels text { fill: white; }
 body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .player-corner-label {
   color: #fff;
   background: #02050af5;
@@ -2900,7 +2927,7 @@ body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exa
 @media (min-width: 900px) and (min-height: 520px) {
   body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .player-corner-label { font-size: 14px; }
   body[data-guided="true"]:is([data-exam^="knee_"],[data-exam^="elbow_"],[data-exam^="forearm_"],[data-exam^="humerus_"],[data-exam^="shoulder_"],[data-exam^="wrist_"]) .knee-labels text,
-  body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels text { font-size: 15px; }
+  body:is([data-exam^="cspine_"],[data-exam^="skull_"],[data-exam^="sinus_"],[data-exam^="mandible_"],[data-exam^="tmj_"],[data-exam^="zygoma_"],[data-exam^="femur_"],[data-exam^="leg_"]) .knee-labels text { font-size: 15px; }
 }
 
 /* Keep long wrist landmarks clear of the central play control in portrait. */
@@ -2936,7 +2963,7 @@ body[data-guided="true"] #jointExpand {right:auto;left:9px}
 #jointDialog #jointExpand,#jointDialog #leftCaption,#jointDialog.no-names .knee-labels {display:none}
 body:not([data-guided="true"]) #stage:has(#jointExpand:not([hidden])) #leftCaption {max-width:calc(100% - 116px)}
 /* The thoracic correction caption takes this corner while a fault is on show. */
-body:not([data-guided="true"]) #stage:has(:is(#thoracicLabels,#calcaneusLabels):not([hidden]) [data-motion-label]) #leftCaption {display:none}
+body:not([data-guided="true"]) #stage:has(:is(#thoracicLabels,#calcaneusLabels,#merchantLabels):not([hidden]) [data-motion-label]) #leftCaption {display:none}
 @media(max-width:560px){
   #jointDialog footer {flex-wrap:wrap;justify-content:center;gap:6px}
   #jointDialog footer span {width:100%;text-align:center;font-size:12px}

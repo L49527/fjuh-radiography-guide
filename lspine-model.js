@@ -132,20 +132,29 @@
       if(!topic||!w||!h)return;
       svg.setAttribute('viewBox','0 0 '+w+' '+h);
       const label=topic.corrections?.[phase]||topic.animation;
-      const badge=(str,y,color)=>{
-        const size=Math.max(9,Math.min(13,(w-22)/(str.length+2))),bw=Math.min(w-4,size*(str.length+2));
-        return '<rect x="'+(w-bw)/2+'" y="'+(y-16)+'" width="'+bw+'" height="23" rx="10"/><text text-anchor="middle" x="'+w/2+'" y="'+y+'" style="fill:'+color+';font-size:'+size+'px">'+str+'</text>';
+      // On a phone the player's own label is at the top left and the expand button at the lower left.
+      // The narrowest screens have no room beside that label, so the posture goes under it.
+      const phone=document.body.dataset.guided==='true'&&!svg.closest('dialog')&&w<560;
+      const badge=(str,y,color,l=2,x=w/2)=>{
+        const size=Math.max(9,Math.min(13,(w-20-l)/(str.length+2))),bw=Math.min(w-2-l,size*(str.length+2));
+        x=Math.max(l+bw/2,Math.min(w-2-bw/2,x));
+        return '<rect x="'+(x-bw/2)+'" y="'+(y-16)+'" width="'+bw+'" height="23" rx="10"/><text text-anchor="middle" x="'+x+'" y="'+y+'" style="fill:'+color+';font-size:'+size+'px">'+str+'</text>';
       };
-      let out=badge(topic.posture+' · 示意，未校正',21,'#b1e8ff');
-      if(label)out+=badge(value>=1&&topic.corrections?topic.corrections[0]:label,h-14,'#ffdb91');
+      let out=phone?badge(topic.posture,w<360?52:26,'#b1e8ff',188,w):badge(topic.posture,21,'#b1e8ff');
+      if(label)out+=badge(value>=1&&topic.corrections?topic.corrections[0]:label,h-14,'#ffdb91',phone?102:2);
       if(!topic.wide){
-        let last=25;
+        const rows=[];let last=25;
         for(const i of [1,2,3,4,5,6,9]){
           const b=bones[i],point=b.mesh.localToWorld(b.center.clone()).project(cam);
           const x=(point.x+1)*w/2,y=(1-point.y)*h/2;
           if(x<0||x>w||y<25||y>h-35)continue;
-          const tx=w*.12,ty=Math.max(last+15,y);last=ty;
-          if(ty>h-32)continue;
+          const ty=Math.max(last+(phone?17:15),y);last=ty;
+          if(ty>h-32&&!phone)continue;
+          rows.push([i,x,y,ty]);
+        }
+        if(phone)for(let k=rows.length-1,low=h-52;k>=0;k--,low-=17)rows[k][3]=low=Math.min(low,rows[k][3]);
+        for(const [i,x,y,ty] of rows){
+          const tx=w*.12;
           out+='<g class="'+(topic.focus[phase].includes(level[i])?'is-focus':'')+'"><path d="M'+x+' '+y+'L'+(tx+16)+' '+ty+'"/><circle cx="'+x+'" cy="'+y+'" r="2.5"/><rect x="'+(tx-17)+'" y="'+(ty-8)+'" width="34" height="16" rx="5"/><text x="'+tx+'" y="'+(ty+4)+'" text-anchor="middle" font-size="11">'+(i===9?'薦骨':level[i])+'</text></g>';
         }
       }

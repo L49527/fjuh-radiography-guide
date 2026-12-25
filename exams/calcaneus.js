@@ -159,7 +159,7 @@
     const id=ids[j],posture=j?'右足側位骨模':'右足仰臥骨模',credit='Case courtesy of Craig Hacking, Radiopaedia.org, rID: 69095 · CC BY-NC-SA 3.0';
     const topics=rows.map(([name,question,check,action,extra,lines,marks,o],i)=>({
       ...o,id:id+'_'+String(i+1).padStart(2,'0'),name,en:en[j],question,check,action,lines,
-      note:extra+'示意，未校正。',focus:o.focus.split(' ').map(k=>k.replace('_',' ')),
+      note:extra,focus:o.focus.split(' ').map(k=>k.replace('_',' ')),
       marks:marks.split(' ').map(k=>k.split('+').map(n=>points[j][n])),
       scene:j?'lateral':'axial',posture:o.lie?'右足側臥骨模':posture,layer:50,mode:o.fault?'criteria':'inspect',
       group:['setup','bones','review'][Math.floor(i/4)],motionSec:o.motionSec||(o.move?1.2:undefined),
@@ -171,7 +171,7 @@
       filmTitle:titles[j]+' · 右足',filmSrc:src(j),filmWidth:size[j][0],filmHeight:size[j][1],
       filmAlt:j?'右足跟骨側位，足尖朝左，左上保留 R 側標。':'右足跟骨軸位，足跟朝下，左下保留 R 側標。',
       rawNote:credit,refFilm:'Case courtesy of Craig Hacking, Radiopaedia.org，rID 69095，病例 Normal calcaneum radiographs。兩張片由使用者於 2026-12-23 提供。限非商業教學。原圖未改，另疊導讀引線。',
-      refModel:'BodyParts3D 右側脛骨、腓骨與 26 塊足骨。同一套座標，與原片未配準。',reviewNote:'示意，未校正。標準、修正方向、引線位置與教材內容已由放射師確認（2026-12-24）。',
+      refModel:'BodyParts3D 右側脛骨、腓骨與 26 塊足骨。同一套座標，與原片未配準。',reviewNote:'標準、修正方向、引線位置與教材內容已由放射師確認（2026-12-24）。',
       references,sourceLinks:own[j],allRefKeys:own[j],layers:['骨色','分色','聚焦'],
       viewLabels:{front:'投照方向',back:'對側',angle:'斜看',side:j?'足尖看':'外側看',high:'上方看'},
       comparison:{src:src(1-j),width:size[1-j][0],height:size[1-j][1],current:names[j],other:names[1-j],button:'對照 '+names[1-j],

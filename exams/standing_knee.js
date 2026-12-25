@@ -129,7 +129,7 @@
         draftSeconds:Math.max(13,Math.ceil(text.join('').length/4.6+lines.flat().length*.36)),
         from:label?steps[0].split(' → ')[0]:landmarks[0],to:label?.both?label.from[1]:label?label.pass:landmarks[2],badLabel:label&&!label.both?label.from:undefined,passLabel:label&&!label.both?label.pass:undefined,label:move?'修正進度':'觀察順序',
         ...(label?.both?{corrections:[label.pass,...steps],motionSec:move==='tilt'?1:1.2}:{}),
-        motionView,left:motionView+' · 未校正',key:landmarks.join(' → '),
+        motionView,left:motionView,key:landmarks.join(' → '),
         refs:[lateral?'lat':'ap','camosun','dartmouth','source','review',...(lateral&&[6,7].includes(i)?['condyles']:[])]};
     });
     App.registerExam(id,{id,title:item.title,en:item.en,position:'成人站立',model:'standing-knee',
@@ -147,7 +147,7 @@
       rawNote:'Jamal & Shaqroon · CC BY 4.0 · 圖 1 分幅',
       refFilm:'Jamal 與 Shaqroon，Cureus 2025，圖 1 A–C。重度雙膝退化病例。從提供的圖版分幅，原方向與側標保留。'+note,
       refModel:'BodyParts3D 左右膝獨立骨模，以簡化轉軸示範修正。未與原片配準，不模擬負重、軟骨厚度或病例變形。',
-      reviewNote:'站姿與角度依課程設定。示意，未校正。'+(lateral?'第 08 章的腿軸方向、第 11 章的脛骨粗隆位置經放射師審訂（2026-12-23），其餘':'')+'待放射師審訂。',
+      reviewNote:'站姿與角度依課程設定。'+(lateral?'第 08 章的腿軸方向、第 11 章的脛骨粗隆位置經放射師審訂（2026-12-23），其餘':'')+'待放射師審訂。',
       references,sourceLinks:['source','license','bones'],allRefKeys:Object.keys(references),
       groups:[{id:'setup',label:'站姿與照野'},{id:'projection',label:'投影與修正'},{id:'review',label:'關節與追蹤'}],
       layers:['骨色','分色','聚焦'],viewLabels:{angle:'斜前方',side:'側面'},topics,drawProjection});

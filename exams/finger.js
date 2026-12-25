@@ -282,7 +282,7 @@
     const frame={finger_oblique:{endScale:1.25,endZ:.034},thumb_oblique:{endScale:1.4,endX:-.035},thumb_lateral:{endScale:1.4,endX:-.035,endZ:.03},thumb_ap:{endScale:1.3,endX:.02,endZ:.03,edge:1,rest:[1,2,3,4,5]}}[id];
     const topics=rows.map(([name,question,check,action,note,lines,marks,o],i)=>({
       ...frame,...o,id:id+'_'+String(i+1).padStart(2,'0'),name,en,question,check,action,lines,
-      note:note+'示意，未校正。'+(note.includes('放射師確認')?'':'待放射師審訂。'),digit:o.digit||digit,pose:{...base,...o.pose},poseName:hand+' · '+poseName,
+      note:note+(note.includes('放射師確認')?'':'待放射師審訂。'),digit:o.digit||digit,pose:{...base,...o.pose},poseName:hand+' · '+poseName,
       tags:(o.tags||'').split(' ').filter(Boolean),layer:50,mode:o.fault&&!o.neutral?'criteria':'inspect',
       marks:marks.split(' ').map(k=>[points[o.film||main][k]]),
       group:['criteria','digits','review'][+(i>4)+(i>8)],motionSec:o.poseFrom?1.3:undefined,

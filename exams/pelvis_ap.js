@@ -92,7 +92,7 @@
     rawNote:'Mikael Häggström, M.D. · CC0。公開 JPEG 全幅。上緣切到雙髂翼。',
     refFilm:'同一例左股骨頭缺血性壞死的術前骨盆 AP。作者記載已取得書面出版同意。原圖上緣髂骨不完整，實際體位與射束條件待確認。',
     refModel:'BodyParts3D 雙側髖骨、薦骨與股骨沿用來源空間關係，保留前後投影對照所需骨骼。與病例未配準。',
-    reviewNote:'示意，未校正。臨床影像評估與操作待放射師審訂。',
+    reviewNote:'臨床影像評估與操作待放射師審訂。',
     references,sourceLinks:['film','hip','cc0','anatomy'],
     comparison:{src:'assets/hip_left_ap_film.jpg',width:1151,height:1085,other:'同例左髖 AP 局部',current:'骨盆 AP',
       button:'同例左髖 AP',title:'同一病例術前 · 骨盆 AP 與左髖 AP 局部',
